@@ -1,11 +1,732 @@
 source_row_number,business_name,batch_number,timestamp
-1,Antojitos Izcalli,1,2026-01-07T17:29:28.859690
-2,Lane’s Quickie Tacos,1,2026-01-07T17:29:28.859690
-3,Casa De Falafel,1,2026-01-07T17:29:28.859690
-4,Meld Kitchen & Sandwich Bar,1,2026-01-07T17:29:28.859690
-5,Del Campo Empanadas,1,2026-01-07T17:29:28.859690
-6,Blue Sky Tax Services,1,2026-01-07T17:29:28.859690
-7,Green Thumb Landscaping,1,2026-01-07T17:29:28.859690
-8,Elm Street Accounting,1,2026-01-07T17:29:28.859690
-9,The Cozy Spoon Cafe,1,2026-01-07T17:29:28.859690
-10,Oasis Massage & Wellness,1,2026-01-07T17:29:28.859690
+2,Lane’s Quickie Tacos,1,2026-01-07T18:11:59.825077
+3,Casa De Falafel,1,2026-01-07T18:11:59.825077
+4,Meld Kitchen & Sandwich Bar,1,2026-01-07T18:11:59.825077
+5,Del Campo Empanadas,1,2026-01-07T18:11:59.825077
+6,Blue Sky Tax Services,1,2026-01-07T18:11:59.825077
+7,Green Thumb Landscaping,1,2026-01-07T18:11:59.825077
+8,Elm Street Accounting,1,2026-01-07T18:11:59.825077
+9,The Cozy Spoon Cafe,1,2026-01-07T18:11:59.825077
+10,Oasis Massage & Wellness,1,2026-01-07T18:11:59.825077
+11,Fresh Cut Lawn Care,1,2026-01-07T18:11:59.825077
+12,Sage Accounting Solutions,2,2026-01-07T19:40:10.743997
+13,Kindred Spirits Counseling,2,2026-01-07T19:40:10.743997
+14,Little Blue Bistro,3,2026-01-07T19:41:04.190104
+15,Urban Green Landscaping,3,2026-01-07T19:41:04.190104
+16,Hearthstone Cafe,3,2026-01-07T19:41:04.190104
+17,Clearview Tax Advisors,4,2026-01-07T19:50:40.392356
+18,Green Leaf Garden Services,4,2026-01-07T19:50:40.392356
+19,The Rustic Plate,4,2026-01-07T19:50:40.392356
+20,Montana Accounting Group,5,2026-01-07T20:00:31.131604
+21,Blue Horizon Landscaping,5,2026-01-07T20:00:31.131604
+22,Bella Luna,5,2026-01-07T20:00:31.131604
+25,Henry Street Deli Mart,6,2026-01-07T20:03:57.118319
+26,Anchor Accounting & Tax,6,2026-01-07T20:03:57.118319
+28,Willow Wood Market Cafe,6,2026-01-07T20:03:57.118319
+29,Horizon Tax & Advisory,6,2026-01-07T20:03:57.118319
+30,Garden Path Lawn,6,2026-01-07T20:03:57.118319
+33,Green Valley Landscaping,7,2026-01-07T20:09:07.640818
+35,BrightPath Accounting,7,2026-01-07T20:09:07.640818
+36,Garland Taylor CPA PC,7,2026-01-07T20:09:07.640818
+37,Earth Works Plant Nursery,7,2026-01-07T20:09:07.640818
+38,Millsite Inn,7,2026-01-07T20:09:07.640818
+40,Aunt Alice's Kitchen,8,2026-01-12T15:29:16.049198
+41,Chick-fil-A,8,2026-01-12T15:29:16.049198
+42,Taco Bell,8,2026-01-12T15:29:16.049198
+43,McDonald's,8,2026-01-12T15:29:16.049198
+44,Dairy Queen Grill & Chill,8,2026-01-12T15:29:16.049198
+46,The Bar Room + Kitchen,8,2026-01-12T15:29:16.049198
+47,River Hills Cafe and Bistro (formerly John's Cracker Barrel),8,2026-01-12T15:29:16.049198
+51,Out of the Fire Cafe,8,2026-01-12T15:29:16.049198
+52,TJ's Restaurant and Drinkery,8,2026-01-12T15:29:16.049198
+53,Nino's Restaurant,8,2026-01-12T15:29:16.049198
+54,Elk Creek Cafe + Aleworks,9,2026-01-12T15:55:27.816142
+55,The Meandering Mallard Coffee House,9,2026-01-12T15:55:27.816142
+57,Backfin Blue Catering,9,2026-01-12T15:55:27.816142
+61,"Rumble & Associates, Inc.",9,2026-01-12T15:55:27.816142
+63,Seidel & Associates,9,2026-01-12T15:55:27.816142
+64,"Smith Advisory Group - Ameriprise Financial Services, LLC",10,2026-01-12T22:32:06.850349
+65,"Diana M. Reed & Associates, PC",10,2026-01-12T22:32:06.850349
+66,Smoker Smith & Associates P.C.,10,2026-01-12T22:32:06.850349
+69,Tony's Tax Preparation,10,2026-01-12T22:32:06.850349
+71,Lengemann & Associates PC,10,2026-01-12T22:32:06.850349
+72,Michael L Johnson CPA PC,10,2026-01-12T22:32:06.850349
+74,"Roddy D McDowell, Jr., MD",10,2026-01-12T22:32:06.850349
+75,"Roddy D McDowell, Jr., MD",10,2026-01-12T22:32:06.850349
+77,"Joyner, Kirkham, Keel & Robertson, P.C.",10,2026-01-12T22:32:06.850349
+78,Anderson Bradshaw Tax Consultants,10,2026-01-12T22:32:06.850349
+80,Tax Defense Network,10,2026-01-12T22:32:06.850349
+84,Serrano's Landscaping,10,2026-01-12T22:32:06.850349
+86,Greenleaf Landscaping Solutions,10,2026-01-12T22:32:06.850349
+87,Apex Accounting Services,10,2026-01-12T22:32:06.850349
+88,The Daily Grind Coffee Shop,10,2026-01-12T22:32:06.850349
+89,Pristine Greens Lawn Care,10,2026-01-12T22:32:06.850349
+90,Clarity Tax Advisors,10,2026-01-12T22:32:06.850349
+91,The Spice Rack,10,2026-01-12T22:32:06.850349
+92,"Elite Lawn & Landscape, LLC.",10,2026-01-12T22:32:06.850349
+94,Water View Grill,10,2026-01-12T22:32:06.850349
+67,H&R Block,11,2026-01-13T16:57:38.027955
+99,"Multistate Tax Resources, LLC",11,2026-01-13T16:57:38.027955
+102,Steele Capital Management,11,2026-01-13T16:57:38.027955
+109,Dry Creek Kitchen,11,2026-01-13T16:57:38.027955
+112,Scratch Kitchen & Catering,11,2026-01-13T16:57:38.027955
+118,Twisted Spoon,11,2026-01-13T16:57:38.027955
+121,Water View Grill,11,2026-01-13T16:57:38.027955
+132,Valley Landscape Spo-Inc,11,2026-01-13T16:57:38.027955
+133,Ocean Bites,11,2026-01-13T16:57:38.027955
+135,Green Clips Lawn Care LLC,11,2026-01-13T16:57:38.027955
+138,Wild Rockies Landscaping,11,2026-01-13T16:57:38.027955
+139,Crescent City Brewhouse,11,2026-01-13T16:57:38.027955
+140,KoalaTea Coffee,11,2026-01-13T16:57:38.027955
+141,Blossoms Blessings Flowers & Gifts,11,2026-01-13T16:57:38.027955
+143,Sweet Cravings Bakery + Bistro,11,2026-01-13T16:57:38.027955
+145,Xclusives Grooming Lounge,11,2026-01-13T16:57:38.027955
+148,Cream & Sugar,11,2026-01-13T16:57:38.027955
+149,Cubaneo,11,2026-01-13T16:57:38.027955
+151,Charlie's Coffee House,11,2026-01-13T16:57:38.027955
+154,Moe Joe Coffee Co,11,2026-01-13T16:57:38.027955
+134,Strategic Accounting Solutions,12,2026-01-13T17:14:13.393310
+157,Happy Mug Coffee,12,2026-01-13T17:14:13.393310
+159,Perkup Espresso,12,2026-01-13T17:14:13.393310
+160,"Raptis Coffee, Inc.",12,2026-01-13T17:14:13.393310
+162,Volume One & The Local Store,12,2026-01-13T17:14:13.393310
+164,Sage & Oats Trading Post,12,2026-01-13T17:14:13.393310
+24,Pro Landscapers LLC,13,2026-01-13T17:46:23.552742
+27,Lark Lawn & Garden,13,2026-01-13T17:46:23.552742
+31,Maple.Bar,13,2026-01-13T17:46:23.552742
+32,Automated Financial Services,13,2026-01-13T17:46:23.552742
+49,Smithfield Station,13,2026-01-13T17:46:23.552742
+62,"Meraki Accounting and Tax, LLC",13,2026-01-13T17:46:23.552742
+81,Elements Laser Spa,13,2026-01-13T17:46:23.552742
+85,P&J Landscaping and Tree Service LLC,14,2026-01-13T20:26:55.299638
+95,Mayan Landscaping LLC,14,2026-01-13T20:26:55.299638
+96,Evergreen Tax Services & Accounting,14,2026-01-13T20:26:55.299638
+97,Cozy Corner Restaurant & Pancake House,14,2026-01-13T20:26:55.299638
+100,Azure Bistro,14,2026-01-13T20:26:55.299638
+106,HAWTHORNE & WOOD,14,2026-01-13T20:26:55.299638
+111,Mayan Landscaping LLC,14,2026-01-13T20:26:55.299638
+113,SummitView CPAs,14,2026-01-13T20:26:55.299638
+115,All Day Café,14,2026-01-13T20:26:55.299638
+116,Lighthouse CPAs PA,14,2026-01-13T20:26:55.299638
+119,Clear Path Tax Strategies,14,2026-01-13T20:26:55.299638
+122,Capital City Professional Services llc,14,2026-01-13T20:26:55.299638
+124,Riverport Grille,14,2026-01-13T20:26:55.299638
+125,APEX Tax & Small Business Advisors,14,2026-01-13T20:26:55.299638
+126,Southwest Landscaping Materials,14,2026-01-13T20:26:55.299638
+128,Connecticut Accounting & Tax Services,14,2026-01-13T20:26:55.299638
+136,Copperline,14,2026-01-13T20:26:55.299638
+137,"Oakwood Tax & Accounting Solutions, LLC",14,2026-01-13T20:26:55.299638
+146,Chester-Andover Family Center,14,2026-01-13T20:26:55.299638
+156,The Coffee Bar,14,2026-01-13T20:26:55.299638
+165,Next Chapter Bookstore,14,2026-01-13T20:26:55.299638
+168,Alternative Fuel Coffee House,14,2026-01-13T20:26:55.299638
+169,The Coffee House,14,2026-01-13T20:26:55.299638
+171,New Leaf Florist & Flower Delivery,14,2026-01-13T20:26:55.299638
+172,Huffman Floral Inc,14,2026-01-13T20:26:55.299638
+173,Foster's Flowers,14,2026-01-13T20:26:55.299638
+174,The Rusty Willow Florist & Gifts,14,2026-01-13T20:26:55.299638
+175,Vintage Rose Boutique & Flower Shop,14,2026-01-13T20:26:55.299638
+103,Fork & Spoon,15,2026-01-13T21:36:55.318527
+105,Liberty Tax,15,2026-01-13T21:36:55.318527
+176,Novel Strand Brewing Company,15,2026-01-13T21:36:55.318527
+178,Raven Café,15,2026-01-13T21:36:55.318527
+179,Pilot Point Coffee House,15,2026-01-13T21:36:55.318527
+180,Cherry Coffee Roasters - New Orleans,15,2026-01-13T21:36:55.318527
+181,Vessel Craft Coffee,15,2026-01-13T21:36:55.318527
+182,Left Bank Books Collective,15,2026-01-13T21:36:55.318527
+183,Molten Java,15,2026-01-13T21:36:55.318527
+184,ReSOURCE Barre,15,2026-01-13T21:36:55.318527
+185,Morning Glory Cafe,15,2026-01-13T21:36:55.318527
+186,Bird in Hand,15,2026-01-13T21:36:55.318527
+187,Hopscotch Coffee,15,2026-01-13T21:36:55.318527
+188,Sway Coffee Roasters,15,2026-01-13T21:36:55.318527
+189,Owl & Rabbit Gallery,15,2026-01-13T21:36:55.318527
+191,Wildflower Cafe,15,2026-01-13T21:36:55.318527
+192,Copper Fox Antiques,15,2026-01-13T21:36:55.318527
+193,Driftless Books and Music,15,2026-01-13T21:36:55.318527
+194,Blue Bicycle Books,15,2026-01-13T21:36:55.318527
+195,Turtle Town,15,2026-01-13T21:36:55.318527
+196,Bear Creek Winery,15,2026-01-13T21:36:55.318527
+197,The Smiling Cow,15,2026-01-13T21:36:55.318527
+199,Lucky Bean Coffee House,15,2026-01-13T21:36:55.318527
+201,Urban Handmade,15,2026-01-13T21:36:55.318527
+202,Mad Mary's Gift Shop & Soda Fountain,15,2026-01-13T21:36:55.318527
+203,Blue Goose Fruit Market & Bakery,15,2026-01-13T21:36:55.318527
+23,Hansen House Co,16,2026-01-14T11:22:16.092575
+98,Precision Lawn Care Services,16,2026-01-14T11:22:16.092575
+104,Horizon Lawn & Landscape Inc,16,2026-01-14T11:22:16.092575
+108,Pinnacle Tax,16,2026-01-14T11:22:16.092575
+127,Engine House Cafe,16,2026-01-14T11:22:16.092575
+150,Coaster Coffee,16,2026-01-14T11:22:16.092575
+204,Indian Hill Trading Post,16,2026-01-14T11:22:16.092575
+205,Rustic Ridge Log Cabins,16,2026-01-14T11:22:16.092575
+206,Feather River Hot Springs,16,2026-01-14T11:22:16.092575
+207,Stone & Spoon,16,2026-01-14T11:22:16.092575
+208,Arizona Honey,16,2026-01-14T11:22:16.092575
+209,Summit Tax Services LLC,16,2026-01-14T11:22:16.092575
+215,Alan's Lawn & Garden Center - Santa Ana,16,2026-01-14T11:22:16.092575
+217,Peak Accounting Service LLC,16,2026-01-14T11:22:16.092575
+218,Green Oasis Landscape & Design,16,2026-01-14T11:22:16.092575
+219,Vivienne's Bistro,16,2026-01-14T11:22:16.092575
+220,Elite Tax Solutions Inc,16,2026-01-14T11:22:16.092575
+221,Serenity Garden,16,2026-01-14T11:22:16.092575
+222,"The Daily Dough Bakery, LLC",16,2026-01-14T11:22:16.092575
+224,Evergreen Design Group,16,2026-01-14T11:22:16.092575
+225,Main Street Bistro,16,2026-01-14T11:22:16.092575
+226,Compass Capital Management,16,2026-01-14T11:22:16.092575
+227,Riverbend Landscapes,16,2026-01-14T11:22:16.092575
+228,Sacred Grinds Coffee House,16,2026-01-14T11:22:16.092575
+230,"Harmony Group, Inc.",16,2026-01-14T11:22:16.092575
+231,Around The Table,16,2026-01-14T11:22:16.092575
+232,Green Summit Landscape Management,16,2026-01-14T11:22:16.092575
+233,Lighthouse Tax Service Center LLC,16,2026-01-14T11:22:16.092575
+235,Pristine Auto Detailing,16,2026-01-14T11:22:16.092575
+237,100th St. Corner Cafe,16,2026-01-14T11:22:16.092575
+239,Green Earth Landworks LLC,16,2026-01-14T11:22:16.092575
+242,Valley Oasis Landscaping,16,2026-01-14T11:22:16.092575
+243,APEX Wealth Advisors,16,2026-01-14T11:22:16.092575
+247,Prime Tax Solutions Inc,16,2026-01-14T11:22:16.092575
+249,Spice Fine Indian Cuisine Biryani Place,16,2026-01-14T11:22:16.092575
+250,Twotone,16,2026-01-14T11:22:16.092575
+251,Crown Wealth Management,16,2026-01-14T11:22:16.092575
+254,Next Gen Financial Planning,16,2026-01-14T11:22:16.092575
+255,Guerrero's Landscape,16,2026-01-14T11:22:16.092575
+256,Eos & Nyx,16,2026-01-14T11:22:16.092575
+257,Revolutions Bookkeepers,16,2026-01-14T11:22:16.092575
+258,"Eat Your Yard Jax, Inc.",16,2026-01-14T11:22:16.092575
+259,Lucile’s,16,2026-01-14T11:22:16.092575
+260,Scribe CPAs,16,2026-01-14T11:22:16.092575
+261,Progeny Coffee,16,2026-01-14T11:22:16.092575
+262,MKR CPAs & Advisors,16,2026-01-14T11:22:16.092575
+264,Tavernetta,16,2026-01-14T11:22:16.092575
+266,Lakon Paris Patisserie,16,2026-01-14T11:22:16.092575
+267,Romero Consulting,16,2026-01-14T11:22:16.092575
+268,BARDA,16,2026-01-14T11:22:16.092575
+269,Harris Tax and Accounting PC,16,2026-01-14T11:22:16.092575
+270,Bisous,16,2026-01-14T11:22:16.092575
+271,Tipsy Flamingo Cocktail Bar,16,2026-01-14T11:22:16.092575
+272,Larb Thai,16,2026-01-14T11:22:16.092575
+273,Amman Hookah Lounge and Cafe,16,2026-01-14T11:22:16.092575
+275,Ecstatic Expression Coffee Catering and Mobile Espresso Bar,16,2026-01-14T11:22:16.092575
+276,IC Bingsu,16,2026-01-14T11:22:16.092575
+278,Think Work Media - Digital Marketing Agency,16,2026-01-14T11:22:16.092575
+279,Fête 832,16,2026-01-14T11:22:16.092575
+280,Pirate’s Pest & Termite Control,16,2026-01-14T11:22:16.092575
+281,Ivory House Vintage Shop,16,2026-01-14T11:22:16.092575
+282,Cultivate Coffee,16,2026-01-14T11:22:16.092575
+283,Twigs and Twine,16,2026-01-14T11:22:16.092575
+286,Sally's Flowers,16,2026-01-14T11:22:16.092575
+287,The Kettle Black,16,2026-01-14T11:22:16.092575
+288,The Install Shop,16,2026-01-14T11:22:16.092575
+289,Silva Family Automotive,16,2026-01-14T11:22:16.092575
+290,Central Texas Solar,16,2026-01-14T11:22:16.092575
+291,Sprint Signs LLC,16,2026-01-14T11:22:16.092575
+293,The Branding Iron,16,2026-01-14T11:22:16.092575
+190,Mudhouse Coffee Springfield,17,2026-01-14T11:38:40.243653
+212,Elite Tax & Consulting Services,17,2026-01-14T11:38:40.243653
+213,"Green Horizons Landscaping, LLC",17,2026-01-14T11:38:40.243653
+252,DWD Landscaping & Services LLC,17,2026-01-14T11:38:40.243653
+294,White Rock Soap Gallery,17,2026-01-14T11:38:40.243653
+295,The Toy Tree Inc.,17,2026-01-14T11:38:40.243653
+296,Video Impact Atlanta,17,2026-01-14T11:38:40.243653
+297,Detroit IT,17,2026-01-14T11:38:40.243653
+298,ABC Computers-Macbook iPhone PS5 XBOX PS4 Repair-Data Recovery-Fluid Exposure,17,2026-01-14T11:38:40.243653
+301,Hidden Treasures Thrift Store,17,2026-01-14T11:38:40.243653
+302,Skaters Choice Skate Shop,17,2026-01-14T11:38:40.243653
+303,Phoenix Studio & Gott Glass Gallery,17,2026-01-14T11:38:40.243653
+305,Hobby Quest,17,2026-01-14T11:38:40.243653
+306,Article Consignment Boutique,17,2026-01-14T11:38:40.243653
+307,The Corner Candleshop,17,2026-01-14T11:38:40.243653
+308,Houndstooth,17,2026-01-14T11:38:40.243653
+309,Three Bees Pottery And Coffee Shop,17,2026-01-14T11:38:40.243653
+310,Paradise Card Breaks,17,2026-01-14T11:38:40.243653
+311,Made in Omaha,17,2026-01-14T11:38:40.243653
+313,Hide & Squeak Kids,17,2026-01-14T11:38:40.243653
+123,Sunrise Landscaping Corporation,18,2026-01-15T12:30:04.881498
+158,Box Cafe,18,2026-01-15T12:30:04.881498
+240,"The Venue, A Gathering Place",18,2026-01-15T12:30:04.881498
+314,Rustler Hat Co.,18,2026-01-15T12:30:04.881498
+315,Tipsy Mermaid Boutique,18,2026-01-15T12:30:04.881498
+316,Red Stick Reads,18,2026-01-15T12:30:04.881498
+318,Comal Coffee,18,2026-01-15T12:30:04.881498
+320,Stella Clothing,18,2026-01-15T12:30:04.881498
+321,Slow North,18,2026-01-15T12:30:04.881498
+322,Sewing Center,18,2026-01-15T12:30:04.881498
+323,Weirdoughs Bakery & Café,18,2026-01-15T12:30:04.881498
+326,Songbird Artistry,18,2026-01-15T12:30:04.881498
+328,Premier Popcorn,18,2026-01-15T12:30:04.881498
+329,I Like You Too,18,2026-01-15T12:30:04.881498
+330,Pretty Pop Boutique,18,2026-01-15T12:30:04.881498
+331,Peace of the Earth,18,2026-01-15T12:30:04.881498
+332,Wo's Custom Tailoring | Alterations | Suits & Wedding Gowns | Upper East Side,18,2026-01-15T12:30:04.881498
+333,Organic Man Coffee Trike,18,2026-01-15T12:30:04.881498
+335,Idido's Coffee and Social House,18,2026-01-15T12:30:04.881498
+336,Furnace Skate Shop,18,2026-01-15T12:30:04.881498
+337,MJ Dispensary,18,2026-01-15T12:30:04.881498
+338,Parnassus Books,18,2026-01-15T12:30:04.881498
+339,Carmichael's Bookstore,18,2026-01-15T12:30:04.881498
+341,The Lynx Books,18,2026-01-15T12:30:04.881498
+342,The Ripped Bodice,18,2026-01-15T12:30:04.881498
+343,King's English Bookshop,18,2026-01-15T12:30:04.881498
+344,Lemuria Book Store,18,2026-01-15T12:30:04.881498
+345,Harriet & Oak,18,2026-01-15T12:30:04.881498
+346,Old Firehouse Books,18,2026-01-15T12:30:04.881498
+347,City Lights Booksellers & Publishers,18,2026-01-15T12:30:04.881498
+244,Morning Glory Cafe,19,2026-01-15T13:13:08.397274
+348,Prairie Lights Books and Cafe,19,2026-01-15T13:13:08.397274
+349,Sundial Books,19,2026-01-15T13:13:08.397274
+350,FoxTale Book Shoppe,19,2026-01-15T13:13:08.397274
+351,WORD,19,2026-01-15T13:13:08.397274
+352,Valley Bookseller,19,2026-01-15T13:13:08.397274
+353,Bookshop Santa Cruz,19,2026-01-15T13:13:08.397274
+354,Gibson's Bookstore,19,2026-01-15T13:13:08.397274
+355,Literati Bookstore,19,2026-01-15T13:13:08.397274
+356,Maria's Bookshop,19,2026-01-15T13:13:08.397274
+357,Snow City Cafe,19,2026-01-15T13:13:08.397274
+358,Park Books on Main,19,2026-01-15T13:13:08.397274
+359,Gather,19,2026-01-15T13:13:08.397274
+360,The Wild Detectives,19,2026-01-15T13:13:08.397274
+361,Inkwell & Brew,19,2026-01-15T13:13:08.397274
+362,Snowbound Books,19,2026-01-15T13:13:08.397274
+363,Print: A Bookstore,19,2026-01-15T13:13:08.397274
+364,Alabama Booksmith,19,2026-01-15T13:13:08.397274
+365,A Cappella Books,19,2026-01-15T13:13:08.397274
+366,Collected Works Bookstore & Coffeehouse,19,2026-01-15T13:13:08.397274
+367,Octavia Books,19,2026-01-15T13:13:08.397274
+368,Malaprop's Bookstore,19,2026-01-15T13:13:08.397274
+369,Bear Pond Books,19,2026-01-15T13:13:08.397274
+370,Watermark Books & Cafe,19,2026-01-15T13:13:08.397274
+371,Driftless Books and Music,19,2026-01-15T13:13:08.397274
+372,Wild Rumpus Books,19,2026-01-15T13:13:08.397274
+373,Muddy's Bake Shop,19,2026-01-15T13:13:08.397274
+374,Taylor Books,19,2026-01-15T13:13:08.397274
+375,Booksmith,19,2026-01-15T13:13:08.397274
+376,Full Circle Bookstore,19,2026-01-15T13:13:08.397274
+377,The Bluebird Cafe,19,2026-01-15T13:13:08.397274
+378,The Walrus and the Carpenter,19,2026-01-15T13:13:08.397274
+379,Pecan Lodge,19,2026-01-15T13:13:08.397274
+380,Mamma Maria,19,2026-01-15T13:13:08.397274
+381,Sunrise Biscuit Kitchen,19,2026-01-15T13:13:08.397274
+382,Iron Goat Brewing,19,2026-01-15T13:13:08.397274
+383,Purple Door Ice Cream,19,2026-01-15T13:13:08.397274
+384,The Coffee House,19,2026-01-15T13:13:08.397274
+385,Koko Head Cafe,19,2026-01-15T13:13:08.397274
+386,Cheese Board Collective Pizzeria,19,2026-01-15T13:13:08.397274
+387,Hot and Hot Fish Club,19,2026-01-15T13:13:08.397274
+388,Blue Bee Cider,19,2026-01-15T13:13:08.397274
+389,Bent Paddle Brewing Co.,19,2026-01-15T13:13:08.397274
+390,Grounds For Thought,19,2026-01-15T13:13:08.397274
+391,Totally Rad Retro Toys,19,2026-01-15T13:13:08.397274
+393,Pardesi Grocery,19,2026-01-15T13:13:08.397274
+394,Stevens Point Area Co-op,19,2026-01-15T13:13:08.397274
+396,Turner Falls Zipline,19,2026-01-15T13:13:08.397274
+397,Stages Northwest,19,2026-01-15T13:13:08.397274
+400,Glasslight Studio,19,2026-01-15T13:13:08.397274
+401,Olive Our Best,20,2026-01-15T13:37:07.064014
+402,Mediterranean Cruise Cafe,20,2026-01-15T13:37:07.064014
+406,Rock 12 Distillery,20,2026-01-15T13:37:07.064014
+407,Ci Studios,20,2026-01-15T13:37:07.064014
+408,BoomHouse Studios,20,2026-01-15T13:37:07.064014
+409,Mauna Kai Orchards,20,2026-01-15T13:37:07.064014
+411,3D Chiropractic Clinic,20,2026-01-15T13:37:07.064014
+415,A Grateful Massage,20,2026-01-15T13:37:07.064014
+417,Creative Touch Petoskey,20,2026-01-15T13:37:07.064014
+418,You Name It Collectables,20,2026-01-15T13:37:07.064014
+421,Camp Cilca,20,2026-01-15T13:37:07.064014
+422,Buddha Mind Monastery,20,2026-01-15T13:37:07.064014
+424,Escape From Warehouse 1,20,2026-01-15T13:37:07.064014
+426,Roller World,20,2026-01-15T13:37:07.064014
+427,Hot Bev Coffee and Energy Drink Drive Thru,20,2026-01-15T13:37:07.064014
+429,Greenlawn Farms,20,2026-01-15T13:37:07.064014
+430,Eureka Springs Zipline,20,2026-01-15T13:37:07.064014
+431,Northern Lights Lamp Shop,20,2026-01-15T13:37:07.064014
+432,Penn to Paper,20,2026-01-15T13:37:07.064014
+434,South Shore Bowl,20,2026-01-15T13:37:07.064014
+48,Miller’s Smorgasbord,21,2026-01-15T17:11:10.145865
+234,2 Floyd's southern kitchen,22,2026-01-15T17:15:28.237113
+435,The Legacy Dance Studio,22,2026-01-15T17:15:28.237113
+436,Doc's Bohemian Cue Inc,22,2026-01-15T17:15:28.237113
+438,RayFit,22,2026-01-15T17:15:28.237113
+437,Security Lock & Alarm Inc,22,2026-01-15T17:15:28.237113
+439,Books Comics & Things,22,2026-01-15T17:15:28.237113
+441,Annata Wine Bar,22,2026-01-15T17:15:28.237113
+444,Southeastern Expeditions,22,2026-01-15T17:15:28.237113
+442,Sports World Card Shop,22,2026-01-15T17:15:28.237113
+446,Darumaya,22,2026-01-15T17:15:28.237113
+405,Renfroe's Market,23,2026-01-15T17:20:36.257784
+452,Aubergine,23,2026-01-15T17:20:36.257784
+451,Bonanza Golf & Gifts,23,2026-01-15T17:20:36.257784
+450,Sprockets Fun Foundry,23,2026-01-15T17:20:36.257784
+456,Clear Creek Printers,23,2026-01-15T17:20:36.257784
+458,Honey Hill Orchard,23,2026-01-15T17:20:36.257784
+457,WA7FSH Outfitters,23,2026-01-15T17:20:36.257784
+464,Murphy's Guns,23,2026-01-15T17:20:36.257784
+460,The East Ender,23,2026-01-15T17:20:36.257784
+462,All Hands Pottery,23,2026-01-15T17:20:36.257784
+461,Leesburg Jewelers,23,2026-01-15T17:20:36.257784
+467,Magic City Conjure,23,2026-01-15T17:20:36.257784
+472,Groceries Plus,23,2026-01-15T17:20:36.257784
+93,Summit Financial Advisors,24,2026-01-15T17:24:40.165907
+284,J-icon,24,2026-01-15T17:24:40.165907
+468,Nellie & Lo,24,2026-01-15T17:24:40.165907
+471,Front Royal Wines,24,2026-01-15T17:24:40.165907
+477,Betsy's Billiards,24,2026-01-15T17:24:40.165907
+475,York Wellness Pharmacy,24,2026-01-15T17:24:40.165907
+474,Lake Dog and their People,24,2026-01-15T17:24:40.165907
+476,Cal Farm & Home,24,2026-01-15T17:24:40.165907
+479,Orson Gygi,24,2026-01-15T17:24:40.165907
+1,Antojitos Izcalli,0,2026-01-15T17:26:45.294146,skipped
+45,One18 American Bistro,0,2026-01-15T17:26:45.294146,skipped
+39,Marrocco's Family Dining,0,2026-01-15T17:26:45.294146,skipped
+50,Tall Cedars,0,2026-01-15T17:26:45.294146,skipped
+56,Original Italian Pizza,0,2026-01-15T17:26:45.294146,skipped
+59,Stack 'n' Sizzle Restaurant,0,2026-01-15T17:26:45.294146,skipped
+58,IHOP,0,2026-01-15T17:26:45.294146,skipped
+73,Heartland Tax & Accounting Inc,0,2026-01-15T17:26:45.294146,skipped
+68,Jackson Hewitt Tax Service,0,2026-01-15T17:26:45.294146,skipped
+60,Waffle House,0,2026-01-15T17:26:45.294146,skipped
+82,Yards Ahead,0,2026-01-15T17:26:45.294146,skipped
+70,Liberty Tax Service,0,2026-01-15T17:26:45.294146,skipped
+34,Fireside Eats,0,2026-01-15T17:26:45.294146,skipped
+76,Taxpayer Advocate Service Office,0,2026-01-15T17:26:45.294146,skipped
+79,Optima Tax Relief,0,2026-01-15T17:26:45.294146,skipped
+101,TerraForm Landscaping,0,2026-01-15T17:26:45.294146,skipped
+110,Clear Path Landscaping,0,2026-01-15T17:26:45.294146,skipped
+107,Verdant Visions Landscaping,0,2026-01-15T17:26:45.294146,skipped
+114,Urban Roots Lawn Care,0,2026-01-15T17:26:45.294146,skipped
+83,Cutting Chores,0,2026-01-15T17:26:45.294146,skipped
+117,Blue Ridge Landscaping,0,2026-01-15T17:26:45.294146,skipped
+129,Crestwood Lawn & Garden,0,2026-01-15T17:26:45.294146,skipped
+130,Harvest Kitchen,0,2026-01-15T17:26:45.294146,skipped
+131,Lighthouse Tax Consultants,0,2026-01-15T17:26:45.294146,skipped
+144,Jass It Up,0,2026-01-15T17:26:45.294146,skipped
+142,Superior Coffee Of Alaska,0,2026-01-15T17:26:45.294146,skipped
+147,Heart O' The Shire,0,2026-01-15T17:26:45.294146,skipped
+152,Homecoming Coffee & Gifts,0,2026-01-15T17:26:45.294146,skipped
+153,Coffee Express,0,2026-01-15T17:26:45.294146,skipped
+120,Meadow Breeze Lawn Care,0,2026-01-15T17:26:45.294146,skipped
+166,Higher Grounds Espresso,0,2026-01-15T17:26:45.294146,skipped
+167,Sister Crows Native American,0,2026-01-15T17:26:45.294146,skipped
+163,Vintage Valley Antiques & Collectibles,0,2026-01-15T17:26:45.294146,skipped
+161,Java Hut,0,2026-01-15T17:26:45.294146,skipped
+155,Tapestry Cafe,0,2026-01-15T17:26:45.294146,skipped
+170,Backdoor Bookstore,0,2026-01-15T17:26:45.294146,skipped
+198,The Purple Pomegranate,0,2026-01-15T17:26:45.294146,skipped
+200,Block Island Trading Company,0,2026-01-15T17:26:45.294146,skipped
+211,The Cozy Hearth Cafe,0,2026-01-15T17:26:45.294146,skipped
+214,The Root Cellar Restaurant,0,2026-01-15T17:26:45.294146,skipped
+229,Apex Lawn & Garden,0,2026-01-15T17:26:45.294146,skipped
+223,Clear Path Accounting,0,2026-01-15T17:26:45.294146,skipped
+216,Coastal Culinary Cafe,0,2026-01-15T17:26:45.294146,skipped
+177,Brew Ha Ha!,0,2026-01-15T17:26:45.294146,skipped
+210,Coastal Comfort Landscaping,0,2026-01-15T17:26:45.294146,skipped
+245,Stellar Accounting & Tax,0,2026-01-15T17:26:45.294146,skipped
+246,The Urban Pantry Eatery,0,2026-01-15T17:26:45.294146,skipped
+236,Meadow Breeze Landscaping,0,2026-01-15T17:26:45.294146,skipped
+241,Stellar Tax Consulting,0,2026-01-15T17:26:45.294146,skipped
+253,Southbound Coffee,0,2026-01-15T17:26:45.294146,skipped
+263,Hergom Landscaping,0,2026-01-15T17:26:45.294146,skipped
+277,Healthy Blends,0,2026-01-15T17:26:45.294146,skipped
+285,Jim Straughn's Aquarium and Pond,0,2026-01-15T17:26:45.294146,skipped
+292,Fones Gone Wild 2,0,2026-01-15T17:26:45.294146,skipped
+299,Rockhopper Comics and Games,0,2026-01-15T17:26:45.294146,skipped
+300,Gypsy Moon,0,2026-01-15T17:26:45.294146,skipped
+265,Spring Park,0,2026-01-15T17:26:45.294146,skipped
+238,Quantum Accounting Solutions,0,2026-01-15T17:26:45.294146,skipped
+274,Bob’s Steak & Chop House – Austin Barton Creek,0,2026-01-15T17:26:45.294146,skipped
+248,Campus Bookstore,0,2026-01-15T17:26:45.294146,skipped
+319,Sugar & Grace,0,2026-01-15T17:26:45.294146,skipped
+324,Downtown Candle Company,0,2026-01-15T17:26:45.294146,skipped
+317,Cornucopia Natural Foods,0,2026-01-15T17:26:45.294146,skipped
+304,Boulevard Skate Shop,0,2026-01-15T17:26:45.294146,skipped
+312,The Blend Nutrition,0,2026-01-15T17:26:45.294146,skipped
+327,Gem Thrift,0,2026-01-15T17:26:45.294146,skipped
+334,My Cup of Tea Unique Gifts,0,2026-01-15T17:26:45.294146,skipped
+340,Atticus Coffee & Gifts,0,2026-01-15T17:26:45.294146,skipped
+398,Millville Gun & Rod Shop,0,2026-01-15T17:26:45.294146,skipped
+399,Escape restaurant lounge,0,2026-01-15T17:26:45.294146,skipped
+392,Birthday Direct,0,2026-01-15T17:26:45.294146,skipped
+403,Dash Courier Services,0,2026-01-15T17:26:45.294146,skipped
+325,Vine & Board,0,2026-01-15T17:26:45.294146,skipped
+404,Pop The Soda Shop,0,2026-01-15T17:26:45.294146,skipped
+395,The Bagel Box,0,2026-01-15T17:26:45.294146,skipped
+413,Skating Rink,0,2026-01-15T17:26:45.294146,skipped
+416,Chumpy's Bait Shop,0,2026-01-15T17:26:45.294146,skipped
+410,Leo's Bar,0,2026-01-15T17:26:45.294146,skipped
+414,Ritz Tuxedos,0,2026-01-15T17:26:45.294146,skipped
+412,Con-Mat Supply,0,2026-01-15T17:26:45.294146,skipped
+419,Le cafe,0,2026-01-15T17:26:45.294146,skipped
+428,Home Run Cafe,0,2026-01-15T17:26:45.294146,skipped
+440,Brownings Bullseye,0,2026-01-15T17:26:45.294146,skipped
+433,Peck Butterfly House,0,2026-01-15T17:26:45.294146,skipped
+445,Clark Run Nature Area,0,2026-01-15T17:26:45.294146,skipped
+447,Nutrition Shop,0,2026-01-15T17:26:45.294146,skipped
+425,Improv Dallas,0,2026-01-15T17:26:45.294146,skipped
+443,Wolf Creek YMCA,0,2026-01-15T17:26:45.294146,skipped
+423,Heid Music,0,2026-01-15T17:26:45.294146,skipped
+420,Brickcraft,0,2026-01-15T17:26:45.294146,skipped
+449,Let's Go Fishing Supplies,0,2026-01-15T17:26:45.294146,skipped
+454,M&M Beauty Supply & Wigs,0,2026-01-15T17:26:45.294146,skipped
+459,Thrifty Boutique,0,2026-01-15T17:26:45.294146,skipped
+463,Funke & Company,0,2026-01-15T17:26:45.294146,skipped
+466,SLV Home Services,0,2026-01-15T17:26:45.294146,skipped
+469,Fastlane Raceway LLC,0,2026-01-15T17:26:45.294146,skipped
+448,Bricks & Minifigs Blaine,0,2026-01-15T17:26:45.294146,skipped
+473,Sportsmen U.S.A.,0,2026-01-15T17:26:45.294146,skipped
+455,Kitchen Chicago,0,2026-01-15T17:26:45.294146,skipped
+465,Groesbeck Public Library,0,2026-01-15T17:26:45.294146,skipped
+480,My Sewing Room,0,2026-01-15T17:26:45.294146,skipped
+453,Sanwa Farmer's Market,0,2026-01-15T17:26:45.294146,skipped
+470,Phelps Community Center,0,2026-01-15T17:26:45.294146,skipped
+478,Ice Arena,0,2026-01-15T17:26:45.294146,skipped
+481,Dortoni Bakery and Cafe,25,2026-01-15T17:26:45.294997,success
+485,Main Street Antique Mall,0,2026-01-16T11:01:51.648958,skipped
+488,Shirley's Sewing,0,2026-01-16T11:01:51.648958,skipped
+491,Isaak's International,0,2026-01-16T11:01:51.648958,skipped
+493,Misty's Plant Based Foods,0,2026-01-16T11:01:51.648958,skipped
+490,Camp Rainey Mountain,0,2026-01-16T11:01:51.648958,skipped
+487,Marblehead Mercantile,0,2026-01-16T11:01:51.648958,skipped
+498,Baudette Floral And Gifts,0,2026-01-16T11:01:51.648958,skipped
+502,Green Country Inn,0,2026-01-16T11:01:51.648958,skipped
+506,Shull Storage,0,2026-01-16T11:01:51.648958,skipped
+501,Airsoft Station,0,2026-01-16T11:01:51.648958,skipped
+511,Leigh Motor Services,0,2026-01-16T11:01:51.648958,skipped
+507,Mountain Harvest Kitchen,0,2026-01-16T11:01:51.648958,skipped
+514,YWCA Greater Lafayette,0,2026-01-16T11:01:51.648958,skipped
+517,Horizons Unlimited,0,2026-01-16T11:01:51.648958,skipped
+525,The Tea Spot,0,2026-01-16T11:01:51.648958,skipped
+529,R & D Sports Collectibles,0,2026-01-16T11:01:51.648958,skipped
+530,Fred's Shed,0,2026-01-16T11:01:51.648958,skipped
+532,Kinokuniya New York,0,2026-01-16T11:01:51.648958,skipped
+534,Chill Shaved Ice,0,2026-01-16T11:01:51.648958,skipped
+527,Dandy,0,2026-01-16T11:01:51.648958,skipped
+537,Keep Pushing Skate Shop,0,2026-01-16T11:01:51.648958,skipped
+540,Three Dog Bakery Kingston,0,2026-01-16T11:01:51.648958,skipped
+541,Frahm House,0,2026-01-16T11:01:51.648958,skipped
+546,Catch-My-Thrift,0,2026-01-16T11:01:51.648958,skipped
+553,The Magic Shop,0,2026-01-16T11:01:51.648958,skipped
+548,Utensil Kitchenware,0,2026-01-16T11:01:51.648958,skipped
+555,Angelwing Needle Arts,0,2026-01-16T11:01:51.648958,skipped
+562,TC's in the Valley,0,2026-01-16T11:01:51.648958,skipped
+484,Equine Exchange Tack Shop,26,2026-01-16T11:01:51.651713,success
+483,Moxie Malas,26,2026-01-16T11:01:51.651713,success
+482,Heavy Brewing,26,2026-01-16T11:01:51.651713,success
+486,ETX Travel LLC,26,2026-01-16T11:01:51.651713,success
+489,Sis-Q Meadows Camp,26,2026-01-16T11:01:51.651713,success
+492,Guntur Kitchen,26,2026-01-16T11:01:51.651713,success
+494,888 INT'L MARKET & CAFE,26,2026-01-16T11:01:51.651713,success
+495,Demented Skate Shop,26,2026-01-16T11:01:51.651713,success
+496,Cardinal Coffee Roasters,26,2026-01-16T11:01:51.651713,success
+499,Gamers Geekery & Tavern,26,2026-01-16T11:01:51.651713,success
+503,Henry's Tree Farm,26,2026-01-16T11:01:51.651713,success
+497,Great American Pinball,26,2026-01-16T11:01:51.651713,success
+500,Forward Foods,26,2026-01-16T11:01:51.651713,success
+504,Picture Lake Campground,26,2026-01-16T11:01:51.651713,success
+505,Barn Hill Engraving,26,2026-01-16T11:01:51.651713,success
+508,Mile High Pines Camp,26,2026-01-16T11:01:51.651713,success
+509,PhotoSynthesis,26,2026-01-16T11:01:51.651713,success
+510,Bad Fast Hobbies,26,2026-01-16T11:01:51.651713,success
+516,Amped Coffee Company,26,2026-01-16T11:01:51.651713,success
+513,Tremont Floral Supplies,26,2026-01-16T11:01:51.651713,success
+515,Terror Falls Haunted Farm,26,2026-01-16T11:01:51.651713,success
+512,Charleston Carriage Works,26,2026-01-16T11:01:51.651713,success
+519,Whitecap Kayak,26,2026-01-16T11:01:51.651713,success
+520,Kiski Valley Uniforms,26,2026-01-16T11:01:51.651713,success
+518,Corsica River Yacht Club,26,2026-01-16T11:01:51.651713,success
+521,Remnants of Magic,26,2026-01-16T11:01:51.651713,success
+524,Outlaw Distillery,26,2026-01-16T11:01:51.651713,success
+522,Morgan's Mill,26,2026-01-16T11:01:51.651713,success
+523,Sposa Bella Bridal,26,2026-01-16T11:01:51.651713,success
+526,Package Right Corporation,26,2026-01-16T11:01:51.651713,success
+533,Circus Kaput,26,2026-01-16T11:01:51.651713,success
+528,Kickapoo Tea Room,26,2026-01-16T11:01:51.651713,success
+531,Peak Medical Equipment,26,2026-01-16T11:01:51.651713,success
+535,BB Riverboats,26,2026-01-16T11:01:51.651713,success
+538,Frank's Lock and Key,26,2026-01-16T11:01:51.651713,success
+539,Speakeasy Saloon,26,2026-01-16T11:01:51.651713,success
+536,Pepperplex,26,2026-01-16T11:01:51.651713,success
+543,JP's on the Wharf,26,2026-01-16T11:01:51.651713,success
+547,Buc's Lagoon,26,2026-01-16T11:01:51.651713,success
+545,Sedona Art Studios,26,2026-01-16T11:01:51.651713,success
+542,Hazel & Bee Organics,26,2026-01-16T11:01:51.651713,success
+544,Seco Spice,26,2026-01-16T11:01:51.651713,success
+551,Bow Tie Creamery,26,2026-01-16T11:01:51.651713,success
+552,PLate,26,2026-01-16T11:01:51.651713,success
+550,Steady Services LLC,26,2026-01-16T11:01:51.651713,success
+549,The Sallie House,26,2026-01-16T11:01:51.651713,success
+554,Lacey's Catering,26,2026-01-16T11:01:51.651713,success
+556,Duluth Kitchen Co.,26,2026-01-16T11:01:51.651713,success
+558,O P Taylor's,26,2026-01-16T11:01:51.651713,success
+559,Tifa Chocolate & Gelato,26,2026-01-16T11:01:51.651713,success
+563,Lydia's Closet Consortium,0,2026-01-21T00:07:15.611060,skipped
+565,The Game Store,0,2026-01-21T00:07:15.611060,skipped
+570,Stull's Country Store,0,2026-01-21T00:07:15.611060,skipped
+574,Bloom Hobby Center,0,2026-01-21T00:07:15.611060,skipped
+564,Sierra Chef,27,2026-01-21T00:07:15.611627,success
+557,Shading Texas,27,2026-01-21T00:07:15.611627,success
+560,Super Studio,27,2026-01-21T00:07:15.611627,success
+561,ABB Spravato Treatment Center,27,2026-01-21T00:07:15.611627,success
+566,Party and Print,27,2026-01-21T00:07:15.611627,success
+567,Hidden Adventures ks.,27,2026-01-21T00:07:15.611627,success
+569,Frame and Flash Studios,27,2026-01-21T00:07:15.611627,success
+568,kilo's BoneYard,27,2026-01-21T00:07:15.611627,success
+571,Suspend,27,2026-01-21T00:07:15.611627,success
+572,Arizona Drum Shop,27,2026-01-21T00:07:15.611627,success
+573,Elly's Gifts,27,2026-01-21T00:07:15.611627,success
+575,Hill Country Pet Resort,28,2026-01-21T00:09:15.052478,success
+577,Barn Door Event Rentals,28,2026-01-21T00:09:15.052478,success
+576,Native Brew Works,28,2026-01-21T00:09:15.052478,success
+578,Cane River Candy Co,28,2026-01-21T00:09:15.052478,success
+585,Outer Limits Brewing,0,2026-01-23T01:55:07.899076,skipped
+590,Dottavio Italian House,0,2026-01-23T01:55:07.899076,skipped
+580,A & N Dog Boarding LLC,29,2026-01-23T01:55:07.899436,success
+582,Quality Car Stereo,29,2026-01-23T01:55:07.899436,success
+579,San Juan Soda Co,29,2026-01-23T01:55:07.899436,success
+583,Phoenix Cleaners,29,2026-01-23T01:55:07.899436,success
+581,Scraps of Love,29,2026-01-23T01:55:07.899436,success
+586,Front Street Cafe,29,2026-01-23T01:55:07.899436,success
+587,Gallimods Hobby Shop,29,2026-01-23T01:55:07.899436,success
+589,Hapkido Fighting Arts,29,2026-01-23T01:55:07.899436,success
+588,Blue Heaven Ice Cream,29,2026-01-23T01:55:07.899436,success
+584,Rio Valley Canning Co,29,2026-01-23T01:55:07.899436,success
+595,Cinderella Tours & Travel,0,2026-01-23T01:55:34.260873,skipped
+600,Out Back Water Gardens,0,2026-01-23T01:55:34.260873,skipped
+601,Evergreen Acres LLC,0,2026-01-23T01:55:34.260873,skipped
+602,Intelligent Robotics Lab,0,2026-01-23T01:55:34.260873,skipped
+592,Red Bridge Event Center,30,2026-01-23T01:55:34.261577,success
+593,Old Mill Winery,30,2026-01-23T01:55:34.261577,success
+594,McGonigle's Local Produce,30,2026-01-23T01:55:34.261577,success
+591,Comstock Seed,30,2026-01-23T01:55:34.261577,success
+596,Crimson Clover Floral,30,2026-01-23T01:55:34.261577,success
+599,Valley Isle Chocolate,30,2026-01-23T01:55:34.261577,success
+606,Cheap O Depot II,0,2026-01-23T12:56:22.046660,skipped
+615,Central Boxing Gym,0,2026-01-23T12:56:22.046660,skipped
+616,SoulCycle Ann Arbor,0,2026-01-23T12:56:22.046660,skipped
+622,Burns Hardware Co,0,2026-01-23T12:56:22.046660,skipped
+623,Merly's Trading Post,0,2026-01-23T12:56:22.046660,skipped
+624,Ngo Limit Fitness,0,2026-01-23T12:56:22.046660,skipped
+604,Betty's Country Store,31,2026-01-23T12:56:22.048349,success
+597,West Chester Orthodontics,31,2026-01-23T12:56:22.048349,success
+603,Mi Familia Market LLC,31,2026-01-23T12:56:22.048349,success
+605,Detours,31,2026-01-23T12:56:22.048349,success
+598,Weaver's Stove & Patio,31,2026-01-23T12:56:22.048349,success
+609,Florida Drone Supply,31,2026-01-23T12:56:22.048349,success
+610,Snipes Machine LLC,31,2026-01-23T12:56:22.048349,success
+608,SWEET PEA FLORIST,31,2026-01-23T12:56:22.048349,success
+612,Serenity Hobbies Norwich,31,2026-01-23T12:56:22.048349,success
+607,Arise Autism Center,31,2026-01-23T12:56:22.048349,success
+611,Willoway Nurseries,31,2026-01-23T12:56:22.048349,success
+613,Riverbend Pet Spa,31,2026-01-23T12:56:22.048349,success
+614,Bordenaro's Meat Market,31,2026-01-23T12:56:22.048349,success
+617,Highland Hiker,31,2026-01-23T12:56:22.048349,success
+618,Olive Cart,31,2026-01-23T12:56:22.048349,success
+632,WV Kicks,0,2026-01-23T14:00:40.463808,skipped
+639,Texas Home & Garden,0,2026-01-23T14:00:40.463808,skipped
+640,Hobby Lobby,0,2026-01-23T14:00:40.463808,skipped
+641,Teddy Rice,0,2026-01-23T14:00:40.463808,skipped
+649,Little Giggles Daycare,0,2026-01-23T14:00:40.463808,skipped
+650,Pro Star Rental of Waco,0,2026-01-23T14:00:40.463808,skipped
+655,Sunshine Shop,0,2026-01-23T14:00:40.463808,skipped
+654,Mama Chic Maternity,0,2026-01-23T14:00:40.463808,skipped
+652,Trudeau Corporation,0,2026-01-23T14:00:40.463808,skipped
+657,The Math Learning Center,0,2026-01-23T14:00:40.463808,skipped
+656,Children's World,0,2026-01-23T14:00:40.463808,skipped
+659,Running Warehouse,0,2026-01-23T14:00:40.463808,skipped
+665,Lin Supply,0,2026-01-23T14:00:40.463808,skipped
+664,Audio Express,0,2026-01-23T14:00:40.463808,skipped
+661,Peninsula Medical Center,0,2026-01-23T14:00:40.463808,skipped
+667,Midway Grocery,0,2026-01-23T14:00:40.463808,skipped
+672,Adrienne's,0,2026-01-23T14:00:40.463808,skipped
+671,Ageless Men's Health,0,2026-01-23T14:00:40.463808,skipped
+675,Polk Children's Clinic,0,2026-01-23T14:00:40.463808,skipped
+676,A Acceptance Center,0,2026-01-23T14:00:40.463808,skipped
+669,GhostLine Kitchens,0,2026-01-23T14:00:40.463808,skipped
+674,Electric Shuffle Chicago,0,2026-01-23T14:00:40.463808,skipped
+677,The Natural Health Clinic,0,2026-01-23T14:00:40.463808,skipped
+681,Bearskin Meadow Camp DYF,0,2026-01-23T14:00:40.463808,skipped
+682,Smith Hardware,0,2026-01-23T14:00:40.463808,skipped
+689,Terra Bella Xpress,0,2026-01-23T14:00:40.463808,skipped
+692,Coustie Bar,0,2026-01-23T14:00:40.463808,skipped
+693,Studio 22 Photography,0,2026-01-23T14:00:40.463808,skipped
+697,Hinkley's Farm Stand,0,2026-01-23T14:00:40.463808,skipped
+703,Moclips Country Store,0,2026-01-23T14:00:40.463808,skipped
+704,The Mill Bakery,0,2026-01-23T14:00:40.463808,skipped
+626,Pratt Hobby Shop,32,2026-01-23T14:00:40.465613,success
+625,Gary's on Main,32,2026-01-23T14:00:40.465613,success
+620,Camp Southern Ground,32,2026-01-23T14:00:40.465613,success
+621,The Keeping Room,32,2026-01-23T14:00:40.465613,success
+627,The Bridgeside Market,32,2026-01-23T14:00:40.465613,success
+629,The Frame Service,32,2026-01-23T14:00:40.465613,success
+630,Gardener's Orchard LLC,32,2026-01-23T14:00:40.465613,success
+619,Medical Home Care,32,2026-01-23T14:00:40.465613,success
+628,Audio Midwest,32,2026-01-23T14:00:40.465613,success
+631,Steel's Used Books,32,2026-01-23T14:00:40.465613,success
+633,Sixteen Bricks,32,2026-01-23T14:00:40.465613,success
+635,Riverdale Travel,32,2026-01-23T14:00:40.465613,success
+636,Kitchen Table,32,2026-01-23T14:00:40.465613,success
+634,Impact Athletic,32,2026-01-23T14:00:40.465613,success
+637,Backstreet Music Shop,32,2026-01-23T14:00:40.465613,success
+642,Waterbury Flea Market,32,2026-01-23T14:00:40.465613,success
+638,Hidden Gem Studios,32,2026-01-23T14:00:40.465613,success
+643,Celeste Aerial Arts,32,2026-01-23T14:00:40.465613,success
+646,Action Awning,32,2026-01-23T14:00:40.465613,success
+644,Herbal Planet,32,2026-01-23T14:00:40.465613,success
+645,Grounds for Hope Cafe,32,2026-01-23T14:00:40.465613,success
+651,WML AQUATICS,32,2026-01-23T14:00:40.465613,success
+648,Rise n Ride Club,32,2026-01-23T14:00:40.465613,success
+647,Incredible Inflatables,32,2026-01-23T14:00:40.465613,success
+653,Mastersonville Furniture,32,2026-01-23T14:00:40.465613,success
+658,Custom Theaters of Ely,32,2026-01-23T14:00:40.465613,success
+662,15 Olives,32,2026-01-23T14:00:40.465613,success
+660,Game On Cafe & Lounge,32,2026-01-23T14:00:40.465613,success
+663,Open Road Mobility,32,2026-01-23T14:00:40.465613,success
+666,Zup's Food Market,32,2026-01-23T14:00:40.465613,success
+668,Rocklin Bottle Shop,32,2026-01-23T14:00:40.465613,success
+673,Malawi Aquatics,32,2026-01-23T14:00:40.465613,success
+670,Camp Sonshine - Solaris,32,2026-01-23T14:00:40.465613,success
+679,Smokin Woods BBQ Fresno,32,2026-01-23T14:00:40.465613,success
+678,Playground For Kids,32,2026-01-23T14:00:40.465613,success
+680,Chantilly Lace,32,2026-01-23T14:00:40.465613,success
+684,Living Art Dance Studios,32,2026-01-23T14:00:40.465613,success
+683,Camden Carriage Company,32,2026-01-23T14:00:40.465613,success
+685,Cattle & Bakes,32,2026-01-23T14:00:40.465613,success
+686,What Cheer Flea Market,32,2026-01-23T14:00:40.465613,success
+687,Austin Air Cruisers,32,2026-01-23T14:00:40.465613,success
+688,KooChooLoo Baby,32,2026-01-23T14:00:40.465613,success
+691,Glen Manor Vineyards,32,2026-01-23T14:00:40.465613,success
+694,Central Iowa Bible Camp,32,2026-01-23T14:00:40.465613,success
+695,B C Bonsai,32,2026-01-23T14:00:40.465613,success
+690,San Ysidro Self Storage,32,2026-01-23T14:00:40.465613,success
+696,Chrome Fitness,32,2026-01-23T14:00:40.465613,success
+699,Zeldenrust Farm Market,32,2026-01-23T14:00:40.465613,success
+701,AquaRealm Aquarium & Pets,32,2026-01-23T14:00:40.465613,success
+700,The Encore Center,32,2026-01-23T14:00:40.465613,success
+709,Hana Ranch Store,0,2026-01-23T17:30:26.489307,skipped
+707,Plug and Play Gaming Cafe,0,2026-01-23T17:30:26.489307,skipped
+717,Market Eatery Food Hall,0,2026-01-23T17:30:26.489307,skipped
+721,Ten Wasp Brewing Company,0,2026-01-23T17:30:26.489307,skipped
+718,Tarian Group,0,2026-01-23T17:30:26.489307,skipped
+723,Miller Travel Center,0,2026-01-23T17:30:26.489307,skipped
+702,Kara Chocolates,33,2026-01-23T17:30:26.490953,success
+706,Yoga Soul Wellness Center,33,2026-01-23T17:30:26.490953,success
+705,Sandbar Sports Grill,33,2026-01-23T17:30:26.490953,success
+708,Leche 4 Life Lactation,33,2026-01-23T17:30:26.490953,success
+698,Smarter Summer Camp,33,2026-01-23T17:30:26.490953,success
+710,Patina Joe,33,2026-01-23T17:30:26.490953,success
+711,Goshen Theatre Project,33,2026-01-23T17:30:26.490953,success
+712,Anchor Bay Packaging Corporation,33,2026-01-23T17:30:26.490953,success
+714,East Falls Glassworks,33,2026-01-23T17:30:26.490953,success
+713,The Mud House,33,2026-01-23T17:30:26.490953,success
+715,369 Wellness Center,33,2026-01-23T17:30:26.490953,success
+716,NextGen Acting,33,2026-01-23T17:30:26.490953,success
+719,McNamara Florist,33,2026-01-23T17:30:26.490953,success
+722,P.A. Tent Rental LLC,33,2026-01-23T17:30:26.490953,success
+720,Nuts Outdoors,33,2026-01-23T17:30:26.490953,success
+725,Uncover Vintage,33,2026-01-23T17:30:26.490953,success
+731,Toying Around,0,2026-01-23T17:43:09.087721,skipped
+732,Level Up Games & Hobbies,0,2026-01-23T17:43:09.087721,skipped
+729,Haley Makay Events,34,2026-01-23T17:43:09.088487,success
+726,Tevepaugh Orchards,34,2026-01-23T17:43:09.088487,success
+728,Forsberg Flowers,34,2026-01-23T17:43:09.088487,success
+727,Dogwood Animal Shelter,34,2026-01-23T17:43:09.088487,success
+724,Pilates Connection,34,2026-01-23T17:43:09.088487,success
