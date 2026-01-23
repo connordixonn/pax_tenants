@@ -1,0 +1,29 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Sunrise Landscaping Corporation,2da79523-1160-4d79-a7c5-e611be5d6926,37863f65-0317-431a-9a70-2965448ad3ba,sunriselandsca48881.onmicrosoft.com,86d9b3e0-c264-4fce-8b8c-fbf7cde9accf,2026-01-15,2026-02-14,2026-01-22
+Success,Box Cafe,2f1bdf19-bf79-47cd-a347-ec8d14819b19,35454c16-208c-47c9-bf15-924184f1d225,boxcafe28129.onmicrosoft.com,9dfd91ee-7ea1-4763-a21d-17717b63a596,2026-01-15,2026-02-14,2026-01-22
+Success,Rustler Hat Co.,18e136ba-f6dd-464a-8688-cec2d7d47e50,c3a36d6c-43ac-49e2-9046-8c44755a7359,rustlerhatco24276.onmicrosoft.com,14514d37-c182-444a-8c69-90c2d4928910,2026-01-15,2026-02-14,2026-01-22
+Success,Tipsy Mermaid Boutique,d8f9bc35-9234-4a3f-a45d-663d5c139b0f,5574665a-b45b-40cf-879a-39e10e968567,tipsymermaidbo97197.onmicrosoft.com,20f26205-7a8e-48ac-9373-55acf5fdaf6e,2026-01-15,2026-02-14,2026-01-22
+Success,Red Stick Reads,067e198b-a37f-4b48-9e01-65f786eceaf4,a3550918-9dcd-46d5-beb4-797d4a3a1652,redstickreads00740.onmicrosoft.com,e3636dcc-2522-4428-8030-1c23d5a9b657,2026-01-15,2026-02-14,2026-01-22
+Success,Comal Coffee,b07f545f-3a8a-4eb9-93c2-e342115cf9cc,5fbfc06c-88a0-4c22-a37e-29dfc2f8dcef,comalcoffee29533.onmicrosoft.com,56b59cb7-afaf-49d4-8ddb-43cefd6b0e23,2026-01-15,2026-02-14,2026-01-22
+Success,Stella Clothing,687cb754-524a-4578-8a10-bab04f556a5b,1f43eb76-6534-43f7-8522-3b7f00dfa645,stellaclothing38828.onmicrosoft.com,3e5a45ed-884b-4ac5-a998-6f2ac87a62fb,2026-01-15,2026-02-14,2026-01-22
+Success,Slow North,bdffea10-f316-4319-b683-6b62dc7520fc,621a09a9-58ac-4d17-8e08-882d63b1c639,slownorth17721.onmicrosoft.com,d75d478b-c8f9-46c2-a836-59d4e8a56166,2026-01-15,2026-02-14,2026-01-22
+Success,Sewing Center,0416513b-b7ae-4bd9-88d1-045f6feed5b1,a5eb2293-a708-4eec-9b91-6d75970e696c,sewingcenter16242.onmicrosoft.com,2f4443d5-7105-4049-a40b-efd626268970,2026-01-15,2026-02-14,2026-01-22
+Success,Weirdoughs Bakery & Café,a89f2be0-bc0b-4363-9c97-3474e8eeb70b,43dc90b3-0be2-420d-8cf5-24ba95d13c56,weirdoughsbake88955.onmicrosoft.com,9f650225-4b24-4a4f-bc58-789aa31c3fd2,2026-01-15,2026-02-14,2026-01-22
+Success,Songbird Artistry,0b527d8e-4800-4b2b-8ad6-68cb747ca31a,00b0c224-e2a9-468f-9a9a-2ba9df4bc35c,songbirdartist06697.onmicrosoft.com,743131fd-9077-425f-abb1-c4528efc1ded,2026-01-15,2026-02-14,2026-01-22
+Success,Premier Popcorn,5902babb-5d4e-43e8-b73b-4b539e569e1f,bc102e9e-36b7-4125-9bde-c990496fb6c9,premierpopcorn31657.onmicrosoft.com,fe77b254-4b82-4649-b98c-12654180b008,2026-01-15,2026-02-14,2026-01-22
+Success,I Like You Too,c2358098-9734-4154-ae15-36fbe43967a6,63db4da7-6d89-4b0f-a7e7-085633460d04,ilikeyoutoo28981.onmicrosoft.com,0df34db3-779f-42f5-80fa-329cf12defe3,2026-01-15,2026-02-14,2026-01-22
+Success,Pretty Pop Boutique,ef2c0da8-c731-4d01-92ee-4f99c96714a8,e5ed2585-d269-4ce7-9152-cb9c9381b0bc,prettypopbouti00134.onmicrosoft.com,5332bc4e-e99e-41bb-bd88-b6dae2919918,2026-01-15,2026-02-14,2026-01-22
+Success,Peace of the Earth,3206c960-bdfb-477a-b763-7130a14b31a3,ae89ea4b-7222-42ff-aef5-ba36d8e9964c,peaceoftheeart20042.onmicrosoft.com,7d551037-67c1-4a46-9883-7f1861eaf8bd,2026-01-15,2026-02-14,2026-01-22
+Success,Wo's Custom Tailoring | Alterations | Suits & Wedding Gowns | Upper East Side,4c440938-f666-4adb-a191-ffc36f28a9dd,beb764e5-4c33-40e0-a640-49f92d6c5450,woscustomtailo35050.onmicrosoft.com,fdcbbb22-cd00-4baf-8d2a-28867c6f6d98,2026-01-15,2026-02-14,2026-01-22
+Success,Organic Man Coffee Trike,66929a5e-0237-4566-af38-40f0c46fb84a,c460473c-c652-4192-8854-95218532c022,organicmancoff19168.onmicrosoft.com,6a67a99d-97e7-4de4-9312-8fe7bc368b14,2026-01-15,2026-02-14,2026-01-22
+Success,Idido's Coffee and Social House,3346f72b-4104-4642-8985-b9d25ab412a6,333ada10-5d36-4caa-8812-4e5b9f257761,ididoscoffeean39617.onmicrosoft.com,c3c6a926-9c8f-4f05-a710-889a76d90e2c,2026-01-15,2026-02-14,2026-01-22
+Success,Furnace Skate Shop,feec0388-4585-4713-8f62-637256b4f0b4,7c28f56d-63cc-4b15-bb45-9b76263d0469,furnaceskatesh32052.onmicrosoft.com,cae5d85e-b429-4b83-9d04-0e14472ec6d7,2026-01-15,2026-02-14,2026-01-22
+Success,MJ Dispensary,54d9f4e9-002a-449a-ad24-19b83c745262,db621c2d-dd41-4e65-8762-36b111362168,mjdispensary88006.onmicrosoft.com,8845f5a4-884c-49d9-b5a1-0de2fa3d2d6b,2026-01-15,2026-02-14,2026-01-22
+Success,Parnassus Books,96da4b1f-f8a4-4af3-88b2-5f0065916750,e17260f2-d210-48f6-a74e-ce98aa608bad,parnassusbooks98221.onmicrosoft.com,479fb131-f667-4058-85fa-e5e482751111,2026-01-15,2026-02-14,2026-01-22
+Success,Carmichael's Bookstore,faa04350-99b0-4711-aac1-a524d6dcf6ae,14fd3f0c-15d5-430b-b287-42f148ab837c,carmichaelsboo46426.onmicrosoft.com,29e8da77-cd0d-4ac3-ab31-ad41846f5f16,2026-01-15,2026-02-14,2026-01-22
+Success,The Lynx Books,59e10e5c-f9dc-4e8c-b9a3-852f41df438e,e08069f5-8fac-4757-976b-56a5ad7124d9,thelynxbooks95997.onmicrosoft.com,c655d341-5b76-4be7-868f-b483842331ef,2026-01-15,2026-02-14,2026-01-22
+Success,The Ripped Bodice,b35c27ca-15ce-44ac-9652-8e2080e0be57,f8c7666a-e279-4e83-8464-f78aaf8f1bac,therippedbodic75478.onmicrosoft.com,73569fca-650a-4181-861f-123939ef0ba2,2026-01-15,2026-02-14,2026-01-22
+Success,King's English Bookshop,4f818152-5d43-4610-97e9-a363b903a62e,abe8ab05-6aa4-4377-b993-ff36aac1d237,kingsenglishbo73054.onmicrosoft.com,bdeba1bc-b04e-4d82-b3dd-2313acc024f5,2026-01-15,2026-02-14,2026-01-22
+Success,Harriet & Oak,8f4ddef1-5781-4e2b-82e1-3676ea8fe4d9,b580ac44-90fb-4c3e-b9a8-71c0ddec77db,harrietoak96890.onmicrosoft.com,42f71e4d-c669-4a32-8368-06e599120491,2026-01-15,2026-02-14,2026-01-22
+Success,Old Firehouse Books,a23f2d4a-6a03-416a-a4b4-f6b32e255352,4c90043d-be00-41b0-bf0f-c9e7c838e71a,oldfirehousebo01568.onmicrosoft.com,77961952-12f7-4876-976e-31e6c9bff539,2026-01-15,2026-02-14,2026-01-22
+Success,City Lights Booksellers & Publishers,c82ddde2-81fc-406b-b773-7f99b3e9e41e,c919c10f-536b-45d6-832f-e19fde67c6a7,citylightsbook01624.onmicrosoft.com,79611c69-2d2f-41c3-a630-404553a89a39,2026-01-15,2026-02-14,2026-01-22

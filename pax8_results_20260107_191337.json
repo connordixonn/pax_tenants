@@ -1,0 +1,52 @@
+[
+  {
+    "company": "Lane\u2019s Quickie Tacos",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "Casa De Falafel",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "Meld Kitchen & Sandwich Bar",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "Del Campo Empanadas",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "Blue Sky Tax Services",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "Green Thumb Landscaping",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "Elm Street Accounting",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "The Cozy Spoon Cafe",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Oasis Massage & Wellness",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  },
+  {
+    "company": "Fresh Cut Lawn Care",
+    "status": "Failed",
+    "error": "Contact creation failed"
+  }
+]

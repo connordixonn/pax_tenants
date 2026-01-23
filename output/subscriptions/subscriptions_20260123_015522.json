@@ -1,0 +1,100 @@
+[
+  {
+    "company": "San Juan Soda Co",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Quality Car Stereo",
+    "company_id": "c29be225-86d0-47fe-be42-b7a08d13974c",
+    "contact_id": "26d7d56d-d3cc-401a-b261-0b88365dee1f",
+    "tenant_domain": "qualitycarster48713.onmicrosoft.com",
+    "order_id": "ce1b0e53-d3c6-44d6-a2e7-4c19375e3599",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "Phoenix Cleaners",
+    "company_id": "a5ea147e-29b7-4c2d-9cf1-220a3e796a8c",
+    "contact_id": "612fcbec-b252-45be-a674-2946ca7a7715",
+    "tenant_domain": "phoenixcleaner14786.onmicrosoft.com",
+    "order_id": "19f82f56-787e-4dd0-8b50-3686f6b2ef99",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "Scraps of Love",
+    "company_id": "d46c5fe1-bfaa-4a60-81d5-14b9fce7f409",
+    "contact_id": "f434bdd3-e7fa-49a5-84c9-280ad8b3c6b5",
+    "tenant_domain": "scrapsoflove28897.onmicrosoft.com",
+    "order_id": "efc11237-3be2-4650-a19b-6e2c4c015604",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "A & N Dog Boarding LLC",
+    "company_id": "e263cd76-d7a1-4d85-a97c-b1cbcdaca911",
+    "contact_id": "f39cc801-c9dc-40a4-8089-ccdb4a09fc3d",
+    "tenant_domain": "andogboardingl26889.onmicrosoft.com",
+    "order_id": "0d2d1ec4-86aa-4e47-8795-624655dfce68",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "Front Street Cafe",
+    "company_id": "ec9c26d1-28e6-47f5-91c3-90782372bb43",
+    "contact_id": "dc4ce3e1-9b3c-47c2-acb4-b1f7caccd0c6",
+    "tenant_domain": "frontstreetcaf23548.onmicrosoft.com",
+    "order_id": "bece6c8e-35a4-4245-a68c-088076c2cce5",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "company": "Blue Heaven Ice Cream",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Rio Valley Canning Co",
+    "company_id": "ef9afa73-375c-4301-bcd9-878e28ca4113",
+    "contact_id": "5f8fde19-4091-4350-90a5-822c4f9c4251",
+    "tenant_domain": "riovalleycanni06148.onmicrosoft.com",
+    "order_id": "a5d491ff-b4ab-4def-b75b-63cc9d7657ec",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "Gallimods Hobby Shop",
+    "company_id": "8274a706-6320-4009-bd3e-f9372e2e5fa1",
+    "contact_id": "35f4c5bb-c686-4fd8-a4d8-75746a781f9d",
+    "tenant_domain": "gallimodshobby74846.onmicrosoft.com",
+    "order_id": "e5fa78b1-9af3-40c0-993b-f885311218d0",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "Hapkido Fighting Arts",
+    "company_id": "3cf95e16-def4-42d2-a2b6-e4bb2bca9869",
+    "contact_id": "830993e7-c24c-4602-a4fb-1b1f9ea0d226",
+    "tenant_domain": "hapkidofightin82138.onmicrosoft.com",
+    "order_id": "27f2fa4f-9159-440a-a13e-cd5852c00e00",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  }
+]

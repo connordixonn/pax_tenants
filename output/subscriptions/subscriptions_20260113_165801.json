@@ -1,0 +1,37 @@
+[
+  {
+    "company": "Elk Creek Cafe + Aleworks",
+    "status": "Skipped",
+    "error": "Already has active subscription",
+    "company_id": "4388f52e-0e0a-4341-8f4d-76c978743582",
+    "existing_subscription_id": "9c345587-7b47-40a7-9efc-10bddf5b9ac0"
+  },
+  {
+    "company": "The Meandering Mallard Coffee House",
+    "status": "Skipped",
+    "error": "Already has active subscription",
+    "company_id": "d5fcf973-3f92-4d55-801b-04a60afbf9dc",
+    "existing_subscription_id": "5f81155b-449d-413b-91d4-b17a81ad135c"
+  },
+  {
+    "company": "Backfin Blue Catering",
+    "status": "Skipped",
+    "error": "Already has active subscription",
+    "company_id": "021654eb-c95b-42ec-b2da-057d622ab769",
+    "existing_subscription_id": "49b45854-23a5-491a-8147-0caaf9d33971"
+  },
+  {
+    "company": "Rumble & Associates, Inc.",
+    "status": "Skipped",
+    "error": "Already has active subscription",
+    "company_id": "e169b899-159a-4571-b8dd-f75722d92ff6",
+    "existing_subscription_id": "f63bc4b8-4748-4048-8665-c5774357d4fc"
+  },
+  {
+    "company": "Seidel & Associates",
+    "status": "Skipped",
+    "error": "Already has active subscription",
+    "company_id": "29c08f06-507e-4437-8124-20585d89ceac",
+    "existing_subscription_id": "e14162c5-bc42-4f17-9ca4-653f06a5e729"
+  }
+]

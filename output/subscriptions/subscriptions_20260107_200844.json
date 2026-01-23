@@ -1,0 +1,64 @@
+[
+  {
+    "company": "Henry Street Deli Mart",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "status": "Success",
+    "created_at": "2026-01-07T20:08:39.699594",
+    "company_name": "Anchor Accounting & Tax",
+    "company_id": "25358985-6941-4b15-8c3b-51a65619fd75",
+    "company_address": "1228 Progressive Drive, Chesapeake, VA 23320",
+    "company_website": "https://anchoraccountingandtax.com/",
+    "company_phone": "209-639-6449",
+    "contact_id": "cbfaff4d-781b-40d1-a860-aba5ffdce122",
+    "contact_first_name": "Sara",
+    "contact_last_name": "Wan",
+    "contact_email": "sarawan934@gmail.com",
+    "product_id": "b2286d6e-4d50-40b5-b60b-b7dce26bf423",
+    "product_name": "Exchange Online (Plan 1) [NCE]",
+    "order_id": "62431ab1-3428-4d8b-a1b2-608e90057661",
+    "tenant_domain": "anchoraccounti78614.onmicrosoft.com",
+    "subscription_start_date": "2026-01-07",
+    "subscription_end_date": "2026-02-06",
+    "cancellation_window_end": "2026-01-14",
+    "commitment_term": "Monthly",
+    "commitment_id": "c5bab94b-9eb4-4646-a737-bcf0f0ea8f87",
+    "billing_term": "Monthly",
+    "quantity": 1,
+    "api_response": {
+      "id": "62431ab1-3428-4d8b-a1b2-608e90057661",
+      "companyId": "25358985-6941-4b15-8c3b-51a65619fd75",
+      "createdDate": "2026-01-08",
+      "orderedBy": "Pax8Partner",
+      "isScheduled": false,
+      "lineItems": [
+        {
+          "id": "382faea1-4bcd-4fb4-b780-e0f0879cafa8",
+          "subscriptionId": "759eead5-7c6e-46de-acb7-fa7a36393e9c",
+          "productId": "b2286d6e-4d50-40b5-b60b-b7dce26bf423",
+          "commitmentTermId": "c5bab94b-9eb4-4646-a737-bcf0f0ea8f87",
+          "provisionStartDate": "2026-01-08T01:08:36.000Z",
+          "billingTerm": "Monthly",
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "company": "Willow Wood Market Cafe",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Horizon Tax & Advisory",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Garden Path Lawn",
+    "status": "Failed",
+    "error": "Company creation failed"
+  }
+]

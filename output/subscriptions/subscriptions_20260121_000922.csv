@@ -1,0 +1,5 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Hill Country Pet Resort,f375e8ae-b17b-4704-9222-2d4c8d4aa1c2,acd85dbe-200b-47a6-b280-4e700555b285,hillcountrypet47034.onmicrosoft.com,7e289fbd-d5c7-4f75-ae9b-dc6324ae7117,2026-01-21,2026-02-20,2026-01-28
+Success,Barn Door Event Rentals,caa77ff2-97ed-4853-b6ee-d30fd5243191,519d9c8d-78eb-4a05-a133-0ce2822d4fc8,barndooreventr83352.onmicrosoft.com,c10d360c-926a-472a-a5f7-07c8e757bff9,2026-01-21,2026-02-20,2026-01-28
+Success,Native Brew Works,28fef9f1-f09a-4f05-ba2b-0dd10e589757,2b164dd3-e500-43f2-ace8-7de9782e4fbf,nativebrewwork39329.onmicrosoft.com,1f2c21cf-8017-4aa4-8c28-d24c3d5b2e31,2026-01-21,2026-02-20,2026-01-28
+Success,Cane River Candy Co,c9551a37-2675-49b8-aff2-e858f9e766e6,4d957dd8-ba09-4294-ae26-9e14735b55d5,canerivercandy63777.onmicrosoft.com,36a997c5-6a2f-445a-b9aa-26f5f7609982,2026-01-21,2026-02-20,2026-01-28

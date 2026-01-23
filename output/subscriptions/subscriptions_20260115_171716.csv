@@ -1,0 +1,11 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,2 Floyd's southern kitchen,3172ae5f-1738-4f1e-aaad-d5a530008dc3,9664c5ac-56f4-4d27-9249-ad3cb7dbac61,2floydssouther38019.onmicrosoft.com,bb0faa36-2172-4690-8290-316a356378b5,2026-01-15,2026-02-14,2026-01-22
+Success,The Legacy Dance Studio,789242e3-910b-471d-b05e-08b159510af8,6bede4d1-9c89-45ef-85a8-31ac0a06ce0d,thelegacydance65520.onmicrosoft.com,ee969ca6-1faf-4ab6-8e8b-b6be86a3a9fd,2026-01-15,2026-02-14,2026-01-22
+Success,Doc's Bohemian Cue Inc,00ad3117-a791-4cd1-aaf8-6039dbbfb3f8,0bf8cb57-793e-4126-89f0-67036a5fe31e,docsbohemiancu78040.onmicrosoft.com,0d625c1d-1246-4456-8324-d7dba68d7f6e,2026-01-15,2026-02-14,2026-01-22
+Success,RayFit,2b7237e7-6894-48ba-96f8-b67873015964,63dfe91b-21fd-4ab5-94ba-d1fa0853a5ea,rayfit80600.onmicrosoft.com,af34ade2-a756-4ad8-9255-c65e1969047a,2026-01-15,2026-02-14,2026-01-22
+Success,Security Lock & Alarm Inc,b2af59cb-18d8-4a80-af78-2c141a1665e7,d7d7bff8-e394-40c9-a5b2-8dcc7e1623f4,securitylockal94777.onmicrosoft.com,67f302b3-2bb0-4f70-8407-25a96242fd6f,2026-01-15,2026-02-14,2026-01-22
+Success,Books Comics & Things,091cfd03-539b-4672-be0b-82232a66145e,2799b7c1-1e4b-40f9-974d-d3888182df6a,bookscomicsthi40833.onmicrosoft.com,af64d8c6-acea-4cb7-b0b9-68e79bd7213b,2026-01-15,2026-02-14,2026-01-22
+Success,Annata Wine Bar,b07ff786-994a-43a5-a8f7-97f1630b1485,9fd17d00-cbe0-4c84-a9d4-2aab7dbc6c86,annatawinebar26603.onmicrosoft.com,eba98808-3e15-418a-af44-54e748d03ed9,2026-01-15,2026-02-14,2026-01-22
+Success,Southeastern Expeditions,9c959441-667e-4fa5-8c11-6707238f8d41,801b9ba1-944c-4cc8-a45b-797b42a82ade,southeasternex17162.onmicrosoft.com,67eb2553-38b8-4918-a688-bcb62b966294,2026-01-15,2026-02-14,2026-01-22
+Success,Sports World Card Shop,561ae1d2-4b95-47cc-9779-e5c9f8cb1f1a,24c7d7a2-5a80-4a31-a078-9c30cc939c8d,sportsworldcar11767.onmicrosoft.com,bf302957-2f51-42d3-b635-db0080e608ef,2026-01-15,2026-02-14,2026-01-22
+Success,Darumaya,258ad9b8-8a30-47b6-aff6-bcf64926d1e8,45a3d6fb-d5fa-4c33-b2df-afcbe5670d70,darumaya18705.onmicrosoft.com,db020412-8562-47ba-a810-22c5b14b10db,2026-01-15,2026-02-14,2026-01-22

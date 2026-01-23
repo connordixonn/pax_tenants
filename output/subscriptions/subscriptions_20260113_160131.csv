@@ -1,0 +1,2 @@
+company_name,company_id,contact_email,contact_first_name,contact_last_name,tenant_domain,order_id,product_name,subscription_start_date,subscription_end_date,cancellation_window_end,commitment_term,billing_term,quantity,status,created_at
+Anderson Bradshaw Tax Consultants,a4fa8662-1283-4c42-91f2-9920ce5148c6,harpergibbska@gmail.com,Harper,Gibbs,andersonbradsh99511.onmicrosoft.com,2a429e33-c664-4500-9bb5-ab7ab15f2b91,Microsoft 365 Business Basic (no Teams) [NCE],2026-01-13,2026-02-12,2026-01-20,Monthly,Monthly,1,Success,2026-01-13T16:01:02.810248

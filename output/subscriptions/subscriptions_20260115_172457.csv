@@ -1,0 +1,10 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Summit Financial Advisors,e6b89ef1-2d0f-4483-949d-2346a2b8f543,80776583-c05c-496c-b572-d4a22569b762,summitfinancia77922.onmicrosoft.com,fd1f2df4-c9d0-4882-a860-379bd997cef5,2026-01-15,2026-02-14,2026-01-22
+Success,Front Royal Wines,b1bc2441-2339-4142-a958-48da58449da3,c9982a0c-2b90-45c3-81a4-679b04be35e8,frontroyalwine92684.onmicrosoft.com,2c40723f-a8b0-408b-8d5b-31968951ed12,2026-01-15,2026-02-14,2026-01-22
+Success,Nellie & Lo,090d19f0-a7d1-46be-ac64-a33c14122159,2f463073-fafd-4091-b9fc-6908b9e27c27,nellielo11262.onmicrosoft.com,67dcdbc1-45cf-439c-9ccb-c027f54a0bc7,2026-01-15,2026-02-14,2026-01-22
+Success,Betsy's Billiards,0f4e4f7b-b204-49c4-a4f0-3882765391f2,98583d2f-f6da-43ce-93b7-7e2233c92c52,betsysbilliard59942.onmicrosoft.com,12bc2d3e-5e16-4add-9385-9b93d6c735fd,2026-01-15,2026-02-14,2026-01-22
+Success,J-icon,297ba426-647f-4985-b93f-42433cdb3e3a,e3c7c1eb-6eb1-4956-8479-976dfad96410,jicon09775.onmicrosoft.com,060b8e78-c2d6-457d-9781-3b2cd322736c,2026-01-15,2026-02-14,2026-01-22
+Success,York Wellness Pharmacy,6b2d35a4-e527-4389-8ece-110d4a82aa25,94ee369b-c8f1-42dd-ae9d-3bf1065ad29c,yorkwellnessph14469.onmicrosoft.com,bacb9386-895b-4222-b472-fa55c88726bd,2026-01-15,2026-02-14,2026-01-22
+Success,Cal Farm & Home,ef7aab92-b010-496b-9403-f482af90909b,6e8a6de4-852e-4144-93ff-41753462e016,calfarmhome90876.onmicrosoft.com,b549b9a9-c2dd-4dad-9473-b7bde454e2ac,2026-01-15,2026-02-14,2026-01-22
+Success,Lake Dog and their People,920f9d4c-9fb0-46b8-bc68-012065ab7fa2,5592e2e3-3f3f-4094-afdd-c7504ca8f408,lakedogandthei88158.onmicrosoft.com,14536305-96c8-4393-b6f1-bbed11eb801f,2026-01-15,2026-02-14,2026-01-22
+Success,Orson Gygi,ff9b8a54-be3c-4e72-b6ec-812b00ba927e,a4cfc1ca-9975-4ff9-a7f8-39941bc843e5,orsongygi22428.onmicrosoft.com,2885478d-3ae4-4e50-a791-fee6acdd759e,2026-01-15,2026-02-14,2026-01-22

@@ -1,0 +1,262 @@
+[
+  {
+    "status": "Success",
+    "company_name": "P&J Landscaping and Tree Service LLC",
+    "company_id": "e1c9983e-364c-4715-b06b-16aa71d9221e",
+    "contact_id": "1862e96a-8892-4c93-9388-a6bbf75ce5c0",
+    "tenant_domain": "pjlandscapinga00208.onmicrosoft.com",
+    "order_id": "9ce8f872-8634-4f3c-a4f7-9d8b640cd504",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Mayan Landscaping LLC",
+    "company_id": "c278fa97-b164-4a55-aba0-41d5ff38f27e",
+    "contact_id": "15ed65f4-711a-4b03-90ce-aaa35209a9e0",
+    "tenant_domain": "mayanlandscapi61578.onmicrosoft.com",
+    "order_id": "679f087b-fc84-4d9b-a441-575a808e7ecc",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Evergreen Tax Services & Accounting",
+    "company_id": "03f0e23b-88f4-48d1-9f84-d8fce8c6220b",
+    "contact_id": "97c8740c-7d9e-4284-bec6-13549585143c",
+    "tenant_domain": "evergreentaxse44818.onmicrosoft.com",
+    "order_id": "e6bdbae6-1c73-4383-98ce-4e912dd437fb",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Cozy Corner Restaurant & Pancake House",
+    "company_id": "67d28844-5383-4f75-9a06-6e53da157ea4",
+    "contact_id": "a48c5af6-330a-4853-ba4b-defac9e62b8f",
+    "tenant_domain": "cozycornerrest34568.onmicrosoft.com",
+    "order_id": "2a6c36e0-2b7b-41ff-90ed-3b0ff95b1265",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "company": "Azure Bistro",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "company": "HAWTHORNE & WOOD",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "company": "Mayan Landscaping LLC",
+    "status": "Skipped",
+    "error": "Has subscription"
+  },
+  {
+    "status": "Success",
+    "company_name": "SummitView CPAs",
+    "company_id": "06d80b33-e66e-4cfb-aee9-15db7a536b72",
+    "contact_id": "515cc2fe-3f57-425f-9cc6-05e75d466aee",
+    "tenant_domain": "summitviewcpas11931.onmicrosoft.com",
+    "order_id": "58da1da9-4590-4359-9fb1-9148f7679e32",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "company": "All Day Caf\u00e9",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Lighthouse CPAs PA",
+    "company_id": "da70fe00-59fa-4285-8c20-2d4226a354f9",
+    "contact_id": "5a256bd9-8c1d-4cf0-abd1-bb52f13ac5c5",
+    "tenant_domain": "lighthousecpas94176.onmicrosoft.com",
+    "order_id": "888cbbc0-e63e-4cbc-843f-3771d120cea5",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Clear Path Tax Strategies",
+    "company_id": "1d5ad2b0-b860-403a-a8be-2300d0a4adfe",
+    "contact_id": "eab884b2-5c3a-47c2-9fbc-99cd3451cbfa",
+    "tenant_domain": "clearpathtaxst81243.onmicrosoft.com",
+    "order_id": "7dd71e0e-fbc1-44be-861a-fd3952b63e44",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "company": "Capital City Professional Services llc",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Riverport Grille",
+    "company_id": "a92a76e5-41c6-4075-a81c-7d8dcf8881f7",
+    "contact_id": "020c0fdc-ffd3-4d8b-95e6-9ce68b0c33cf",
+    "tenant_domain": "riverportgrill26780.onmicrosoft.com",
+    "order_id": "6835de0f-0502-4fac-885d-236ad2381a0c",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "company": "APEX Tax & Small Business Advisors",
+    "status": "Failed",
+    "error": "Company creation"
+  },
+  {
+    "company": "Southwest Landscaping Materials",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Connecticut Accounting & Tax Services",
+    "company_id": "43e3eca0-28a1-440e-a29a-c7de476d6b7b",
+    "contact_id": "eb23c9cb-06e0-45f2-85d2-51fb4974a7f7",
+    "tenant_domain": "connecticutacc90861.onmicrosoft.com",
+    "order_id": "b2839a95-2212-44b0-9b5e-2cca4bd622c5",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Copperline",
+    "company_id": "8e76420a-ca10-42cd-9c22-e56e7c4cabbf",
+    "contact_id": "c7a42066-9e2e-45f6-a194-cccc6b4fc607",
+    "tenant_domain": "copperline05838.onmicrosoft.com",
+    "order_id": "d7a9258f-0f14-4ef7-b44b-95ff5a2dabc3",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Oakwood Tax & Accounting Solutions, LLC",
+    "company_id": "1e6ffb1e-1bdc-47c3-8418-4d466e61435e",
+    "contact_id": "b31ba7a7-74fa-4bab-a379-0119978dc842",
+    "tenant_domain": "oakwoodtaxacco81152.onmicrosoft.com",
+    "order_id": "74e19a6e-f66d-458c-8d5d-bee7b18e04fd",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "company": "Chester-Andover Family Center",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "The Coffee Bar",
+    "company_id": "33442408-0528-476d-9db6-2069378385fa",
+    "contact_id": "fca5844d-dae3-458a-ba63-dcebdf5a0725",
+    "tenant_domain": "thecoffeebar09056.onmicrosoft.com",
+    "order_id": "fe06ebf4-b577-4542-9678-2b1e8dbbf527",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Next Chapter Bookstore",
+    "company_id": "994072ea-2794-4241-9600-06d1c36d2582",
+    "contact_id": "e75b5a32-b7c6-4c76-af51-067b519285b2",
+    "tenant_domain": "nextchapterboo12494.onmicrosoft.com",
+    "order_id": "1f363e5d-515c-4f2d-97df-720d009ca0c5",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Alternative Fuel Coffee House",
+    "company_id": "161e19ea-9154-4bcd-a20c-958ead1ae7b1",
+    "contact_id": "d71dc0d7-177e-4c7b-bfa0-fe52439cb2ba",
+    "tenant_domain": "alternativefue93787.onmicrosoft.com",
+    "order_id": "e81c8701-4ef4-4c86-bafa-ac5c3ada2a04",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "The Coffee House",
+    "company_id": "15fed9f3-29d4-4ec6-baee-9c2452dc06d7",
+    "contact_id": "740d7258-44e3-4e33-a08c-e6422d2f8c90",
+    "tenant_domain": "thecoffeehouse94618.onmicrosoft.com",
+    "order_id": "713683c3-91c0-45b2-82c3-87efb5e44c57",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "New Leaf Florist & Flower Delivery",
+    "company_id": "9d732b63-f1f0-4a1e-bd28-4fd004525aee",
+    "contact_id": "6b62b285-1950-4ecc-8916-8fb2350c4236",
+    "tenant_domain": "newleafflorist45217.onmicrosoft.com",
+    "order_id": "7139b989-cbfb-497d-9f63-4dc38fd9699f",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Huffman Floral Inc",
+    "company_id": "e913e55d-5c05-4571-959e-23bb7c484710",
+    "contact_id": "afd97075-d065-4ed3-ad05-0426182412d5",
+    "tenant_domain": "huffmanflorali36098.onmicrosoft.com",
+    "order_id": "3ce7a38e-a6fd-4a30-90af-77f64ed38a2f",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Foster's Flowers",
+    "company_id": "df0e9686-3d0b-4963-90cb-cc4156101b5f",
+    "contact_id": "9d01269b-e8b1-423b-a3a5-3370eab9c350",
+    "tenant_domain": "fostersflowers90986.onmicrosoft.com",
+    "order_id": "d971c452-b770-4e04-97ef-77edc9b430bc",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "The Rusty Willow Florist & Gifts",
+    "company_id": "9343056e-2244-49b3-9bf9-8f7e15dcd03e",
+    "contact_id": "a13b57d8-1b20-435a-ae91-edc1047e34be",
+    "tenant_domain": "therustywillow15131.onmicrosoft.com",
+    "order_id": "93276341-ec39-43c1-ae89-3489b7385b2b",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Vintage Rose Boutique & Flower Shop",
+    "company_id": "2966789f-610d-4098-a500-027fd2be8bff",
+    "contact_id": "703c0820-2a8d-49c6-a691-d27abcc64cc4",
+    "tenant_domain": "vintagerosebou96801.onmicrosoft.com",
+    "order_id": "29d471ae-bae7-4141-918a-5030d7464b8d",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "status": "Success",
+    "company_name": "Dortoni Bakery and Cafe",
+    "company_id": "b107bc2e-7ca2-47d9-828e-29dff5a53583",
+    "contact_id": "742bde7f-d6bf-466f-872f-fafbfad7666a",
+    "tenant_domain": "dortonibakerya39527.onmicrosoft.com",
+    "order_id": "ef744a38-a59b-4a9c-a14b-27e25d91bcab",
+    "start_date": "2026-01-15",
+    "end_date": "2026-02-14",
+    "cancellation_window_end": "2026-01-22"
+  }
+]

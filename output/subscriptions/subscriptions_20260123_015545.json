@@ -1,0 +1,56 @@
+[
+  {
+    "company": "Comstock Seed",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "McGonigle's Local Produce",
+    "company_id": "05815008-6052-44fb-942c-3d09c3d1d916",
+    "contact_id": "b6806b7a-f41b-4146-8046-b45aba72c626",
+    "tenant_domain": "mcgoniglesloca69714.onmicrosoft.com",
+    "order_id": "f12e69e3-6e8d-4004-b8d2-e6a53965fdcf",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "Crimson Clover Floral",
+    "company_id": "1de1bcd6-d044-4df7-8b80-47ab1a6dc7fd",
+    "contact_id": "0c653f54-101a-44ae-9094-4bb14da7dab2",
+    "tenant_domain": "crimsoncloverf56387.onmicrosoft.com",
+    "order_id": "fb01b31f-eef8-4e96-b486-bc3079b26b9f",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "status": "Success",
+    "company_name": "Old Mill Winery",
+    "company_id": "189a962b-ed81-4e97-aa3e-6549c2e4f2ea",
+    "contact_id": "da89f68e-fbe7-4a9c-a507-ca12b7f14ed7",
+    "tenant_domain": "oldmillwinery36794.onmicrosoft.com",
+    "order_id": "fdc164f8-8fec-4531-b59b-078b7217eec2",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  },
+  {
+    "company": "Red Bridge Event Center",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Valley Isle Chocolate",
+    "company_id": "bcb1e5eb-221d-40d8-80c9-01a6740b770c",
+    "contact_id": "a0ef9b4f-52fc-4f22-9b25-1299ca5019d2",
+    "tenant_domain": "valleyislechoc47757.onmicrosoft.com",
+    "order_id": "5ccfc17d-1cc8-4796-bea0-b1ca8ac64e11",
+    "start_date": "2026-01-23",
+    "end_date": "2026-02-22",
+    "cancellation_window_end": "2026-01-30"
+  }
+]

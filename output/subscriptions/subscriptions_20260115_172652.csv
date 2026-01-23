@@ -1,0 +1,2 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Dortoni Bakery and Cafe,b107bc2e-7ca2-47d9-828e-29dff5a53583,742bde7f-d6bf-466f-872f-fafbfad7666a,dortonibakerya39527.onmicrosoft.com,ef744a38-a59b-4a9c-a14b-27e25d91bcab,2026-01-15,2026-02-14,2026-01-22

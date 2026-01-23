@@ -1,0 +1,14 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Smarter Summer Camp,23f1664f-9f43-4c17-9d0f-967cd64916ef,10760a97-68f1-4e99-8073-a8e24476cd5a,smartersummerc39598.onmicrosoft.com,4f8f0231-c727-45aa-a5af-164d7641aa64,2026-01-23,2026-02-22,2026-01-30
+Success,Kara Chocolates,cf75e4e7-60d1-4d16-addf-44f7d6ee064b,b98a0d9f-c3f0-4c58-89cf-1c1e93575826,karachocolates34777.onmicrosoft.com,be6d8208-0615-4cd5-bb7a-2ce88c975b97,2026-01-23,2026-02-22,2026-01-30
+Success,Sandbar Sports Grill,9b1f7c1d-5a11-4291-bd00-bf30cfe6d9ad,f939af51-ffde-4228-810e-9ad23435b1d1,sandbarsportsg82439.onmicrosoft.com,ee629e50-9433-4cf8-9136-a8b195c7edb2,2026-01-23,2026-02-22,2026-01-30
+Success,Yoga Soul Wellness Center,6abe469c-1a55-4a0c-a3f0-fff96504a3ab,3971ec1c-5c32-4967-ac51-5c5650e92e69,yogasoulwellne08694.onmicrosoft.com,b5604754-4a3e-4e5b-bbeb-a26e3a32bc0d,2026-01-23,2026-02-22,2026-01-30
+Success,East Falls Glassworks,85cf2abf-e457-4c75-ab83-2d49cea8bb1f,c56beb67-499e-4f14-9747-a4ef7f4defab,eastfallsglass20801.onmicrosoft.com,578b9723-0c55-4844-abcf-016859f9fbeb,2026-01-23,2026-02-22,2026-01-30
+Success,Patina Joe,a072ef5a-591a-43de-abec-d2b27075b387,68902cc0-93a9-48bc-b6d6-92e5151ac3ef,patinajoe82010.onmicrosoft.com,a6223334-8476-459a-86a4-14b8318805c2,2026-01-23,2026-02-22,2026-01-30
+Success,Anchor Bay Packaging Corporation,ba342cd5-5411-4242-975a-4233f577e94f,293beaff-83c9-4a01-91ea-5a6b6adebd6e,anchorbaypacka07617.onmicrosoft.com,d71ddfff-9eb9-463d-bc58-22c894d926f1,2026-01-23,2026-02-22,2026-01-30
+Success,Goshen Theatre Project,daf4b1dc-adca-4332-a075-40cb81990f2b,a46d418a-a201-431d-9600-4ec93be9f12f,goshentheatrep57845.onmicrosoft.com,512e6e58-142a-4235-97b9-699d716b2494,2026-01-23,2026-02-22,2026-01-30
+Success,NextGen Acting,95533dcd-ebed-4f33-ae5a-a30daf00817f,b315dd52-584e-49de-b0f7-3bd169fb073c,nextgenacting25398.onmicrosoft.com,4e5bfcb2-ea64-4e65-8143-7c6c72f2b378,2026-01-23,2026-02-22,2026-01-30
+Success,McNamara Florist,b1fa593a-b665-441e-867d-906bbdac1d21,3e398407-fccc-4d09-b91e-fa93f5f6313b,mcnamarafloris37332.onmicrosoft.com,9b8b29b7-06a1-4bed-b5b1-cb6243dd3098,2026-01-23,2026-02-22,2026-01-30
+Success,369 Wellness Center,abe1153e-fda0-4342-8c97-8c5815e87f6d,8e960663-4787-4943-ac03-1115a6c24f24,369wellnesscen82171.onmicrosoft.com,a88f1fe8-f687-4094-9b5d-d68a4217aa90,2026-01-23,2026-02-22,2026-01-30
+Success,Nuts Outdoors,0926cf42-1c77-4fff-a66b-b621fb11f799,55b1ea64-bdf2-4a04-9b77-a8598d085369,nutsoutdoors00697.onmicrosoft.com,b2cb02f7-d574-4f59-ada3-9986186d3394,2026-01-23,2026-02-22,2026-01-30
+Success,Uncover Vintage,32fd9623-0691-4f71-a8f3-a61e38ba0a8a,59d134cf-dd0c-4ca5-978b-a67618d4b8af,uncovervintage09872.onmicrosoft.com,1e536636-946d-4525-9ba2-87cf29f19cb0,2026-01-23,2026-02-22,2026-01-30

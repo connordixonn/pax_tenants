@@ -1,0 +1,3272 @@
+{
+  "synced_at": "2026-01-23T17:51:06.732331",
+  "companies": [
+    {
+      "company_id": "36f51dba-2194-49b9-8165-9800ec54c92d",
+      "company_name": "100th St. Corner Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c1c89b0a-7f0a-4baf-9737-2622be7a9f1f"
+      ]
+    },
+    {
+      "company_id": "3172ae5f-1738-4f1e-aaad-d5a530008dc3",
+      "company_name": "2 Floyd's southern kitchen",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8721005c-c02a-4b01-8c24-647d6ca66d0b"
+      ]
+    },
+    {
+      "company_id": "7618e376-c005-47ab-bc74-371fd8d46f65",
+      "company_name": "15 Olives",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "73638f74-f111-4d7d-99e8-27374e34df73"
+      ]
+    },
+    {
+      "company_id": "abe1153e-fda0-4342-8c97-8c5815e87f6d",
+      "company_name": "369 Wellness Center",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "52537923-c7b5-4e9c-8cd3-be7553b9bea2"
+      ]
+    },
+    {
+      "company_id": "aef8d453-e973-427a-8bf8-350f35019c84",
+      "company_name": "3D Chiropractic Clinic",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a55818f5-0f20-40e9-bf9b-63f5a3458bde"
+      ]
+    },
+    {
+      "company_id": "2eb08703-0be1-49b4-a4c8-476e73916f09",
+      "company_name": "888 INT'L MARKET & CAFE",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c8b2eebf-a551-49b8-9d55-cd9beec6d00d"
+      ]
+    },
+    {
+      "company_id": "fed58213-4a84-4fb3-b20b-5b80cf1367c4",
+      "company_name": "ABB Spravato Treatment Center",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "56caf1ad-4ac0-4702-90db-1c4d111af613"
+      ]
+    },
+    {
+      "company_id": "2a733c91-0977-4da0-ae46-a720c5903e7c",
+      "company_name": "A Cappella Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d997b7de-a348-4351-94c9-735af415a742"
+      ]
+    },
+    {
+      "company_id": "f5aa1391-ac1f-4f62-976e-a0e7a2e1355d",
+      "company_name": "ABC Computers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c6d4dab3-c568-4d0c-bf62-2b489b2b0400"
+      ]
+    },
+    {
+      "company_id": "4aa42ed3-ebb5-4413-aec5-bdf26ac90a45",
+      "company_name": "Action Awning",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3f770ae9-8944-494c-a794-c0f5dce227b8"
+      ]
+    },
+    {
+      "company_id": "a74227cc-cf8d-4277-9bd9-adde9ea14dd9",
+      "company_name": "A Grateful Massage",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "542b5f98-f7aa-4029-85ce-cdcb2fd41c99"
+      ]
+    },
+    {
+      "company_id": "3cadc061-b7b9-4e53-80e6-fa45bf671492",
+      "company_name": "All Hands Pottery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ff85bdea-1037-4145-9588-f0a23b1cc4a1"
+      ]
+    },
+    {
+      "company_id": "b1392639-69c4-4a03-8a8a-bd28850ab992",
+      "company_name": "Alabama Booksmith",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2f9cde0e-f102-4180-a2d1-42d1205cba91"
+      ]
+    },
+    {
+      "company_id": "73ddccd7-6ca8-4cb8-85c8-4a2cbd486b25",
+      "company_name": "Alan's Lawn & Garden Center - Santa Ana",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2fa0ea5c-4539-4bb8-a008-8cffa564f0ae"
+      ]
+    },
+    {
+      "company_id": "0a055905-37ee-43ad-af46-5ba66a5da35a",
+      "company_name": "All Seasons Landscape Maintenance",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c33433cf-5ea6-4ddd-bc43-4ebe01c6eb47"
+      ]
+    },
+    {
+      "company_id": "7a7b73f1-46f4-4427-aeaf-2da9a6704a90",
+      "company_name": "Amman Hookah Lounge and Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f61e5c31-995c-48bf-9195-919472c6d7e6"
+      ]
+    },
+    {
+      "company_id": "f01b4e3d-9b42-4b88-aaf8-8d36cb85a7a6",
+      "company_name": "Amped Coffee Company",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4e35dff3-15d8-4bf3-b830-31b7af30562a"
+      ]
+    },
+    {
+      "company_id": "161e19ea-9154-4bcd-a20c-958ead1ae7b1",
+      "company_name": "Alternative Fuel Coffee House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "51feb33b-8d63-4b4d-be80-ffc8813635a1"
+      ]
+    },
+    {
+      "company_id": "25358985-6941-4b15-8c3b-51a65619fd75",
+      "company_name": "Anchor Accounting & Tax",
+      "subscription_count": 3,
+      "subscription_ids": [
+        "759eead5-7c6e-46de-acb7-fa7a36393e9c",
+        "f459698f-1cf7-4916-a465-2830705a3154",
+        "167d4ecc-4f3d-408d-92cf-dc45c52f0bf1"
+      ]
+    },
+    {
+      "company_id": "e263cd76-d7a1-4d85-a97c-b1cbcdaca911",
+      "company_name": "A & N Dog Boarding LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "379aa39a-c452-44ec-8d48-b485cc8edc3b"
+      ]
+    },
+    {
+      "company_id": "ba342cd5-5411-4242-975a-4233f577e94f",
+      "company_name": "Anchor Bay Packaging Corporation",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a8eb9904-0ce4-4435-94ca-0fac0df4fd0d"
+      ]
+    },
+    {
+      "company_id": "b07ff786-994a-43a5-a8f7-97f1630b1485",
+      "company_name": "Annata Wine Bar",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1d4ce097-9785-4a1a-9c0d-c4f5b736fe27"
+      ]
+    },
+    {
+      "company_id": "789c3778-174c-4de9-8bda-63b9ba20ba43",
+      "company_name": "APEX Wealth Advisors",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "eb169986-e04f-432c-8d40-76eede58374d"
+      ]
+    },
+    {
+      "company_id": "ea2ba4ef-ad91-4d91-bc75-3b0b1281019d",
+      "company_name": "AquaRealm Aquarium & Pets",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bd4a0ff1-179f-4c24-9460-efba3e8c0dd7"
+      ]
+    },
+    {
+      "company_id": "ce84685d-4f2d-49a0-8d7a-3a7186ae14d0",
+      "company_name": "Arizona Drum Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b0cb58c7-e99c-45b4-a473-db66946244c3"
+      ]
+    },
+    {
+      "company_id": "83c315b3-90e4-47bd-b7a9-9ad4c7f3d348",
+      "company_name": "Arise Autism Center",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8e869530-bdd7-43e2-a67c-5111c6934000"
+      ]
+    },
+    {
+      "company_id": "5c8b7a7a-17c9-4e97-baee-bc8c44359867",
+      "company_name": "Arizona Honey",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3ed9d4de-37c9-4436-b86e-ca035efbbfa5"
+      ]
+    },
+    {
+      "company_id": "c3e4519f-670c-45a8-a392-6e0eb61d120a",
+      "company_name": "Around The Table",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6cfaf4d9-f622-4377-8be2-0d768232eada"
+      ]
+    },
+    {
+      "company_id": "0f9b04fb-4b05-4397-8d35-20d54736a006",
+      "company_name": "Aunt Alice's Kitchen",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "480de6d1-bd60-4360-8a80-f8f40e746b61"
+      ]
+    },
+    {
+      "company_id": "be18d4ad-d189-4f16-809f-c77af1358ee0",
+      "company_name": "Article Consignment Boutique",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4225cd82-8d38-405d-ba22-15f37b51ac29"
+      ]
+    },
+    {
+      "company_id": "c8400e68-3776-4e87-aa5b-6256411a0769",
+      "company_name": "Audio Midwest",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ce804a84-c85d-49a8-99c4-1a887130b9c2"
+      ]
+    },
+    {
+      "company_id": "e0d01a6a-1c88-42cb-9afb-d9f0e799a9ae",
+      "company_name": "Aubergine",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8385216d-41a4-47b5-b071-5127398d2dfd"
+      ]
+    },
+    {
+      "company_id": "5b65a7f2-7a84-4a17-975d-c11f201e056a",
+      "company_name": "Austin Air Cruisers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f878b9e6-50e6-4bdf-8a45-e695934004ad"
+      ]
+    },
+    {
+      "company_id": "3a2f8355-8da9-49de-9fd0-cb335b8b3e40",
+      "company_name": "Automated Financial Services",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ee56c9d5-d1b0-4c69-affc-b23368ce4187"
+      ]
+    },
+    {
+      "company_id": "b3f042d2-c7f6-4cb3-b08b-7c3b7c40df2a",
+      "company_name": "Backstreet Music Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2c4495a7-1011-47a1-b75d-d7658dc69802"
+      ]
+    },
+    {
+      "company_id": "021654eb-c95b-42ec-b2da-057d622ab769",
+      "company_name": "Backfin Blue Catering",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "49b45854-23a5-491a-8147-0caaf9d33971"
+      ]
+    },
+    {
+      "company_id": "d51df5d8-b8a9-460e-bcd5-2e8a59773b8a",
+      "company_name": "Bad Fast Hobbies",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "61793410-54a8-4a0d-84a6-b0f9cde99f58"
+      ]
+    },
+    {
+      "company_id": "7075fe1a-a33d-419f-949a-25f21d5916f8",
+      "company_name": "BARDA",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "10404229-d2a1-43df-a437-bc242ef0582c"
+      ]
+    },
+    {
+      "company_id": "caa77ff2-97ed-4853-b6ee-d30fd5243191",
+      "company_name": "Barn Door Event Rentals",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "14e44ced-0fa7-431f-9ead-f87236cd3c6e"
+      ]
+    },
+    {
+      "company_id": "8de98c63-4001-4291-9b2d-2fd402132bc8",
+      "company_name": "Barn Hill Engraving",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6cdb0a8e-0b53-4562-a0ae-ce1b8f787237"
+      ]
+    },
+    {
+      "company_id": "397268a7-761e-4ece-a21b-0954dff543d4",
+      "company_name": "BB Riverboats",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "33fbeb26-6f50-4e1a-b19b-fed36eecc57e"
+      ]
+    },
+    {
+      "company_id": "931d7695-eadd-407b-b494-cf6574ddbdf9",
+      "company_name": "B C Bonsai",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d6ff4300-31fb-4948-acd3-6d426bc9f781"
+      ]
+    },
+    {
+      "company_id": "151fc90f-1553-489b-836e-4d25f2e4bea1",
+      "company_name": "Bear Creek Winery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e19bb0b6-b0ee-4cf2-9b92-93112d74b98e"
+      ]
+    },
+    {
+      "company_id": "a910704f-c3de-4f2a-97a8-2d414639ef34",
+      "company_name": "Bella Luna",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "abf0ec4a-020a-44c7-8b12-953645f7ea2f"
+      ]
+    },
+    {
+      "company_id": "9102824c-2870-45a9-bae4-fbb899c4fe43",
+      "company_name": "Bear Pond Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "95a5a6e7-f15a-4639-a838-6b86dd9d7671"
+      ]
+    },
+    {
+      "company_id": "95e847c7-681a-47e3-a526-77df113da5ba",
+      "company_name": "Bent Paddle Brewing Co.",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "fdfb35fd-6b4d-4f1c-b413-0e237dfd5e90"
+      ]
+    },
+    {
+      "company_id": "a62e7e7d-a469-4323-b735-f7535c3c2368",
+      "company_name": "Bird in Hand",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "62c09ac7-6085-4584-99ab-159b3f67bc38"
+      ]
+    },
+    {
+      "company_id": "340abe1b-7746-49df-8fb7-8c1d0ec7bf13",
+      "company_name": "Betty's Country Store",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "27f4e9e1-b3e3-40da-b87f-b4d8c441f822"
+      ]
+    },
+    {
+      "company_id": "0f4e4f7b-b204-49c4-a4f0-3882765391f2",
+      "company_name": "Betsy's Billiards",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ecfd53bd-c25e-4ff8-93dc-543952dec9c5"
+      ]
+    },
+    {
+      "company_id": "12b6d37a-f19c-4154-b153-8f7b2bed3e1a",
+      "company_name": "Bisous",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "751971d5-6059-4358-865c-45beece8e031"
+      ]
+    },
+    {
+      "company_id": "89e9c59c-eb95-44b3-a2b7-57421163ffa3",
+      "company_name": "Blue Goose Fruit Market & Bakery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "46a7a3f6-9b5c-4402-a171-cbbff3e05698"
+      ]
+    },
+    {
+      "company_id": "cf13c648-2d3e-437a-928a-4a844fe4bdf8",
+      "company_name": "Blue Bicycle Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3efa92c4-febb-4cad-9c9a-75a107f12089"
+      ]
+    },
+    {
+      "company_id": "99df755a-3c16-4854-a5c6-fb13383fa81a",
+      "company_name": "Blue Bee Cider",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "72a17b1a-9fa9-4ec1-bd06-eb96e3f82e07"
+      ]
+    },
+    {
+      "company_id": "881733df-7008-4ab8-903c-29488fca0405",
+      "company_name": "Blue Sky Tax Services",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1bfe94ca-b77c-472f-9576-e4e961eb22de"
+      ]
+    },
+    {
+      "company_id": "eaba9c24-b64d-4154-a976-a1e2d8320e2e",
+      "company_name": "Bonanza Golf & Gifts",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a28a99aa-095a-4788-b190-40958de62103"
+      ]
+    },
+    {
+      "company_id": "091cfd03-539b-4672-be0b-82232a66145e",
+      "company_name": "Books Comics & Things",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b6266e93-6ffe-46c4-9a54-1133f6809bc4"
+      ]
+    },
+    {
+      "company_id": "8fe2a535-a318-4365-b619-60842d131f85",
+      "company_name": "Bookshop Santa Cruz",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "984971a0-4e7a-419f-8712-a8fe64c9d6d2"
+      ]
+    },
+    {
+      "company_id": "9df20d29-bec6-42d6-8faa-df67200de1c9",
+      "company_name": "Booksmith",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b47008e3-d943-48cb-a683-63235dcddd37"
+      ]
+    },
+    {
+      "company_id": "0fb9e475-e9f1-4497-a87d-9e50cb9216cd",
+      "company_name": "BoomHouse Studios",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7a02669c-5711-42b6-bedc-8d706399e010"
+      ]
+    },
+    {
+      "company_id": "a5433c64-011f-46f2-ad61-9020573cc88e",
+      "company_name": "Bordenaro's Meat Market",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d31d2ad5-81ad-495c-aa51-b21f7715c9c3"
+      ]
+    },
+    {
+      "company_id": "2f1bdf19-bf79-47cd-a347-ec8d14819b19",
+      "company_name": "Box Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "edec2279-a0ad-480a-b066-7163bdf21b65"
+      ]
+    },
+    {
+      "company_id": "5dc81b87-c769-40f6-8403-f4ebd5b43f9d",
+      "company_name": "Bow Tie Creamery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "882edebe-8500-4ec4-926c-cc320006a1b6"
+      ]
+    },
+    {
+      "company_id": "018127d1-b098-4010-8ebc-7cffe854689d",
+      "company_name": "Buc's Lagoon",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f2c2bb4b-c8f6-4a5d-b9c4-a665edfc7afd"
+      ]
+    },
+    {
+      "company_id": "ef7aab92-b010-496b-9403-f482af90909b",
+      "company_name": "Cal Farm & Home",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a42d148d-e8ac-47f7-a7db-d903d7201bc6"
+      ]
+    },
+    {
+      "company_id": "a79d680e-28f0-4011-ad28-3cad03442a22",
+      "company_name": "Buddha Mind Monastery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "01f02e39-4adc-4baa-a582-5967765ac71e"
+      ]
+    },
+    {
+      "company_id": "4181ad07-db7b-44b6-b6a4-5ed7189884ea",
+      "company_name": "Camden Carriage Company",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ee14c5b4-6be3-4bcb-8e03-32ffeea67a87"
+      ]
+    },
+    {
+      "company_id": "3ae5e0e8-3d20-4c2a-8262-156ad99324f4",
+      "company_name": "Camp Sonshine - Solaris",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "62f6c1c9-f269-4671-97df-3a5609e21e3c"
+      ]
+    },
+    {
+      "company_id": "3a67fc41-7f80-40ee-aa61-1bf350cd2ede",
+      "company_name": "Camp Southern Ground",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b72fce41-706e-4e23-b8e6-20875122fa82"
+      ]
+    },
+    {
+      "company_id": "c9551a37-2675-49b8-aff2-e858f9e766e6",
+      "company_name": "Cane River Candy Co",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3692509d-0efa-4a30-8a8f-c47183041390"
+      ]
+    },
+    {
+      "company_id": "a63c7d68-9ea7-4aa8-8b92-7f3763884627",
+      "company_name": "Cardinal Coffee Roasters",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bf7df364-166a-4580-84aa-6bfd1fb3b10e"
+      ]
+    },
+    {
+      "company_id": "faa04350-99b0-4711-aac1-a524d6dcf6ae",
+      "company_name": "Carmichael's Bookstore",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a3ba13c8-73db-4be8-a684-61306b1744e9"
+      ]
+    },
+    {
+      "company_id": "5f0b79a9-71f6-4f55-bdb1-9c1baaf1eb6d",
+      "company_name": "Cattle & Bakes",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b9d98291-b270-48a9-8321-4626ca2df968"
+      ]
+    },
+    {
+      "company_id": "b25b8e79-e10f-4e39-82b4-bcccdca210c0",
+      "company_name": "Celeste Aerial Arts",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1205d94e-bcd3-4c2b-bd94-31bd28829823"
+      ]
+    },
+    {
+      "company_id": "61f0775d-f80b-432b-8a06-254f22753195",
+      "company_name": "Casa De Falafel",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "41011151-bbe5-4a2d-bcf0-730f20c8e3a9"
+      ]
+    },
+    {
+      "company_id": "f3c4f873-3883-42cd-aedd-19dc45db9996",
+      "company_name": "Central Iowa Bible Camp",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3624bde8-be38-4368-9362-d693d7ed9559"
+      ]
+    },
+    {
+      "company_id": "0e426669-847e-4370-820f-dd36f04cdc14",
+      "company_name": "Central Texas Solar",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f9a32b0e-13db-41fe-aa52-719bc8ab8963"
+      ]
+    },
+    {
+      "company_id": "6268836d-de85-43ad-9e1e-be2c0213418a",
+      "company_name": "Charleston Carriage Works",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0e746d5e-31ec-4b0b-82cf-610a5bcc56f6"
+      ]
+    },
+    {
+      "company_id": "0fb909c2-d89d-43ca-b44f-3abc174347b8",
+      "company_name": "Chantilly Lace",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b6357e04-c346-4ed4-a6c9-43e1fdd0d8ce"
+      ]
+    },
+    {
+      "company_id": "a4944e17-506d-42e1-b995-8571756fa0ad",
+      "company_name": "Cherry Coffee Roasters - New Orleans",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b8fe3859-f0de-4d61-a1a8-98e5aa4dbd7f"
+      ]
+    },
+    {
+      "company_id": "51da0db4-9ae2-4e07-b4b9-a093c68f6011",
+      "company_name": "Cheese Board Collective Pizzeria",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2431c2eb-5d47-42a8-8af8-fc7482e90672"
+      ]
+    },
+    {
+      "company_id": "cfd2c004-3bd9-44e9-aac4-a17ed6bf2f8c",
+      "company_name": "Chrome Fitness",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "85fc5231-888d-487f-8fae-c5b9e5804674"
+      ]
+    },
+    {
+      "company_id": "b2fea6c2-3cb0-47d3-984f-ace715f0519b",
+      "company_name": "Ci Studios",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c491c53b-2af7-4c15-9a4a-7aece18b9cf1"
+      ]
+    },
+    {
+      "company_id": "c82ddde2-81fc-406b-b773-7f99b3e9e41e",
+      "company_name": "City Lights Booksellers & Publishers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8906652b-c19d-40a3-af86-6f3da6f7ce26"
+      ]
+    },
+    {
+      "company_id": "0cb1b916-193f-40d9-b314-8637b6193443",
+      "company_name": "Clear Creek Printers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7652a2f3-8733-4f38-80b6-7fc343f772f7"
+      ]
+    },
+    {
+      "company_id": "b07f545f-3a8a-4eb9-93c2-e342115cf9cc",
+      "company_name": "Comal Coffee",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6d52e719-f91f-41d2-8ac5-fc544e950e7a"
+      ]
+    },
+    {
+      "company_id": "0d4bd7e6-745c-4300-aacf-fcd6337e22d0",
+      "company_name": "Collected Works Bookstore & Coffeehouse",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "51334602-698f-47e8-886d-209e92270b3e"
+      ]
+    },
+    {
+      "company_id": "11e2fa26-841c-4664-a486-60d0fe975795",
+      "company_name": "Coaster Coffee",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1414e7c8-9da8-4759-8bc3-342655021a7c"
+      ]
+    },
+    {
+      "company_id": "3392b4a8-28c9-4674-ac46-03d5a64f31f7",
+      "company_name": "Compass Capital Management",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7a56d1d4-854d-484b-ad00-2c87dead15b6"
+      ]
+    },
+    {
+      "company_id": "eda9c7de-292e-4ae8-bf5f-acf2e16a850f",
+      "company_name": "Copper Fox Antiques",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "50a509e0-cffe-40ef-a4ae-7136df156f17"
+      ]
+    },
+    {
+      "company_id": "bbeaeafd-ef1e-4f67-9a1a-764258f347e0",
+      "company_name": "Corsica River Yacht Club",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "93883433-5944-46ce-be0f-a2ce28fead72"
+      ]
+    },
+    {
+      "company_id": "ceca607f-935e-418e-bd08-a1c7ffcb6988",
+      "company_name": "Creative Touch Petoskey",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ab6cbb15-e550-43c5-8ced-5e41ae5f2b52"
+      ]
+    },
+    {
+      "company_id": "1de1bcd6-d044-4df7-8b80-47ab1a6dc7fd",
+      "company_name": "Crimson Clover Floral",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c5264473-2f61-4e19-8706-3765ae1d8a71"
+      ]
+    },
+    {
+      "company_id": "c3ea9c51-c6f6-4926-94a7-031e098b2739",
+      "company_name": "Crown Wealth Management",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ea539fef-6902-4f03-b96f-28b3216a8494"
+      ]
+    },
+    {
+      "company_id": "4ed6e914-2e47-456a-9f17-7923d532b1b0",
+      "company_name": "Cultivate Coffee",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b8065973-cf84-4123-bbd2-8a5344182f1d"
+      ]
+    },
+    {
+      "company_id": "258ad9b8-8a30-47b6-aff6-bcf64926d1e8",
+      "company_name": "Darumaya",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "613689b9-50cc-4068-a617-cdace08e95e7"
+      ]
+    },
+    {
+      "company_id": "99c3265e-8740-4fdc-88ee-64b0530bbc11",
+      "company_name": "Custom Theaters of Ely",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b914bc7d-92c4-4d41-8fd6-53f0abdd15d8"
+      ]
+    },
+    {
+      "company_id": "9b4e0ab9-18a9-4b56-9bf8-5a384edfc33f",
+      "company_name": "Demented Skate Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ecd9ecae-d4d9-45c3-8261-00f141c884da"
+      ]
+    },
+    {
+      "company_id": "91d57d75-712a-4eac-8342-69a81862eeab",
+      "company_name": "Detours",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a4d35816-1739-44f8-ac27-89289c75d2c8"
+      ]
+    },
+    {
+      "company_id": "327e7e7a-257e-479c-bc97-07e2b8e2e6f6",
+      "company_name": "Detroit IT",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3e63e7b7-2866-40e3-af58-9a3493e0baae"
+      ]
+    },
+    {
+      "company_id": "a3c006c7-7509-49fc-b6e9-2f96a9f3af97",
+      "company_name": "Digital Pathway LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bf119a2a-161a-447d-91c2-69a01a445b31"
+      ]
+    },
+    {
+      "company_id": "00ad3117-a791-4cd1-aaf8-6039dbbfb3f8",
+      "company_name": "Doc's Bohemian Cue Inc",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e14cb007-6f5b-4872-8ce5-b2fc418e63e0"
+      ]
+    },
+    {
+      "company_id": "b107bc2e-7ca2-47d9-828e-29dff5a53583",
+      "company_name": "Dortoni Bakery and Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5c3487cb-a9f2-40a0-80b4-7915bd5724bb"
+      ]
+    },
+    {
+      "company_id": "9e6ddbad-717a-48da-8ff8-902285797b4a",
+      "company_name": "Dogwood Animal Shelter",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5dc6696f-de02-4816-9380-d67b9c9dad2d"
+      ]
+    },
+    {
+      "company_id": "783a392f-c2a9-46b8-81dc-15e2cbcb190e",
+      "company_name": "Driftless Books and Music",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4a006863-e2fb-4409-bfc4-6a67df76fb19"
+      ]
+    },
+    {
+      "company_id": "4def8c2a-f204-4d43-a4c8-3851f739bf08",
+      "company_name": "DWD Landscaping & Services LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "51704f40-12a3-4d80-9d73-370503cc6018"
+      ]
+    },
+    {
+      "company_id": "85cf2abf-e457-4c75-ab83-2d49cea8bb1f",
+      "company_name": "East Falls Glassworks",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "49139797-930b-4ac0-8bfa-0fb8e414cf6a"
+      ]
+    },
+    {
+      "company_id": "34aa31de-e3a5-4c4c-8782-7864659993b9",
+      "company_name": "Earth Works Plant Nursery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "df468a76-28c2-49e1-9c36-b4cd8f469472"
+      ]
+    },
+    {
+      "company_id": "4c579f61-a8d8-46d8-b1f3-b155db597638",
+      "company_name": "Eat Your Yard Jax, Inc.",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a98bfc3d-a4b8-49e8-b1e5-67b3e6bb03ab"
+      ]
+    },
+    {
+      "company_id": "598fd904-02a6-45af-8122-41e24f4a5125",
+      "company_name": "Ecstatic Expression Coffee Catering and Mobile Espresso Bar",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4f03802d-8563-43c8-afa7-7b234f8133e2"
+      ]
+    },
+    {
+      "company_id": "232089cb-08d5-41a7-8c14-4bbf1750f978",
+      "company_name": "Elements Laser Spa",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "05c6d780-51f6-4dee-99fe-abe4c9d567eb"
+      ]
+    },
+    {
+      "company_id": "80257e2e-9ede-4595-90aa-0cfb0053c8c7",
+      "company_name": "Elite Tax & Consulting Services",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "aa9c82bf-dbd9-4ecd-a056-8d4c2d2b321a"
+      ]
+    },
+    {
+      "company_id": "2890dec2-75b0-49fe-af61-6d73615e86c4",
+      "company_name": "Elite Tax Solutions Inc",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6b72c893-f14b-4d81-9dfc-777f6e321332"
+      ]
+    },
+    {
+      "company_id": "4388f52e-0e0a-4341-8f4d-76c978743582",
+      "company_name": "Elk Creek Cafe + Aleworks",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9c345587-7b47-40a7-9efc-10bddf5b9ac0"
+      ]
+    },
+    {
+      "company_id": "f231519b-ba02-4ba0-bda6-9c5e1173726a",
+      "company_name": "Elly's Gifts",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0a4279f1-7af6-414f-8e8d-0759eded0a4d"
+      ]
+    },
+    {
+      "company_id": "73924e98-8cfe-4f16-ba04-69ad92ce2e76",
+      "company_name": "Engine House Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f1087a90-adfa-4b4c-b6b5-8377993ab73d"
+      ]
+    },
+    {
+      "company_id": "5dc0da6b-fb9f-4456-8901-916a4c290488",
+      "company_name": "Eos & Nyx",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "133fe7ea-7928-423a-a8d5-0e4bd5749f97"
+      ]
+    },
+    {
+      "company_id": "9f9c9acc-ef08-4137-9466-bf7eb27b8626",
+      "company_name": "Equine Exchange Tack Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "59395612-690a-47ba-91e0-4de620ae2ffc"
+      ]
+    },
+    {
+      "company_id": "b0f625fe-6811-4248-a219-edf446acf40d",
+      "company_name": "ETX Travel LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "505745ce-7e62-437f-9c34-b64686204227"
+      ]
+    },
+    {
+      "company_id": "a2a3638f-c8e2-4247-8e6d-032ed64dfe22",
+      "company_name": "Evergreen Design Group",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "54aae45c-b7e2-476c-baa2-3f3cb39a7b51"
+      ]
+    },
+    {
+      "company_id": "5be1a65c-261f-479a-be6d-c34607ae9cef",
+      "company_name": "Florida Drone Supply",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "239e3639-00ce-4e0e-9bdb-d738a6dea780"
+      ]
+    },
+    {
+      "company_id": "3fa51d2f-22b6-41a5-bf5a-bf8a3fa4501c",
+      "company_name": "Fork & Spoon",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "976a4834-fc26-4175-b716-f3955915f3fe"
+      ]
+    },
+    {
+      "company_id": "d08b5557-3d0b-445e-8f66-6040bb7834e5",
+      "company_name": "Forsberg Flowers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f686cff7-2e57-4515-8663-0210a341062b"
+      ]
+    },
+    {
+      "company_id": "83e32a5e-343b-4630-8532-cb71af1e1a31",
+      "company_name": "Forward Foods",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "742dcf90-8c61-4379-a6f9-827e98ea393e"
+      ]
+    },
+    {
+      "company_id": "df0e9686-3d0b-4963-90cb-cc4156101b5f",
+      "company_name": "Foster's Flowers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "624cf56c-e1fa-4663-8df3-aaaf6b8acef2"
+      ]
+    },
+    {
+      "company_id": "b380ce76-608c-4337-827a-c101fa61f977",
+      "company_name": "FoxTale Book Shoppe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "eda7ec59-3cc3-4681-8872-ce9e60f412ac"
+      ]
+    },
+    {
+      "company_id": "c44a842c-2e87-47ad-89db-5a24e9a0ce38",
+      "company_name": "Frank's Lock and Key",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a3f6c969-e1f4-4d3a-88f4-2077598546de"
+      ]
+    },
+    {
+      "company_id": "b1bc2441-2339-4142-a958-48da58449da3",
+      "company_name": "Front Royal Wines",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1719ad95-bd07-4dd6-90ff-584962a86624"
+      ]
+    },
+    {
+      "company_id": "ec9c26d1-28e6-47f5-91c3-90782372bb43",
+      "company_name": "Front Street Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "55212ed3-dab6-4bcd-9573-d180ed64ef53"
+      ]
+    },
+    {
+      "company_id": "79f01b2c-b6f6-45e0-8f83-1d146e1bcbcd",
+      "company_name": "Full Circle Bookstore",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "35d908e6-0ec8-4d28-b6b5-107d550ed814"
+      ]
+    },
+    {
+      "company_id": "8274a706-6320-4009-bd3e-f9372e2e5fa1",
+      "company_name": "Gallimods Hobby Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "730a04f1-0ebb-443e-a870-d84e792b3c61"
+      ]
+    },
+    {
+      "company_id": "feec0388-4585-4713-8f62-637256b4f0b4",
+      "company_name": "Furnace Skate Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "aed993fb-fcdf-4e38-90d9-6776f68e19c0"
+      ]
+    },
+    {
+      "company_id": "d96d9fb4-8dd9-448b-a9c8-4ce2c1bebf03",
+      "company_name": "Game On Cafe & Lounge",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f9efc92d-9c17-438f-b5b1-acf8e2e34822"
+      ]
+    },
+    {
+      "company_id": "6303fc51-1d74-463a-9765-35da7b9843ef",
+      "company_name": "Gamers Geekery & Tavern",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bea0a024-c640-44bf-bc7d-19caf1bc29ad"
+      ]
+    },
+    {
+      "company_id": "d10ae1ff-25e7-45ce-9f9a-dba05bb39876",
+      "company_name": "Gardener's Orchard LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e055e6be-46e3-4ab4-b052-08aa4e28025e"
+      ]
+    },
+    {
+      "company_id": "642b5bb6-e0bc-401d-a2dd-27f3140a1488",
+      "company_name": "Garland Taylor CPA PC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c29cc3ff-20e6-469f-83b4-2f11b6019397"
+      ]
+    },
+    {
+      "company_id": "441add8b-c988-4ae7-b143-ee2d56c33838",
+      "company_name": "Gary's on Main",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "99d038fe-a937-45e6-b034-187efd633247"
+      ]
+    },
+    {
+      "company_id": "b0a4b55b-2197-421a-9bfa-7c00e96e7e6b",
+      "company_name": "Gather",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "aac9caa0-ba4d-496e-845c-ed80f061899e"
+      ]
+    },
+    {
+      "company_id": "155f1789-3e28-48ff-b3c7-07d052616339",
+      "company_name": "Gibson's Bookstore",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "db722b1c-3134-471d-b4df-028f2b1f0cfd"
+      ]
+    },
+    {
+      "company_id": "680bf927-0f08-43a2-ad05-7c661fe305dd",
+      "company_name": "Glasslight Studio",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "40ce6a3d-4c92-4e0c-a057-b495548246af"
+      ]
+    },
+    {
+      "company_id": "dffa3d55-09fb-44f3-97bd-96b1e6b9b859",
+      "company_name": "Glen Manor Vineyards",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c0a53ab6-33f4-4263-8be1-d4be7acf1853"
+      ]
+    },
+    {
+      "company_id": "daf4b1dc-adca-4332-a075-40cb81990f2b",
+      "company_name": "Goshen Theatre Project",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9f0a1396-a85e-4e5b-8e01-d8d172f5716b"
+      ]
+    },
+    {
+      "company_id": "a7f6ce4f-f87c-4c92-8f69-1d3db39c7112",
+      "company_name": "Great American Pinball",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2d1fa1a1-e763-4969-ab57-1beb877daf6a"
+      ]
+    },
+    {
+      "company_id": "7084a4ef-47dc-44ae-bd1a-b887048d03cb",
+      "company_name": "Green Earth Landworks LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8ac4d341-0978-455b-8fc2-052e50f9b3bf"
+      ]
+    },
+    {
+      "company_id": "4d969130-9e0f-4e1a-aebc-8f1d302ab52c",
+      "company_name": "Green Horizons Landscaping, LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b1d4f1ae-32e3-4f6a-ac80-625747d1aa1a"
+      ]
+    },
+    {
+      "company_id": "fe5fb163-2644-4d2c-b2a6-192c4b7c2634",
+      "company_name": "Greenlawn Farms",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "efd40f45-668a-44e7-8246-0e654f09c17d"
+      ]
+    },
+    {
+      "company_id": "f69706c0-84a5-49ad-bedf-1e946d471869",
+      "company_name": "Green Oasis Landscape & Design",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3218c8c3-d097-42bd-9811-19e4f7fe85d1"
+      ]
+    },
+    {
+      "company_id": "1fd547b1-a69a-4041-b8e1-ea848ccf8bf9",
+      "company_name": "Green Summit Landscape Management",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bce66e30-7868-4b09-ab17-89d7fce737d6"
+      ]
+    },
+    {
+      "company_id": "93757317-6d74-4aab-8cba-2c0ee9a48fcd",
+      "company_name": "Groceries Plus",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "42459884-188c-4c2e-9030-06014c2b5570"
+      ]
+    },
+    {
+      "company_id": "868355cb-1079-4ca5-b74b-200aeb0ed9a9",
+      "company_name": "Grounds for Hope Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "41631cae-e592-4d45-a194-ecc47924ea5c"
+      ]
+    },
+    {
+      "company_id": "fcd7b6ce-f6ce-42f3-a992-1c0888c7afa5",
+      "company_name": "Grounds For Thought",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a02b7747-b004-45c1-adf0-fcae31239488"
+      ]
+    },
+    {
+      "company_id": "5c03cbc5-b63c-4d71-b4bb-db4bd62bfdb0",
+      "company_name": "Guerrero's Landscape",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0cdad494-3581-48e0-afd8-93b60ac3121e"
+      ]
+    },
+    {
+      "company_id": "aa3a28ce-814b-4526-8bcc-6eac777bdaca",
+      "company_name": "Guntur Kitchen",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "11c15bba-8bf1-4082-9ff3-3abec47fa541"
+      ]
+    },
+    {
+      "company_id": "87fe0dfc-85d3-47d4-86b1-c192ef5c5fa0",
+      "company_name": "Haley Makay Events",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "46fc0c7a-7a4a-48f3-aa68-d83c8929d9d3"
+      ]
+    },
+    {
+      "company_id": "f467628c-8ffa-4a03-9bd2-5cbff96dbeae",
+      "company_name": "Hansen House Co",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "deaec283-d8f1-40f7-9c86-d0bdbb2e1fca"
+      ]
+    },
+    {
+      "company_id": "3cf95e16-def4-42d2-a2b6-e4bb2bca9869",
+      "company_name": "Hapkido Fighting Arts",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d0418c56-fe03-457a-a875-54a72d79ed85"
+      ]
+    },
+    {
+      "company_id": "28d88114-23c2-4366-91e3-c3b299baa394",
+      "company_name": "Harmony Group, Inc.",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "28fc11eb-9666-45f8-bec4-7ef0a64ee798"
+      ]
+    },
+    {
+      "company_id": "8f4ddef1-5781-4e2b-82e1-3676ea8fe4d9",
+      "company_name": "Harriet & Oak",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "887137cd-9d3e-4f7d-b8cb-a2738db2b803"
+      ]
+    },
+    {
+      "company_id": "ea2278e4-b8de-4d7b-b9c6-be15b21a19bd",
+      "company_name": "Harris Tax and Accounting PC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "dea59951-7f9c-4faf-b2dd-5779d460bba6"
+      ]
+    },
+    {
+      "company_id": "ad7850da-3bc7-4390-b398-ee2a4f4c3433",
+      "company_name": "Heavy Brewing",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9318ca63-0f0a-41e8-aafb-ee2b52c812cd"
+      ]
+    },
+    {
+      "company_id": "5bb813fa-b26a-46f7-8ebd-2a80e3fb9b79",
+      "company_name": "Henry's Tree Farm",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c52f6a36-12ae-40af-b704-63f113d154f9"
+      ]
+    },
+    {
+      "company_id": "88206892-ae4d-4785-a6a4-45a5994d50c6",
+      "company_name": "Henry Street Deli Mart",
+      "subscription_count": 2,
+      "subscription_ids": [
+        "3f294dc3-f5eb-4185-a9ea-9d97ee88ccc5",
+        "ae5968af-5117-4c3b-ad40-87d05b804394"
+      ]
+    },
+    {
+      "company_id": "156717df-c9bc-4ca3-a76d-352c17991867",
+      "company_name": "Hidden Adventures ks.",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a1474ac0-c88d-404d-90d2-030027eb87cd"
+      ]
+    },
+    {
+      "company_id": "c9183af5-3be9-482e-b415-32544b359049",
+      "company_name": "Hidden Gem Studios",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5636bf3a-13d1-45d5-bc23-8fad6cb0fbf6"
+      ]
+    },
+    {
+      "company_id": "f4922a05-5b69-4342-97f2-8b6448618bdf",
+      "company_name": "Hidden Treasures Thrift Store",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "df39d6e1-6cb1-4b5a-aae8-5ea4606b531b"
+      ]
+    },
+    {
+      "company_id": "c934708e-7f8f-42b9-b9b3-b75a0581beb9",
+      "company_name": "Hide & Squeak Kids",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7a6970b5-3010-4f1b-86ec-c8d92fd7cdca"
+      ]
+    },
+    {
+      "company_id": "15da2679-0299-4d19-b025-9cab751a9636",
+      "company_name": "Highland Hiker",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e5f2bbf8-1d36-4d12-98a3-528e7ec3de7c"
+      ]
+    },
+    {
+      "company_id": "f375e8ae-b17b-4704-9222-2d4c8d4aa1c2",
+      "company_name": "Hill Country Pet Resort",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "edca3a51-55d2-4ccd-9fca-ae3b1862dc26"
+      ]
+    },
+    {
+      "company_id": "f1a0b202-afae-4a11-b969-c8b8c38e9692",
+      "company_name": "Hobby Quest",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "91c1edae-dae2-46d2-ab53-97fd91756a05"
+      ]
+    },
+    {
+      "company_id": "96b67dee-cbb6-4c8c-9c00-438eb3449788",
+      "company_name": "Honey Hill Orchard",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3888c1d1-5935-4381-8b92-77e2b9aed484"
+      ]
+    },
+    {
+      "company_id": "517938de-1c82-4a53-8c38-5d9f018c88f8",
+      "company_name": "Hopscotch Coffee",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d045f9d5-30cd-42b0-8f3c-f4f5ca5fec38"
+      ]
+    },
+    {
+      "company_id": "3e664fee-708e-4eda-b71c-874b619da96a",
+      "company_name": "Hot and Hot Fish Club",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "cff73f14-b20d-48ed-80d3-6b276dbfd611"
+      ]
+    },
+    {
+      "company_id": "29e3b1dd-5c51-4629-8bd2-cb5b6c80ee07",
+      "company_name": "Hot Bev Coffee and Energy Drink Drive Thru",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9577f52a-4000-4e15-ba30-7394aae60951"
+      ]
+    },
+    {
+      "company_id": "d7734d8c-eb06-479c-ab90-a2cc26d5ab38",
+      "company_name": "Houndstooth",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "63acb918-7791-45c4-8ad1-cde53387a6ba"
+      ]
+    },
+    {
+      "company_id": "7ad5e304-20aa-4335-aebb-07e047f9d17a",
+      "company_name": "IC Bingsu",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7975643b-2224-47a4-a4f8-a70cb3a75005"
+      ]
+    },
+    {
+      "company_id": "3346f72b-4104-4642-8985-b9d25ab412a6",
+      "company_name": "Idido's Coffee and Social House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f8cd6634-724a-47b7-a959-3e7703177672"
+      ]
+    },
+    {
+      "company_id": "978b2e9a-e826-4b3d-be77-8a1c0e1833b7",
+      "company_name": "Impact Athletic",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2c1c2e1d-9565-4c1b-9aa0-01ca295f2807"
+      ]
+    },
+    {
+      "company_id": "c2358098-9734-4154-ae15-36fbe43967a6",
+      "company_name": "I Like You Too",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e4a43cab-32ee-43b1-89d6-ca6201cf5b40"
+      ]
+    },
+    {
+      "company_id": "f691d0be-9f7a-4b2a-8e1a-530dbb6977a3",
+      "company_name": "Incredible Inflatables",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "40a72d63-aa58-480d-b424-a289844d3539"
+      ]
+    },
+    {
+      "company_id": "4fbaa923-56a6-43b5-9ff1-dc231e466524",
+      "company_name": "Indian Hill Trading Post",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f0a2de19-23f7-4a04-a68b-5fe472ab360a"
+      ]
+    },
+    {
+      "company_id": "b3b6df61-70f6-431b-9f9a-42d502c57fdf",
+      "company_name": "Inkwell & Brew",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "dcbf99ed-22d9-4d08-a920-0aea6fca8328"
+      ]
+    },
+    {
+      "company_id": "69e4dfa4-22a5-4706-977e-fe13f369297a",
+      "company_name": "Iron Goat Brewing",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d69e4a57-4dde-4645-823a-335ba2a8403e"
+      ]
+    },
+    {
+      "company_id": "689b7ea4-3c82-4d94-954b-a2e34aa35106",
+      "company_name": "Ivory House Vintage Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3d598539-ff26-4994-ad43-4951ad102c21"
+      ]
+    },
+    {
+      "company_id": "297ba426-647f-4985-b93f-42433cdb3e3a",
+      "company_name": "J-icon",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c0a2b5de-0de7-4c32-9c0f-50230c5fae9c"
+      ]
+    },
+    {
+      "company_id": "e913e55d-5c05-4571-959e-23bb7c484710",
+      "company_name": "Huffman Floral Inc",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2f0ccb69-7fb2-41ea-8ff0-e88487940caf"
+      ]
+    },
+    {
+      "company_id": "388253d2-338e-4545-9fd4-94bf41b040c3",
+      "company_name": "JP's on the Wharf",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a3ff3b8e-6238-4bc2-8946-0951d3c2a982"
+      ]
+    },
+    {
+      "company_id": "cf75e4e7-60d1-4d16-addf-44f7d6ee064b",
+      "company_name": "Kara Chocolates",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "166f808e-f0b8-479f-8dc0-fca26b236bd3"
+      ]
+    },
+    {
+      "company_id": "d4328f71-cff8-4dcd-a483-7f3a818b7ad5",
+      "company_name": "Kickapoo Tea Room",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8e43bec2-be8c-48a6-9e7a-22acf4bfe425"
+      ]
+    },
+    {
+      "company_id": "4f89e642-3588-46dc-9450-8d159f9950cd",
+      "company_name": "Kiski Valley Uniforms",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "37547aa3-6cf6-481f-aeac-1fdd10041d28"
+      ]
+    },
+    {
+      "company_id": "4f818152-5d43-4610-97e9-a363b903a62e",
+      "company_name": "King's English Bookshop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8ea75cfa-4495-45a3-ac38-d8f6694c1204"
+      ]
+    },
+    {
+      "company_id": "d8500ad9-1d0a-4878-aa7d-e5698accec2f",
+      "company_name": "Kitchen Table",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ea38dddf-784f-466d-921a-0f322014b7a0"
+      ]
+    },
+    {
+      "company_id": "0a61c1e0-7fc5-4b8a-bf9e-e32461ce2526",
+      "company_name": "Koko Head Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0ba46eb7-dea5-40b4-82da-ddb67fccc80b"
+      ]
+    },
+    {
+      "company_id": "a0224264-5ed4-42eb-b166-8d1d8de094dd",
+      "company_name": "KooChooLoo Baby",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e117d88a-227e-469d-a16a-07370516f6bf"
+      ]
+    },
+    {
+      "company_id": "196ee27a-dcdd-493c-97b0-db6e5da5d7b0",
+      "company_name": "Lacey's Catering",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a96f3e80-eaca-4054-8737-57927f34319a"
+      ]
+    },
+    {
+      "company_id": "920f9d4c-9fb0-46b8-bc68-012065ab7fa2",
+      "company_name": "Lake Dog and their People",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "10c0c5bf-b2f1-42ab-84a2-f55a4fe64843"
+      ]
+    },
+    {
+      "company_id": "2fc3a601-6869-4488-aba4-4765445c470e",
+      "company_name": "Lakon Paris Patisserie",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "825013fb-b1b1-414b-8a17-db88d02ea121"
+      ]
+    },
+    {
+      "company_id": "2095b615-f8d9-4437-aa93-96cd1d8064c5",
+      "company_name": "Larb Thai",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "75eadf4b-493b-495f-92a9-739e196aeb39"
+      ]
+    },
+    {
+      "company_id": "61a547a3-91b6-4175-8eb4-202aa2aa7a2f",
+      "company_name": "Lark Lawn & Garden",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1e61ac8c-40d5-4472-a583-269153b38d4d"
+      ]
+    },
+    {
+      "company_id": "6eea9737-457c-4d73-88c0-6a57f534aad9",
+      "company_name": "Leesburg Jewelers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1fc9865e-cddf-4fce-9a56-8d83aea9c92e"
+      ]
+    },
+    {
+      "company_id": "9059bf87-cda2-42ac-9952-ef3d73054d6f",
+      "company_name": "Left Bank Books Collective",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a85744b3-556b-4ebd-a4c7-e7afec2a0b40"
+      ]
+    },
+    {
+      "company_id": "97f676cb-1d21-4873-838c-fae9a9ab4d6c",
+      "company_name": "Liberty Tax",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "fb884966-ccc8-4a4c-b73d-def7d720e2fe"
+      ]
+    },
+    {
+      "company_id": "307cb72e-2aab-4f1b-b506-df61e816f91c",
+      "company_name": "Lighthouse Tax Service Center LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9d7b499a-84f4-4cfe-98c9-ebde0124eb33"
+      ]
+    },
+    {
+      "company_id": "1f009006-dcca-42b9-aac7-cae46855d188",
+      "company_name": "Literati Bookstore",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7a03bd84-3a6e-4f41-a36c-5975315b5a15"
+      ]
+    },
+    {
+      "company_id": "727d0eac-23ae-4dfd-9a80-14b21dfcd461",
+      "company_name": "Living Art Dance Studios",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4bcf4d24-3996-4536-8252-c797346d9bb1"
+      ]
+    },
+    {
+      "company_id": "f3577815-3b79-4950-8ddd-a59ed4833234",
+      "company_name": "Lucile\u2019s",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6616cd24-00e9-436c-8513-7217d85a9e5a"
+      ]
+    },
+    {
+      "company_id": "08201db2-def0-49b4-884c-8b19bcaf2bb6",
+      "company_name": "Lucky Bean Coffee House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a632e07f-3811-4a8e-8e70-c7669f7b41ce"
+      ]
+    },
+    {
+      "company_id": "3b5b2100-fa14-45bc-bbc1-801d4e277f01",
+      "company_name": "Made in Omaha",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c5a12645-57ae-4865-a1e5-be12d148aa1d"
+      ]
+    },
+    {
+      "company_id": "30bfda36-0241-45d3-9eaa-ffb50b6ae39f",
+      "company_name": "Mad Mary's Gift Shop & Soda Fountain",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8c3a9f35-2f0a-4550-9b66-18b3afe9e0b3"
+      ]
+    },
+    {
+      "company_id": "40f066e7-06e6-4847-9b63-95828a1f0e73",
+      "company_name": "Magic City Conjure",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2d06cfd6-0cee-4f44-936c-eabbb19b9999"
+      ]
+    },
+    {
+      "company_id": "b500fc27-c9b9-4f26-b273-e56448bdf78d",
+      "company_name": "Main Street Bistro",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e18a5777-ab5e-4432-921e-e29027c1a3b2"
+      ]
+    },
+    {
+      "company_id": "d9764a91-c767-4ae3-943f-0c0e6652a893",
+      "company_name": "Malaprop's Bookstore",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a0b66a6b-70d1-4a25-8f81-81494cb3238b"
+      ]
+    },
+    {
+      "company_id": "2f49983d-9267-4ecd-962a-4ca5ed716dad",
+      "company_name": "Malawi Aquatics",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "839e6494-d5a2-4ae8-bb44-a4b604efd9d2"
+      ]
+    },
+    {
+      "company_id": "13feb6bd-5050-41be-8cdd-6a270987d920",
+      "company_name": "Mamma Maria",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c84f7bdb-af7b-4776-9db7-025dbcba63ca"
+      ]
+    },
+    {
+      "company_id": "0a3884dd-6adb-476e-807f-266846508337",
+      "company_name": "Maple.Bar",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4616b333-2438-41ea-ae51-3f9ec3ad6217"
+      ]
+    },
+    {
+      "company_id": "57a1d02f-a9b3-4e49-b1d5-fc70ab97cb50",
+      "company_name": "Maria's Bookshop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bba2193b-029d-41be-b19d-48208c76713b"
+      ]
+    },
+    {
+      "company_id": "61162d45-c115-4901-bdfc-4c0d694272a0",
+      "company_name": "Mastersonville Furniture",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "820efe9f-f82d-4217-ac9a-f22b160cbb81"
+      ]
+    },
+    {
+      "company_id": "05815008-6052-44fb-942c-3d09c3d1d916",
+      "company_name": "McGonigle's Local Produce",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2c52c5d2-bcbd-4858-ac0c-90706a10b654"
+      ]
+    },
+    {
+      "company_id": "b1fa593a-b665-441e-867d-906bbdac1d21",
+      "company_name": "McNamara Florist",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a4aa4b70-b3e9-4cad-99b1-f2c32b623474"
+      ]
+    },
+    {
+      "company_id": "d3ecb247-9127-403e-94bc-95a9b416330f",
+      "company_name": "Medical Home Care",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ab76f3da-9abd-40a7-87e1-cd9e5dd04262"
+      ]
+    },
+    {
+      "company_id": "8c429072-d26f-4d5a-91de-06297fdbae27",
+      "company_name": "Mediterranean Cruise Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "eef36711-6e54-42e8-8c65-e88828d1c881"
+      ]
+    },
+    {
+      "company_id": "10d7be24-d429-4671-9cb0-ee9833e60bc7",
+      "company_name": "Meraki Accounting and Tax, LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "deb0a5b7-4122-4e39-aff3-e087e60b3729"
+      ]
+    },
+    {
+      "company_id": "10ee4e6e-7e0d-47ef-8da7-a7dd133270fe",
+      "company_name": "Mi Familia Market LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4f1cc5f4-7b30-4f50-9ca5-f5262b852a83"
+      ]
+    },
+    {
+      "company_id": "08cb83ff-86ae-4345-ace8-30c2f4632eef",
+      "company_name": "Miller's Smorgasbord",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d5a59fee-2236-4af1-94d4-be919c226289"
+      ]
+    },
+    {
+      "company_id": "54d9f4e9-002a-449a-ad24-19b83c745262",
+      "company_name": "MJ Dispensary",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bc4615ec-7d62-448f-8755-bd75a512caf7"
+      ]
+    },
+    {
+      "company_id": "9fd2aba7-0572-4938-941c-667e32fbd425",
+      "company_name": "MKR CPAs & Advisors",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "fa6992f4-87c9-4aea-ad80-cd74e1dc6be1"
+      ]
+    },
+    {
+      "company_id": "28b3068e-e3cc-4908-9a41-6ef2fed46c64",
+      "company_name": "Molten Java",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "26fe1ed7-168c-443e-8058-b389eba12793"
+      ]
+    },
+    {
+      "company_id": "7607b6c2-9348-4cd6-8b6a-c4d84181e684",
+      "company_name": "Montana Accounting Group",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ad5bf645-28b6-4d79-81de-3432844050f6"
+      ]
+    },
+    {
+      "company_id": "39871ed4-4371-40b2-b814-d1fed610fce7",
+      "company_name": "Morgan's Mill",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "04dacd70-fecf-4c2b-a429-2c1a976b9f6f"
+      ]
+    },
+    {
+      "company_id": "fbadcb4d-c27b-4154-a21c-724ca1dbaa0d",
+      "company_name": "Morning Glory Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "31473384-f8ea-4986-a163-85c19adad869"
+      ]
+    },
+    {
+      "company_id": "48f38eaa-a8b8-43d0-9f9d-e0ce6542bef2",
+      "company_name": "Muddy's Bake Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "82c4676a-c26c-4475-9ca8-cc398ffed68c"
+      ]
+    },
+    {
+      "company_id": "73e6bb6a-41a2-4f1a-b16c-7ce1d8fea440",
+      "company_name": "Moxie Malas",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5c46b71f-4722-49bf-be43-ad2b4bf53efc"
+      ]
+    },
+    {
+      "company_id": "efbb07e1-137a-48d3-adee-285380e5985e",
+      "company_name": "Mudhouse Coffee Springfield",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3bc5932e-9a8a-443e-9c52-c1979b94f677"
+      ]
+    },
+    {
+      "company_id": "d95bbfe1-666d-496f-adf1-718af2798414",
+      "company_name": "Murphy's Guns",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "fc2f3385-b594-4c27-b5d6-2203a5744002"
+      ]
+    },
+    {
+      "company_id": "090d19f0-a7d1-46be-ac64-a33c14122159",
+      "company_name": "Nellie & Lo",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "67cb853b-501c-4b14-b91b-e5692cdad6e3"
+      ]
+    },
+    {
+      "company_id": "28fef9f1-f09a-4f05-ba2b-0dd10e589757",
+      "company_name": "Native Brew Works",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3fd440f3-3c26-492e-b961-09686efcd11d"
+      ]
+    },
+    {
+      "company_id": "9d732b63-f1f0-4a1e-bd28-4fd004525aee",
+      "company_name": "New Leaf Florist & Flower Delivery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f6cea2e9-557b-43fb-9554-11ad0f0cb508"
+      ]
+    },
+    {
+      "company_id": "95533dcd-ebed-4f33-ae5a-a30daf00817f",
+      "company_name": "NextGen Acting",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "670497d6-e2e2-4185-bb44-4fbbceb4bb2b"
+      ]
+    },
+    {
+      "company_id": "8f61b8e6-d00d-4fc3-84e5-c23790106154",
+      "company_name": "Northern Lights Lamp Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "bc5afb4a-aeaa-4a6d-b942-ad02c05be3a8"
+      ]
+    },
+    {
+      "company_id": "cef54479-63d1-4530-81e0-3ad096184a77",
+      "company_name": "Next Gen Financial Planning",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "418318d1-d6fb-48e5-934a-fbffe90a5dfd"
+      ]
+    },
+    {
+      "company_id": "7c6afd51-7c54-4576-a5e9-7fdecc63b774",
+      "company_name": "Novel Strand Brewing Company",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f7789a8e-3269-4d9e-8168-085077616ed1"
+      ]
+    },
+    {
+      "company_id": "0926cf42-1c77-4fff-a66b-b621fb11f799",
+      "company_name": "Nuts Outdoors",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "114965a7-3903-4827-8577-3f052b4905fb"
+      ]
+    },
+    {
+      "company_id": "a23f2d4a-6a03-416a-a4b4-f6b32e255352",
+      "company_name": "Old Firehouse Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9f0cbff2-c7fe-4a35-96ce-d57acea8dbe4"
+      ]
+    },
+    {
+      "company_id": "950cf843-94e5-4a83-a506-34494f4553b9",
+      "company_name": "Octavia Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "549a8567-3c7d-4d87-b28e-febe2aa75449"
+      ]
+    },
+    {
+      "company_id": "189a962b-ed81-4e97-aa3e-6549c2e4f2ea",
+      "company_name": "Old Mill Winery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "32d168ca-a412-40b7-b2a6-98331a94e1f8"
+      ]
+    },
+    {
+      "company_id": "a6d0fe60-6835-4cf3-bdef-99df80245067",
+      "company_name": "Olive Our Best",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "81c8b4a2-a977-4292-8297-9f715759308c"
+      ]
+    },
+    {
+      "company_id": "7c161034-2dc4-4c0a-9a61-cd98a186e303",
+      "company_name": "Olive Cart",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ba6da439-7a59-4550-9d07-7934e9eb1b72"
+      ]
+    },
+    {
+      "company_id": "d142a364-e9f4-4eb5-af95-e75e83b6db88",
+      "company_name": "Open Road Mobility",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "595c56d6-942d-4239-8479-bf08ac5c5eb2"
+      ]
+    },
+    {
+      "company_id": "ddd6bf6a-b44e-436d-9237-068c75ba4c4f",
+      "company_name": "O P Taylor's",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "97b1f565-3005-40db-8e7f-1413bd982642"
+      ]
+    },
+    {
+      "company_id": "66929a5e-0237-4566-af38-40f0c46fb84a",
+      "company_name": "Organic Man Coffee Trike",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "aa6b2854-e980-4b35-bcf5-6da2321e8f6e"
+      ]
+    },
+    {
+      "company_id": "ff9b8a54-be3c-4e72-b6ec-812b00ba927e",
+      "company_name": "Orson Gygi",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9f405774-7667-43d9-a140-855f7c94e9b6"
+      ]
+    },
+    {
+      "company_id": "ad2a46c4-554e-4426-b464-0908e96d27c2",
+      "company_name": "Outlaw Distillery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ba19baf2-c05f-4cab-854b-b228fb9e110f"
+      ]
+    },
+    {
+      "company_id": "9963c23a-4966-4b90-b03a-20a389ebddca",
+      "company_name": "Owl & Rabbit Gallery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1f2c63c5-f6e5-4947-91be-c9b6b7493d78"
+      ]
+    },
+    {
+      "company_id": "126f89c0-ba09-4c09-8ef5-a6657abdcca9",
+      "company_name": "Package Right Corporation",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "84a04ac7-a418-476a-8026-8942944107dd"
+      ]
+    },
+    {
+      "company_id": "e31c4cc4-c53b-41f6-9e1a-ce8cf8d84889",
+      "company_name": "Paradise Card Breaks",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "21e61950-1a16-45c8-b7ff-93949c1e70a5"
+      ]
+    },
+    {
+      "company_id": "1917aee0-271d-443e-8759-c00e172efd59",
+      "company_name": "Pardesi Grocery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "fbf571b9-6a77-4474-9ac9-3c99049895dc"
+      ]
+    },
+    {
+      "company_id": "a80cd2b7-2511-4c89-802b-2ae94b3f0a79",
+      "company_name": "Park Books on Main",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0647460b-8e8f-43ef-8c10-da1aa3f66da1"
+      ]
+    },
+    {
+      "company_id": "96da4b1f-f8a4-4af3-88b2-5f0065916750",
+      "company_name": "Parnassus Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c6700c7d-982b-4b43-8a74-7954288b00d7"
+      ]
+    },
+    {
+      "company_id": "90d41ddc-06ec-4a36-9ac7-31c733e4eb5e",
+      "company_name": "Party and Print",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "83ddcb8b-d2e1-41e6-babc-31acc42ee95d"
+      ]
+    },
+    {
+      "company_id": "a072ef5a-591a-43de-abec-d2b27075b387",
+      "company_name": "Patina Joe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "77f62074-27bd-4841-95df-b7708cac2d50"
+      ]
+    },
+    {
+      "company_id": "3206c960-bdfb-477a-b763-7130a14b31a3",
+      "company_name": "Peace of the Earth",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9ebb3cd8-ed46-4888-a6e6-e9a27ec1810b"
+      ]
+    },
+    {
+      "company_id": "45ca784f-3a05-458b-b62d-3238f349ecda",
+      "company_name": "Peak Accounting Service LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8ea78904-3928-4997-b593-1454e7d7510b"
+      ]
+    },
+    {
+      "company_id": "470bb9d0-289a-46dc-bf47-967b0bc36a95",
+      "company_name": "Peak Medical Equipment",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "fb51053a-303e-4ae0-8eef-68653e359ef5"
+      ]
+    },
+    {
+      "company_id": "eb8bc2f6-32e6-4c26-bc8b-1d91b2890b44",
+      "company_name": "Pepperplex",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2708799e-7796-49ab-9c34-880ba25d4031"
+      ]
+    },
+    {
+      "company_id": "5ea53272-d3d5-44aa-b7df-dab6b08a7d61",
+      "company_name": "Penn to Paper",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b02389a3-57ba-4edb-b919-8ea15428384d"
+      ]
+    },
+    {
+      "company_id": "210fb220-2719-43d6-907f-75c964dbd7b4",
+      "company_name": "Pecan Lodge",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0857e73a-7b16-4397-9e04-f8282bfba55b"
+      ]
+    },
+    {
+      "company_id": "a5ea147e-29b7-4c2d-9cf1-220a3e796a8c",
+      "company_name": "Phoenix Cleaners",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1e071cb8-9c09-4145-b825-507f2d0ae427"
+      ]
+    },
+    {
+      "company_id": "3144b742-b45b-4380-a525-728a60845dec",
+      "company_name": "Phoenix Studio & Gott Glass Gallery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "30e59872-ca95-4e9b-9328-35f9df19c23b"
+      ]
+    },
+    {
+      "company_id": "f628e60b-3f78-469a-95f0-8cd2cad246d9",
+      "company_name": "PhotoSynthesis",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a4f5961e-cf31-493d-a12c-91b3455b770d"
+      ]
+    },
+    {
+      "company_id": "3fd76f95-4ea8-4242-b767-5726837d4f12",
+      "company_name": "Picture Lake Campground",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "07c69a68-167b-4ebc-8786-02a8bdd83e5c"
+      ]
+    },
+    {
+      "company_id": "7e2ca981-8854-4cd6-bc73-3857d951c39f",
+      "company_name": "Pilates Connection",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "467e20c3-2779-4d29-bc66-ec204d0e5b42"
+      ]
+    },
+    {
+      "company_id": "55aafb87-0bd7-41f8-9d73-b195bce9cd42",
+      "company_name": "Pilot Point Coffee House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1ece3028-17d2-4877-a841-2dd26f21720f"
+      ]
+    },
+    {
+      "company_id": "80a6feef-a740-4020-8f94-4506efe37c14",
+      "company_name": "Pinnacle Tax",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6debaf60-5019-473a-b989-b65fd0ebff3d"
+      ]
+    },
+    {
+      "company_id": "a53d3cec-b288-4ed2-ba27-5f3604ac1c63",
+      "company_name": "Pirates Pest & Termite Control",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "33ebe5e3-848b-45b0-ab94-cad2b95c6002"
+      ]
+    },
+    {
+      "company_id": "6cfb0693-0820-40ca-99b7-017abde5dc70",
+      "company_name": "PLate",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "78d4c522-daf4-4f54-b6b2-1bd4da274139"
+      ]
+    },
+    {
+      "company_id": "9bea5525-f095-4cf1-a409-f99c78b21a4c",
+      "company_name": "Playground For Kids",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "27d9b014-8213-4996-8ba4-72e5a7175e17"
+      ]
+    },
+    {
+      "company_id": "04e15534-d4a8-4f1b-a33d-f60fefc978d3",
+      "company_name": "Pratt Hobby Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4bfbbc6c-ccdf-4f62-b2ad-70496cf724a5"
+      ]
+    },
+    {
+      "company_id": "72c763cf-4f66-493a-bfd4-063bd58e54a9",
+      "company_name": "Prairie Lights Books and Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "cfc8d1e1-2b44-467e-bd58-acfbcfc4ecfe"
+      ]
+    },
+    {
+      "company_id": "5902babb-5d4e-43e8-b73b-4b539e569e1f",
+      "company_name": "Premier Popcorn",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6475c381-7c16-48d0-97a8-df829a062249"
+      ]
+    },
+    {
+      "company_id": "ef2c0da8-c731-4d01-92ee-4f99c96714a8",
+      "company_name": "Pretty Pop Boutique",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a0bb2f67-1f61-474d-a446-6cefd041f6d0"
+      ]
+    },
+    {
+      "company_id": "25146a99-1f5e-4ceb-affc-b518dc7bcb59",
+      "company_name": "Print: A Bookstore",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a43cf2a7-0007-47d3-9858-7be0610e5b53"
+      ]
+    },
+    {
+      "company_id": "08954a0b-26da-436f-86d8-76d598d2e6dc",
+      "company_name": "Prime Tax Solutions Inc",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "55c1010b-536b-4654-ba76-3868bb500911"
+      ]
+    },
+    {
+      "company_id": "fb9407e1-f600-41d5-9405-695292f77c65",
+      "company_name": "Pristine Auto Detailing",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "cd467d85-2053-410e-ba43-663414182624"
+      ]
+    },
+    {
+      "company_id": "7d56666c-0a2b-4948-8a7e-f814360a2447",
+      "company_name": "Progeny Coffee",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "105d3ab8-72f3-48ce-b6f9-2117912f9cb1"
+      ]
+    },
+    {
+      "company_id": "c29be225-86d0-47fe-be42-b7a08d13974c",
+      "company_name": "Quality Car Stereo",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5480694f-e678-4408-a4b3-03b8ffcfad1a"
+      ]
+    },
+    {
+      "company_id": "4705bc2d-cf04-4379-8a29-9589f214aa10",
+      "company_name": "Purple Door Ice Cream",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7dd4f715-75fc-45aa-ab95-5d5dfa405ec1"
+      ]
+    },
+    {
+      "company_id": "2b7237e7-6894-48ba-96f8-b67873015964",
+      "company_name": "RayFit",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8142c34c-81d2-4beb-abdd-9f6e47053e16"
+      ]
+    },
+    {
+      "company_id": "067e198b-a37f-4b48-9e01-65f786eceaf4",
+      "company_name": "Red Stick Reads",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "153707c9-d7d0-4eb3-9034-4c70ec0f89fb"
+      ]
+    },
+    {
+      "company_id": "5f3116af-24e3-4bc8-b10a-37762b3babec",
+      "company_name": "Remnants of Magic",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4a88459c-84ee-43dd-af78-9926a4ff2af6"
+      ]
+    },
+    {
+      "company_id": "90fde3f8-6628-41ca-aaba-a1541be8e13f",
+      "company_name": "Renfroe's Market",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3e162679-4d65-43a0-a7f4-fee7c1b60698"
+      ]
+    },
+    {
+      "company_id": "249e3407-998c-432f-8d3a-f53795f51586",
+      "company_name": "ReSOURCE Barre",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6353d30b-52b5-46e5-a61a-b23c3c6b3c1d"
+      ]
+    },
+    {
+      "company_id": "0cc88822-af10-4762-b930-d7a5f7155f83",
+      "company_name": "Revolutions Bookkeepers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "068881d8-094b-42d2-b5c5-788f11546821"
+      ]
+    },
+    {
+      "company_id": "ef9afa73-375c-4301-bcd9-878e28ca4113",
+      "company_name": "Rio Valley Canning Co",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "beadd927-20a6-4ec4-a2c1-8a4606b764fc"
+      ]
+    },
+    {
+      "company_id": "0497b67b-a3ac-480a-9104-60eb01467a48",
+      "company_name": "Rise n Ride Club",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3f71d8bf-8835-45b9-bcd9-c4ed406c5eff"
+      ]
+    },
+    {
+      "company_id": "57e92d26-0339-4383-a0e3-23ab320d8e0a",
+      "company_name": "Riverbend Landscapes",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "653413b6-e8cf-4c1d-acba-a44b9287e50b"
+      ]
+    },
+    {
+      "company_id": "463d020f-d8c6-4f6e-b884-2b7235dbdd13",
+      "company_name": "Riverbend Pet Spa",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4490ee11-2fc0-49c6-ab6e-80b5302ef28f"
+      ]
+    },
+    {
+      "company_id": "cc3b29e9-e91f-4db1-844c-bbe03b436962",
+      "company_name": "Riverdale Travel",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7c8d1181-7c57-41e6-8950-af27ce1a5d39"
+      ]
+    },
+    {
+      "company_id": "3b6b21da-fa0b-4740-98d4-38e2bd766342",
+      "company_name": "Rocklin Bottle Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "51e05c25-9bcd-4865-9af6-0e31797373bf"
+      ]
+    },
+    {
+      "company_id": "315fcf43-e8f7-4840-b21d-0c1f462f8456",
+      "company_name": "Roller World",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d92319bc-93de-4b4d-904f-63cc19e6fe34"
+      ]
+    },
+    {
+      "company_id": "209dccb1-2363-459a-b656-8ca4d79b1184",
+      "company_name": "Romero Consulting",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "026e2be0-0282-4c07-b8d1-6a299e6d5888"
+      ]
+    },
+    {
+      "company_id": "53771764-0a2c-4a6e-961a-893486a1c3f7",
+      "company_name": "Rustic Ridge Log Cabins",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ddbd2f6a-ea78-4ba2-b809-16c739b0bf4a"
+      ]
+    },
+    {
+      "company_id": "e169b899-159a-4571-b8dd-f75722d92ff6",
+      "company_name": "Rumble & Associates, Inc.",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f63bc4b8-4748-4048-8665-c5774357d4fc"
+      ]
+    },
+    {
+      "company_id": "18e136ba-f6dd-464a-8688-cec2d7d47e50",
+      "company_name": "Rustler Hat Co.",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "edc9c468-b90c-42d1-a744-ade7c66c4864"
+      ]
+    },
+    {
+      "company_id": "08d26c09-0608-4286-9dc4-b63d657d0b1e",
+      "company_name": "Sacred Grinds Coffee House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8e6529f2-2e2d-4049-b891-dac87418be0c"
+      ]
+    },
+    {
+      "company_id": "9b1f7c1d-5a11-4291-bd00-bf30cfe6d9ad",
+      "company_name": "Sandbar Sports Grill",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ff7f005b-9928-4e4c-b6d3-cfeaf69313ae"
+      ]
+    },
+    {
+      "company_id": "bb8cb3fe-36a1-4e14-8021-e1e171f57600",
+      "company_name": "Sally's Flowers",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "300e954c-7e76-4d45-9360-a11ab90e99ed"
+      ]
+    },
+    {
+      "company_id": "3a251461-8e81-490e-9887-2cca50efff7b",
+      "company_name": "San Ysidro Self Storage",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5cf89297-63ea-474c-809c-c7459882fe28"
+      ]
+    },
+    {
+      "company_id": "d46c5fe1-bfaa-4a60-81d5-14b9fce7f409",
+      "company_name": "Scraps of Love",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "085225eb-d4ef-4d7c-a49e-831797516899"
+      ]
+    },
+    {
+      "company_id": "9a95e37f-2bae-4186-9c88-d45825668be6",
+      "company_name": "Scribe CPAs",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "acd36bee-6971-4447-b541-e9aa507a3a3c"
+      ]
+    },
+    {
+      "company_id": "b2af59cb-18d8-4a80-af78-2c141a1665e7",
+      "company_name": "Security Lock & Alarm Inc",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "69e65470-fac2-4d0f-ae13-a50755a6c040"
+      ]
+    },
+    {
+      "company_id": "0e41f7e4-3224-47d7-83c9-3b44cdf2694a",
+      "company_name": "Sedona Art Studios",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0ce05091-3378-454c-807e-2ec3737a7438"
+      ]
+    },
+    {
+      "company_id": "29c08f06-507e-4437-8124-20585d89ceac",
+      "company_name": "Seidel & Associates",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e14162c5-bc42-4f17-9ca4-653f06a5e729"
+      ]
+    },
+    {
+      "company_id": "eb6c0d40-0816-47a7-9858-8e92917bb107",
+      "company_name": "Serenity Hobbies Norwich",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "05bf65f7-acac-4f1b-b398-33505c7e2c60"
+      ]
+    },
+    {
+      "company_id": "0416513b-b7ae-4bd9-88d1-045f6feed5b1",
+      "company_name": "Sewing Center",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5bcfea4e-04f5-4c82-8a6c-60eeff094b3e"
+      ]
+    },
+    {
+      "company_id": "029c2d04-e95b-440b-87f2-f3623e3338fe",
+      "company_name": "Sierra Chef",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0e811ef0-d180-4332-85ca-83b168a40986"
+      ]
+    },
+    {
+      "company_id": "1ca1a773-7649-455f-b66e-207af0f70b8a",
+      "company_name": "Shading Texas",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "41633c8d-8c1e-4a0a-9861-8bf826078fef"
+      ]
+    },
+    {
+      "company_id": "7e8f7252-b91f-4a96-a65f-a63b8da50f8c",
+      "company_name": "Silva Family Automotive",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "41d9705f-f4d2-448e-b43d-129c17a78f3a"
+      ]
+    },
+    {
+      "company_id": "5ab330e9-a65f-48ec-84d4-505b1af0a896",
+      "company_name": "Sis-Q Meadows Camp",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "001524ce-45a5-45ba-9cce-abe572841afd"
+      ]
+    },
+    {
+      "company_id": "3089ebc6-3262-45b8-95b8-0f8413e932e1",
+      "company_name": "Sixteen Bricks",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c49a7949-4831-4096-bcce-d0da4c273d32"
+      ]
+    },
+    {
+      "company_id": "bdffea10-f316-4319-b683-6b62dc7520fc",
+      "company_name": "Slow North",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c5d43a2a-b5bb-49b2-86c3-86c87e5c7094"
+      ]
+    },
+    {
+      "company_id": "8f488cc9-406a-45c6-96db-fee7aa7951d7",
+      "company_name": "Skaters Choice Skate Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "27da0768-359a-46fb-9196-dc900c5500c5"
+      ]
+    },
+    {
+      "company_id": "23f1664f-9f43-4c17-9d0f-967cd64916ef",
+      "company_name": "Smarter Summer Camp",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d2e098e1-4600-4eea-96c4-3069ebfb45cd"
+      ]
+    },
+    {
+      "company_id": "882cca34-156e-4f56-9269-6f4fd15384d8",
+      "company_name": "Smithfield Station",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4f993c04-8686-4634-a00c-13e7bbd6a7fb"
+      ]
+    },
+    {
+      "company_id": "a833d485-3829-4d0b-8724-13664c00bec8",
+      "company_name": "Smokin Woods BBQ Fresno",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8a7c3ad5-66da-4093-b9ce-3ed652538252"
+      ]
+    },
+    {
+      "company_id": "58b000aa-2549-488b-8271-696cd655430c",
+      "company_name": "Snipes Machine LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3bedae1b-f26b-4b8d-b97a-bd728a7bad45"
+      ]
+    },
+    {
+      "company_id": "6f0dc27f-fe83-485e-b257-de0d4f79d807",
+      "company_name": "Snowbound Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "55e1fec9-53c2-4ebc-b3c4-72f6299f94db"
+      ]
+    },
+    {
+      "company_id": "047776e6-4e48-48b8-8a00-fe4ce8633fd7",
+      "company_name": "Snow City Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1a24a6e8-1e81-465e-b0c7-765a93578bb3"
+      ]
+    },
+    {
+      "company_id": "0b527d8e-4800-4b2b-8ad6-68cb747ca31a",
+      "company_name": "Songbird Artistry",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "959950d5-556c-4feb-a3d7-5a4e9d9b7b61"
+      ]
+    },
+    {
+      "company_id": "53b92e80-6551-4fb8-becf-0477b68456f3",
+      "company_name": "South Shore Bowl",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "160ef89a-9ca6-46fe-abde-db11f2f185cd"
+      ]
+    },
+    {
+      "company_id": "9c959441-667e-4fa5-8c11-6707238f8d41",
+      "company_name": "Southeastern Expeditions",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "64a839c7-2bb4-493f-90ab-0291389211fc"
+      ]
+    },
+    {
+      "company_id": "0f200c37-a9a7-49a1-908d-8167448876fa",
+      "company_name": "Speakeasy Saloon",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a8e9f128-cb86-47a5-b600-ec01104ab28b"
+      ]
+    },
+    {
+      "company_id": "312fdb9e-f388-440e-b753-d31ba78e5a1a",
+      "company_name": "Spice Fine Indian Cuisine Biryani Place",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8c4948e5-99ed-427b-a350-712b2ca64093"
+      ]
+    },
+    {
+      "company_id": "561ae1d2-4b95-47cc-9779-e5c9f8cb1f1a",
+      "company_name": "Sports World Card Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "86a09f34-aa70-49f6-8d5e-e505e3c5a831"
+      ]
+    },
+    {
+      "company_id": "6396e70c-702b-455e-923c-88cf6288233f",
+      "company_name": "Sposa Bella Bridal",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e681c5a9-fb1d-4015-9b23-0b529e2786ad"
+      ]
+    },
+    {
+      "company_id": "e08936ca-ee9c-48ce-a9a2-f5ebee49ee0c",
+      "company_name": "Sprint Signs LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8a05eb8f-8be7-41f5-acac-977e52bf02b7"
+      ]
+    },
+    {
+      "company_id": "3d563f9c-6f80-4d84-a882-e6d452b11344",
+      "company_name": "Sprockets Fun Foundry",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6fad6c15-6324-46e9-9fb2-61cef21a8090"
+      ]
+    },
+    {
+      "company_id": "43a1d96a-7acc-4323-8f12-934808d5a794",
+      "company_name": "Stages Northwest",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "abb72759-22e9-4efc-9713-06f0409bdee7"
+      ]
+    },
+    {
+      "company_id": "fbc0d0f8-3855-4769-985c-a25a469302e5",
+      "company_name": "Steady Services LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "dbbe6548-b4ab-40af-af75-445ea1f84da2"
+      ]
+    },
+    {
+      "company_id": "ff9aae0d-75f6-4fb3-a43c-652da54c7709",
+      "company_name": "Steel's Used Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "28013d14-7318-4868-b2a2-3254a6df64e7"
+      ]
+    },
+    {
+      "company_id": "687cb754-524a-4578-8a10-bab04f556a5b",
+      "company_name": "Stella Clothing",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b3c83ba5-0e7c-4c19-a4c4-edc61f00ef1c"
+      ]
+    },
+    {
+      "company_id": "a39c7496-220f-409c-a5d3-f5e546e0794a",
+      "company_name": "Stevens Point Area Co-op",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d1d7e121-ea97-4c38-8f54-686f48e06d2f"
+      ]
+    },
+    {
+      "company_id": "121c1645-e263-4651-ba00-d18ab52fa36b",
+      "company_name": "Stone & Spoon",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ba674f4a-e7d5-484c-bfe6-e36c30309988"
+      ]
+    },
+    {
+      "company_id": "0e18c58c-1bcf-4189-9b6f-460487839ad6",
+      "company_name": "Summit Tax Services LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a0800909-9d46-4fe0-977f-dcb710ccd73c"
+      ]
+    },
+    {
+      "company_id": "2da79523-1160-4d79-a7c5-e611be5d6926",
+      "company_name": "Sunrise Landscaping Corporation",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1242c336-600c-415c-9283-b2e37f584966"
+      ]
+    },
+    {
+      "company_id": "c088563d-6622-450c-8649-50dcbb6503b8",
+      "company_name": "Sunrise Biscuit Kitchen",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "aae4cfdd-95b2-4e03-bef0-3e903d6e9f61"
+      ]
+    },
+    {
+      "company_id": "2cce839c-d17d-4f79-bb28-36daa7e512ab",
+      "company_name": "Super Studio",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "dc9e34c1-e477-4b16-99d2-8877a3f1d854"
+      ]
+    },
+    {
+      "company_id": "fc039ae5-8e0f-4699-b4c4-716e22dbadb2",
+      "company_name": "Suspend",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6a4d38be-8a7b-426e-b34e-d11f51f7bb62"
+      ]
+    },
+    {
+      "company_id": "16217a83-ca7b-4a67-9c00-0802d81315bd",
+      "company_name": "Sway Coffee Roasters",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "07f54d5c-cee4-47d9-afe9-c744bdc3d670"
+      ]
+    },
+    {
+      "company_id": "96efa432-d0cb-43fd-9c07-96af63105cea",
+      "company_name": "Sundial Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "801645e9-47ab-4964-abec-d6d4e05ef2b7"
+      ]
+    },
+    {
+      "company_id": "07f374e7-03b2-4adf-b016-b32289e46d50",
+      "company_name": "Taylor Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "2fad1816-f306-4734-84da-03b9342478eb"
+      ]
+    },
+    {
+      "company_id": "3bd1dad7-8fdf-47a2-aea9-89e2564e5c5a",
+      "company_name": "Tevepaugh Orchards",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3bf7f73f-6597-4e89-b93e-9d295ed1ab21"
+      ]
+    },
+    {
+      "company_id": "b0f60cd6-96a7-4301-9e90-1aedafd66a17",
+      "company_name": "Terror Falls Haunted Farm",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b2359ca9-e293-45b4-b606-8aa627262c7e"
+      ]
+    },
+    {
+      "company_id": "6bc5c4be-6926-4715-89c3-d26f083b86eb",
+      "company_name": "The Branding Iron",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6101f09f-8ae3-4480-821e-921c0c5cfa07"
+      ]
+    },
+    {
+      "company_id": "47258cd7-5722-4bb1-bb22-0aa47aaf44a8",
+      "company_name": "The Bluebird Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d311232b-c389-4c7a-aaa9-6cc68337fe00"
+      ]
+    },
+    {
+      "company_id": "822a628d-4c15-40ef-b22c-8a8e23ca60f5",
+      "company_name": "The Bridgeside Market",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "e0934ff7-75cc-476c-af58-3da6b201d751"
+      ]
+    },
+    {
+      "company_id": "15fed9f3-29d4-4ec6-baee-9c2452dc06d7",
+      "company_name": "The Coffee House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "f18f45b2-a2a4-4cbd-a38b-18f631ad6f24"
+      ]
+    },
+    {
+      "company_id": "ce742eb5-8760-44fa-b702-6f7b18014e35",
+      "company_name": "The Corner Candleshop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b82d6d57-e26f-46b3-bb27-2501684ecc56"
+      ]
+    },
+    {
+      "company_id": "79d6cfd6-6d2d-4535-9b6b-eb12a2e56275",
+      "company_name": "The Daily Dough Bakery, LLC",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4e4206e8-a369-4d5c-a592-4997d2f3b6d8"
+      ]
+    },
+    {
+      "company_id": "e2c4214c-a270-4a71-84a8-ea02839fa6bf",
+      "company_name": "The East Ender",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "03e7955c-eb5c-4fef-977c-1aa6fcfacd3c"
+      ]
+    },
+    {
+      "company_id": "4b336c50-1817-42b9-9748-ca718fd056c9",
+      "company_name": "The Encore Center",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "52fcb6f9-dc50-4315-8ff0-1c1883cea853"
+      ]
+    },
+    {
+      "company_id": "477d9399-e8cd-4509-b0f2-20ad9a17518d",
+      "company_name": "The Frame Service",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c26ae782-64db-4ddb-b7b6-3501d95644e0"
+      ]
+    },
+    {
+      "company_id": "e28b547a-fd14-4c4d-b8bd-50aa14b2885e",
+      "company_name": "The Install Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0887e80a-0dea-4eec-92a3-2068c7119ae3"
+      ]
+    },
+    {
+      "company_id": "788623ec-f90d-49ea-9f9b-d62592f22662",
+      "company_name": "The Keeping Room",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "865c9812-b1c2-4474-8142-710ab3cbbac9"
+      ]
+    },
+    {
+      "company_id": "789242e3-910b-471d-b05e-08b159510af8",
+      "company_name": "The Legacy Dance Studio",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9a015a17-940a-4694-9977-d390ddbeccaa"
+      ]
+    },
+    {
+      "company_id": "ef2f8f9e-25aa-4cb0-b406-477c5402c620",
+      "company_name": "The Kettle Black",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "30664f2e-6428-4bee-b565-d87b46f7dc77"
+      ]
+    },
+    {
+      "company_id": "59e10e5c-f9dc-4e8c-b9a3-852f41df438e",
+      "company_name": "The Lynx Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c422d75d-da34-4b94-bcb3-a016426bd5b6"
+      ]
+    },
+    {
+      "company_id": "d5fcf973-3f92-4d55-801b-04a60afbf9dc",
+      "company_name": "The Meandering Mallard Coffee House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5f81155b-449d-413b-91d4-b17a81ad135c"
+      ]
+    },
+    {
+      "company_id": "9343056e-2244-49b3-9bf9-8f7e15dcd03e",
+      "company_name": "The Rusty Willow Florist & Gifts",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "834e7891-26c4-4d15-92ca-b8738d8aa90e"
+      ]
+    },
+    {
+      "company_id": "eebc7321-5444-4a38-bfef-dc1e88db72e8",
+      "company_name": "The Sallie House",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4a0452f7-8e72-4166-ba48-d6d8aefb46c8"
+      ]
+    },
+    {
+      "company_id": "a8b8576d-bd58-484d-b29e-a4f97a030f7b",
+      "company_name": "The Smiling Cow",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5b714355-5904-4a4a-b8ea-725024ca02f2"
+      ]
+    },
+    {
+      "company_id": "ba323993-b546-494e-95a6-740d5d5606c5",
+      "company_name": "The Toy Tree Inc.",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c057fcc5-1106-4260-a971-c32458f4df1c"
+      ]
+    },
+    {
+      "company_id": "4a63206e-212b-479c-92dd-f763e05ea835",
+      "company_name": "The Walrus and the Carpenter",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "fdfd9508-4d69-435c-a7af-5b0012366329"
+      ]
+    },
+    {
+      "company_id": "4d8cbf13-8ccf-4fec-92a6-af1f4c202a2e",
+      "company_name": "The Wild Detectives",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "b75fd52a-40b9-4917-8629-0716e5bdbeb3"
+      ]
+    },
+    {
+      "company_id": "ce5ec6d9-59d1-4e2d-b5aa-1216daf826cf",
+      "company_name": "Think Work Media - Digital Marketing Agency",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "8cb88bf7-2c4e-49fe-91dd-dedeaeaf4282"
+      ]
+    },
+    {
+      "company_id": "1140edf4-aa87-493d-a845-ac17cc4b4a98",
+      "company_name": "Three Bees Pottery And Coffee Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6d537037-b1e2-4b53-975c-3bcb756ae3e2"
+      ]
+    },
+    {
+      "company_id": "533c04de-39c5-4de8-82b0-b308a2d680fd",
+      "company_name": "Tifa Chocolate & Gelato",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "1c992445-e110-4f8a-8034-5687c77ff374"
+      ]
+    },
+    {
+      "company_id": "4daca2d2-3ddd-4e70-9124-a0ead0122ee3",
+      "company_name": "Tipsy Flamingo Cocktail Bar",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "76810da6-ffd4-4b39-9b5d-3beb037ae40f"
+      ]
+    },
+    {
+      "company_id": "d8f9bc35-9234-4a3f-a45d-663d5c139b0f",
+      "company_name": "Tipsy Mermaid Boutique",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a7ed5ca8-83d6-4029-b64c-390d3e43e99b"
+      ]
+    },
+    {
+      "company_id": "6067ee73-c1a3-4a6e-bb51-fc3549f18c2b",
+      "company_name": "Totally Rad Retro Toys",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7d91a800-fe31-438f-a3c9-f158e7d291ca"
+      ]
+    },
+    {
+      "company_id": "b5b59e58-d5e4-40ec-9bbf-2eba7a3a4d02",
+      "company_name": "Turtle Town",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "010d030a-2a19-4bea-a798-a643f9713a9b"
+      ]
+    },
+    {
+      "company_id": "eb19b09c-b7d8-4ae8-96bb-b438dcb9ea18",
+      "company_name": "Twigs and Twine",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9491780b-e6bc-45cb-8f95-f5f7ba231571"
+      ]
+    },
+    {
+      "company_id": "582fa4bb-bf0b-4852-bf28-621e4f97221c",
+      "company_name": "Twotone",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "30df443e-81b5-488c-bf96-0f36e935234c"
+      ]
+    },
+    {
+      "company_id": "32fd9623-0691-4f71-a8f3-a61e38ba0a8a",
+      "company_name": "Uncover Vintage",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "60cf5bd1-0247-4b1b-bfd6-42fe92865382"
+      ]
+    },
+    {
+      "company_id": "5752ddb0-f8b3-4fd5-9191-1b887cfc5cdc",
+      "company_name": "Urban Green Landscaping",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a976ce55-7237-45da-831f-93311c21defb"
+      ]
+    },
+    {
+      "company_id": "bf9f516a-7aaf-4670-a8e6-17822767c24f",
+      "company_name": "Valley Bookseller",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "c1c70c79-b155-4b27-9cc1-192aa95448a4"
+      ]
+    },
+    {
+      "company_id": "bcb1e5eb-221d-40d8-80c9-01a6740b770c",
+      "company_name": "Valley Isle Chocolate",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7cb26db7-ea74-49e7-a145-4d12513e47fb"
+      ]
+    },
+    {
+      "company_id": "4f300d1c-1d88-4357-ae95-f6ca1f736204",
+      "company_name": "Vessel Craft Coffee",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "6eff0932-7267-4785-b50a-c7abac79ada3"
+      ]
+    },
+    {
+      "company_id": "1f9f9ffc-7ddf-4d39-8a1e-1009addec980",
+      "company_name": "Urban Handmade",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0a3607f1-7b53-4607-854a-6139116344fe"
+      ]
+    },
+    {
+      "company_id": "569b7246-55e6-4bd6-961a-a0191819cc35",
+      "company_name": "Video Impact Atlanta",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d4252bdd-2201-464a-a0ea-06f2e995451e"
+      ]
+    },
+    {
+      "company_id": "6d3377f4-3700-4ae2-8a59-c012cbb28c6a",
+      "company_name": "Vivienne's Bistro",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "26659732-b2e5-4520-b92d-5f8cdb4470e6"
+      ]
+    },
+    {
+      "company_id": "2966789f-610d-4098-a500-027fd2be8bff",
+      "company_name": "Vintage Rose Boutique & Flower Shop",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "57c13402-95cc-469f-b9dd-7ca9cb6c2563"
+      ]
+    },
+    {
+      "company_id": "6793219d-0f7a-4f7f-b737-06e1d01dc648",
+      "company_name": "WA7FSH Outfitters",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "04100479-4c8d-499a-b389-705c41a83a35"
+      ]
+    },
+    {
+      "company_id": "da410614-2e48-49b1-aa42-1566160ac284",
+      "company_name": "Watermark Books & Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "cc7b17b9-baaa-455e-90eb-82a4c769adfe"
+      ]
+    },
+    {
+      "company_id": "9fd3a913-cce6-4397-b1f7-227b90caac92",
+      "company_name": "Weaver's Stove & Patio",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "ff23a8a6-c094-48a9-90d8-90b3fb56af82"
+      ]
+    },
+    {
+      "company_id": "a89f2be0-bc0b-4363-9c97-3474e8eeb70b",
+      "company_name": "Weirdoughs Bakery & Caf\u00e9",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "5a758642-21bf-417b-a0ac-5510fbe5338a"
+      ]
+    },
+    {
+      "company_id": "5f122bd8-19f5-4a05-9035-155cc64bcf10",
+      "company_name": "What Cheer Flea Market",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "38f8a1de-f8b2-4b91-8eb6-261cb92c6c55"
+      ]
+    },
+    {
+      "company_id": "fa9e6564-fc54-48d0-b28d-33dc43c592fe",
+      "company_name": "West Chester Orthodontics",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "9a5d8785-9f29-4330-8cfc-54885001bbe2"
+      ]
+    },
+    {
+      "company_id": "4ddb623a-c55f-4a14-a109-4d18a3cfdde3",
+      "company_name": "Whitecap Kayak",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3609705e-e04c-4d7b-88bb-163bd15294bb"
+      ]
+    },
+    {
+      "company_id": "a9a777e9-992a-4bde-94ef-8f2f2a75223e",
+      "company_name": "White Rock Soap Gallery",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "29e4b4fa-af1e-4c38-924f-35b7f25d977d"
+      ]
+    },
+    {
+      "company_id": "42d7d5a2-9402-4a87-a6fc-ade9fd0493b6",
+      "company_name": "Wild Rumpus Books",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4da20a34-9e0e-4713-a54b-f1e20856299f"
+      ]
+    },
+    {
+      "company_id": "b816ce3a-cb4c-4c6c-85fe-c99eb4c2dd02",
+      "company_name": "Willow Wood Market Cafe",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "08e17616-8f04-4838-bd42-d0df22415c7a"
+      ]
+    },
+    {
+      "company_id": "b705f93b-3368-48b4-b133-b0f1431c92c5",
+      "company_name": "Willoway Nurseries",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "0de40d59-07a3-4a2c-a833-a91d323a4b9c"
+      ]
+    },
+    {
+      "company_id": "017b4fc9-2d1b-4143-b2fc-2a5df0bd611b",
+      "company_name": "WML AQUATICS",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "42283cd5-dfde-4c84-99f5-be2987a7548c"
+      ]
+    },
+    {
+      "company_id": "c29d0d8a-b66e-4ff1-939a-a2f1c711d9ff",
+      "company_name": "WORD",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "11f144e9-1bac-4f42-a80a-447bd0a6b36e"
+      ]
+    },
+    {
+      "company_id": "4c440938-f666-4adb-a191-ffc36f28a9dd",
+      "company_name": "Wo's Custom Tailoring | Alterations | Suits & Wedding Gowns | Upper East Side",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "a1aa3797-0ba4-4108-b2c7-1ae6be1bfdd5"
+      ]
+    },
+    {
+      "company_id": "6abe469c-1a55-4a0c-a3f0-fff96504a3ab",
+      "company_name": "Yoga Soul Wellness Center",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "3b110bb9-e634-4c69-b2ec-74b126ef5d55"
+      ]
+    },
+    {
+      "company_id": "6b2d35a4-e527-4389-8ece-110d4a82aa25",
+      "company_name": "York Wellness Pharmacy",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "4d314e5c-7968-4dd3-af6a-43f64b3667b0"
+      ]
+    },
+    {
+      "company_id": "791015cc-eff6-475c-874c-f01355cdd456",
+      "company_name": "You Name It Collectables",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "77b00c53-4220-4814-bc91-439cfe54b9f8"
+      ]
+    },
+    {
+      "company_id": "65a790d1-637c-4aa9-81eb-0526ffe3f4c2",
+      "company_name": "Zeldenrust Farm Market",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "d0ec5d4f-3db6-473c-a0ba-4eec2826f9d1"
+      ]
+    },
+    {
+      "company_id": "de19b254-22fb-4792-84e7-dc8c9ce20ab4",
+      "company_name": "Zup's Food Market",
+      "subscription_count": 1,
+      "subscription_ids": [
+        "7e0c08b2-6c73-4d13-961d-c79c98933abc"
+      ]
+    }
+  ]
+}

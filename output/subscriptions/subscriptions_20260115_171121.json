@@ -1,0 +1,13 @@
+[
+  {
+    "status": "Success",
+    "company_name": "Miller\u2019s Smorgasbord",
+    "company_id": "08cb83ff-86ae-4345-ace8-30c2f4632eef",
+    "contact_id": "ff837efd-3a24-4c1e-acac-db9341b28ba0",
+    "tenant_domain": "millerssmorgas51562.onmicrosoft.com",
+    "order_id": "a7fbc4fd-15af-4e19-a8f6-b2286974c2ea",
+    "start_date": "2026-01-15",
+    "end_date": "2026-02-14",
+    "cancellation_window_end": "2026-01-22"
+  }
+]

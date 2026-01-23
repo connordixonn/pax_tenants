@@ -1,0 +1,9 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Quality Car Stereo,c29be225-86d0-47fe-be42-b7a08d13974c,26d7d56d-d3cc-401a-b261-0b88365dee1f,qualitycarster48713.onmicrosoft.com,ce1b0e53-d3c6-44d6-a2e7-4c19375e3599,2026-01-23,2026-02-22,2026-01-30
+Success,Phoenix Cleaners,a5ea147e-29b7-4c2d-9cf1-220a3e796a8c,612fcbec-b252-45be-a674-2946ca7a7715,phoenixcleaner14786.onmicrosoft.com,19f82f56-787e-4dd0-8b50-3686f6b2ef99,2026-01-23,2026-02-22,2026-01-30
+Success,Scraps of Love,d46c5fe1-bfaa-4a60-81d5-14b9fce7f409,f434bdd3-e7fa-49a5-84c9-280ad8b3c6b5,scrapsoflove28897.onmicrosoft.com,efc11237-3be2-4650-a19b-6e2c4c015604,2026-01-23,2026-02-22,2026-01-30
+Success,A & N Dog Boarding LLC,e263cd76-d7a1-4d85-a97c-b1cbcdaca911,f39cc801-c9dc-40a4-8089-ccdb4a09fc3d,andogboardingl26889.onmicrosoft.com,0d2d1ec4-86aa-4e47-8795-624655dfce68,2026-01-23,2026-02-22,2026-01-30
+Success,Front Street Cafe,ec9c26d1-28e6-47f5-91c3-90782372bb43,dc4ce3e1-9b3c-47c2-acb4-b1f7caccd0c6,frontstreetcaf23548.onmicrosoft.com,bece6c8e-35a4-4245-a68c-088076c2cce5,2026-01-23,2026-02-22,2026-01-30
+Success,Rio Valley Canning Co,ef9afa73-375c-4301-bcd9-878e28ca4113,5f8fde19-4091-4350-90a5-822c4f9c4251,riovalleycanni06148.onmicrosoft.com,a5d491ff-b4ab-4def-b75b-63cc9d7657ec,2026-01-23,2026-02-22,2026-01-30
+Success,Gallimods Hobby Shop,8274a706-6320-4009-bd3e-f9372e2e5fa1,35f4c5bb-c686-4fd8-a4d8-75746a781f9d,gallimodshobby74846.onmicrosoft.com,e5fa78b1-9af3-40c0-993b-f885311218d0,2026-01-23,2026-02-22,2026-01-30
+Success,Hapkido Fighting Arts,3cf95e16-def4-42d2-a2b6-e4bb2bca9869,830993e7-c24c-4602-a4fb-1b1f9ea0d226,hapkidofightin82138.onmicrosoft.com,27f2fa4f-9159-440a-a13e-cd5852c00e00,2026-01-23,2026-02-22,2026-01-30
