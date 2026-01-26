@@ -1,0 +1,37 @@
+[
+  {
+    "company": "Pro Landscapers LLC",
+    "status": "Failed",
+    "error": "Contact creation"
+  },
+  {
+    "company": "Lark Lawn & Garden",
+    "status": "Failed",
+    "error": "Contact creation"
+  },
+  {
+    "company": "Maple.Bar",
+    "status": "Failed",
+    "error": "Contact creation"
+  },
+  {
+    "company": "Automated Financial Services",
+    "status": "Failed",
+    "error": "Contact creation"
+  },
+  {
+    "company": "Smithfield Station",
+    "status": "Failed",
+    "error": "Contact creation"
+  },
+  {
+    "company": "Meraki Accounting and Tax, LLC",
+    "status": "Failed",
+    "error": "Contact creation"
+  },
+  {
+    "company": "Elements Laser Spa",
+    "status": "Failed",
+    "error": "Contact creation"
+  }
+]

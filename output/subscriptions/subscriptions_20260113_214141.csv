@@ -1,0 +1,25 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Fork & Spoon,3fa51d2f-22b6-41a5-bf5a-bf8a3fa4501c,d7454c86-d563-4ebb-9640-eb508a49dfe5,forkspoon71770.onmicrosoft.com,d182c9d0-f113-442e-9776-dede05adcb22,2026-01-13,2026-02-12,2026-01-20
+Success,Liberty Tax,97f676cb-1d21-4873-838c-fae9a9ab4d6c,42158fe3-13f4-4fbf-9d90-c50ba46a41d3,libertytax05216.onmicrosoft.com,2c018b96-1221-4346-85b1-862d3cd4341a,2026-01-13,2026-02-12,2026-01-20
+Success,Novel Strand Brewing Company,7c6afd51-7c54-4576-a5e9-7fdecc63b774,5e787b0b-16ac-4886-a646-f551b40975a0,novelstrandbre47451.onmicrosoft.com,a26729f4-c495-4517-ada2-0dd4f360add7,2026-01-13,2026-02-12,2026-01-20
+Success,Pilot Point Coffee House,55aafb87-0bd7-41f8-9d73-b195bce9cd42,b7d7d0f4-a603-43c8-9b51-b8de615b651a,pilotpointcoff05089.onmicrosoft.com,c74567b1-23e3-4d33-a6dc-f025ec776960,2026-01-13,2026-02-12,2026-01-20
+Success,Cherry Coffee Roasters - New Orleans,a4944e17-506d-42e1-b995-8571756fa0ad,ae857ea8-eb78-4e98-962d-88f9e85df57d,cherrycoffeero11716.onmicrosoft.com,a526030d-530d-4807-8075-1584bd1b735d,2026-01-13,2026-02-12,2026-01-20
+Success,Vessel Craft Coffee,4f300d1c-1d88-4357-ae95-f6ca1f736204,2d843f79-8258-4c4f-8739-6ece4fdce4b2,vesselcraftcof52924.onmicrosoft.com,68be0c5e-866f-4a6a-8774-6edd3a84b87b,2026-01-13,2026-02-12,2026-01-20
+Success,Left Bank Books Collective,9059bf87-cda2-42ac-9952-ef3d73054d6f,1f8d477c-d5fa-43de-ac98-2542a6408b9c,leftbankbooksc30910.onmicrosoft.com,16644643-60f2-44a7-8a10-f86e7e18a3b3,2026-01-13,2026-02-12,2026-01-20
+Success,Molten Java,28b3068e-e3cc-4908-9a41-6ef2fed46c64,1a0c3f15-5c77-481e-bebf-8b6bdc877234,moltenjava70498.onmicrosoft.com,5b4d2e5f-93a1-44e2-bc53-6ac88d1c25fa,2026-01-13,2026-02-12,2026-01-20
+Success,ReSOURCE Barre,249e3407-998c-432f-8d3a-f53795f51586,d81b55e8-1012-4a9d-829c-34033e16d2ff,resourcebarre18906.onmicrosoft.com,cd972775-9c4a-41e0-a0a9-2c41265813f6,2026-01-13,2026-02-12,2026-01-20
+Success,Morning Glory Cafe,fbadcb4d-c27b-4154-a21c-724ca1dbaa0d,e3329345-061c-4580-b3c2-53c85a672a47,morninggloryca82824.onmicrosoft.com,172719a0-7505-48a2-a49a-72c8b66e315e,2026-01-13,2026-02-12,2026-01-20
+Success,Bird in Hand,a62e7e7d-a469-4323-b735-f7535c3c2368,be0ffd83-e98d-44fe-ab7b-6b87651b2afc,birdinhand83435.onmicrosoft.com,e9754c6c-d7a8-495e-9215-0aac5b34c5e9,2026-01-13,2026-02-12,2026-01-20
+Success,Hopscotch Coffee,517938de-1c82-4a53-8c38-5d9f018c88f8,af228e43-2e3e-402b-a2e7-3fe6ea574ac6,hopscotchcoffe59568.onmicrosoft.com,243346c7-67b2-4c14-ac3d-b5c306f1690f,2026-01-13,2026-02-12,2026-01-20
+Success,Sway Coffee Roasters,16217a83-ca7b-4a67-9c00-0802d81315bd,a5e87018-4b3e-4178-a9d5-912015ebb97c,swaycoffeeroas23322.onmicrosoft.com,0c4746ab-c109-4a15-a49a-d64538a79c8d,2026-01-13,2026-02-12,2026-01-20
+Success,Owl & Rabbit Gallery,9963c23a-4966-4b90-b03a-20a389ebddca,394cc415-bbf5-4438-9c96-37240e060f6b,owlrabbitgalle49696.onmicrosoft.com,ccb6bbde-0942-478f-ac39-bf8c99e51e5a,2026-01-13,2026-02-12,2026-01-20
+Success,Copper Fox Antiques,eda9c7de-292e-4ae8-bf5f-acf2e16a850f,8b3906d6-5d72-4eb9-8840-29e1df0f3986,copperfoxantiq21361.onmicrosoft.com,451fc1ca-49de-48a9-897c-0158c11cb6c9,2026-01-13,2026-02-12,2026-01-20
+Success,Driftless Books and Music,783a392f-c2a9-46b8-81dc-15e2cbcb190e,3e1a555b-adc1-42a0-8da9-458f4c4b0724,driftlessbooks40052.onmicrosoft.com,b4c07a4e-85c6-4f80-a368-544c993e2b5e,2026-01-13,2026-02-12,2026-01-20
+Success,Blue Bicycle Books,cf13c648-2d3e-437a-928a-4a844fe4bdf8,9f3ccb75-c705-4b9c-b152-556e99edabbe,bluebicycleboo28031.onmicrosoft.com,778bdd4c-9c6d-49e5-a309-686e4178d99b,2026-01-13,2026-02-12,2026-01-20
+Success,Turtle Town,b5b59e58-d5e4-40ec-9bbf-2eba7a3a4d02,3c1665b1-7ed0-41cc-bd89-979e3643b0a6,turtletown22480.onmicrosoft.com,ced51242-f55e-46e8-9d5d-f8bceca8b64f,2026-01-13,2026-02-12,2026-01-20
+Success,Bear Creek Winery,151fc90f-1553-489b-836e-4d25f2e4bea1,ebfe3191-edbc-4df9-82f2-0815bca5e411,bearcreekwiner71109.onmicrosoft.com,7800cbde-82af-438f-b67e-28952d318d11,2026-01-13,2026-02-12,2026-01-20
+Success,The Smiling Cow,a8b8576d-bd58-484d-b29e-a4f97a030f7b,9ad7f604-6271-4036-b908-62484a1ee5c7,thesmilingcow72939.onmicrosoft.com,30c50c86-620f-465c-bad1-5228e9c3af82,2026-01-13,2026-02-12,2026-01-20
+Success,Lucky Bean Coffee House,08201db2-def0-49b4-884c-8b19bcaf2bb6,09d21ea2-2b31-4f34-8774-cb3e77289472,luckybeancoffe10348.onmicrosoft.com,a90602d4-2d4d-4641-ba91-c2ddecdd491e,2026-01-13,2026-02-12,2026-01-20
+Success,Urban Handmade,1f9f9ffc-7ddf-4d39-8a1e-1009addec980,f414d51f-030f-45b4-b75f-818794d405b5,urbanhandmade15018.onmicrosoft.com,bc60f339-09b6-4c04-8a1d-e1dc214c97c4,2026-01-13,2026-02-12,2026-01-20
+Success,Mad Mary's Gift Shop & Soda Fountain,30bfda36-0241-45d3-9eaa-ffb50b6ae39f,61a1115c-964d-4fec-b71f-5bef2993a000,madmarysgiftsh45297.onmicrosoft.com,197e7ede-e3a5-4f96-aaf3-ea748456b385,2026-01-13,2026-02-12,2026-01-20
+Success,Blue Goose Fruit Market & Bakery,89e9c59c-eb95-44b3-a2b7-57421163ffa3,5023fee7-4abb-4df8-92d2-40e765ec55da,bluegoosefruit21023.onmicrosoft.com,9c686aeb-a62e-4afe-8a37-6f79630c9bf7,2026-01-13,2026-02-12,2026-01-20

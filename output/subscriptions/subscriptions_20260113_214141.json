@@ -1,0 +1,276 @@
+[
+  {
+    "status": "Success",
+    "company_name": "Fork & Spoon",
+    "company_id": "3fa51d2f-22b6-41a5-bf5a-bf8a3fa4501c",
+    "contact_id": "d7454c86-d563-4ebb-9640-eb508a49dfe5",
+    "tenant_domain": "forkspoon71770.onmicrosoft.com",
+    "order_id": "d182c9d0-f113-442e-9776-dede05adcb22",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Liberty Tax",
+    "company_id": "97f676cb-1d21-4873-838c-fae9a9ab4d6c",
+    "contact_id": "42158fe3-13f4-4fbf-9d90-c50ba46a41d3",
+    "tenant_domain": "libertytax05216.onmicrosoft.com",
+    "order_id": "2c018b96-1221-4346-85b1-862d3cd4341a",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Novel Strand Brewing Company",
+    "company_id": "7c6afd51-7c54-4576-a5e9-7fdecc63b774",
+    "contact_id": "5e787b0b-16ac-4886-a646-f551b40975a0",
+    "tenant_domain": "novelstrandbre47451.onmicrosoft.com",
+    "order_id": "a26729f4-c495-4517-ada2-0dd4f360add7",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "company": "Raven Caf\u00e9",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Pilot Point Coffee House",
+    "company_id": "55aafb87-0bd7-41f8-9d73-b195bce9cd42",
+    "contact_id": "b7d7d0f4-a603-43c8-9b51-b8de615b651a",
+    "tenant_domain": "pilotpointcoff05089.onmicrosoft.com",
+    "order_id": "c74567b1-23e3-4d33-a6dc-f025ec776960",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Cherry Coffee Roasters - New Orleans",
+    "company_id": "a4944e17-506d-42e1-b995-8571756fa0ad",
+    "contact_id": "ae857ea8-eb78-4e98-962d-88f9e85df57d",
+    "tenant_domain": "cherrycoffeero11716.onmicrosoft.com",
+    "order_id": "a526030d-530d-4807-8075-1584bd1b735d",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Vessel Craft Coffee",
+    "company_id": "4f300d1c-1d88-4357-ae95-f6ca1f736204",
+    "contact_id": "2d843f79-8258-4c4f-8739-6ece4fdce4b2",
+    "tenant_domain": "vesselcraftcof52924.onmicrosoft.com",
+    "order_id": "68be0c5e-866f-4a6a-8774-6edd3a84b87b",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Left Bank Books Collective",
+    "company_id": "9059bf87-cda2-42ac-9952-ef3d73054d6f",
+    "contact_id": "1f8d477c-d5fa-43de-ac98-2542a6408b9c",
+    "tenant_domain": "leftbankbooksc30910.onmicrosoft.com",
+    "order_id": "16644643-60f2-44a7-8a10-f86e7e18a3b3",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Molten Java",
+    "company_id": "28b3068e-e3cc-4908-9a41-6ef2fed46c64",
+    "contact_id": "1a0c3f15-5c77-481e-bebf-8b6bdc877234",
+    "tenant_domain": "moltenjava70498.onmicrosoft.com",
+    "order_id": "5b4d2e5f-93a1-44e2-bc53-6ac88d1c25fa",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "ReSOURCE Barre",
+    "company_id": "249e3407-998c-432f-8d3a-f53795f51586",
+    "contact_id": "d81b55e8-1012-4a9d-829c-34033e16d2ff",
+    "tenant_domain": "resourcebarre18906.onmicrosoft.com",
+    "order_id": "cd972775-9c4a-41e0-a0a9-2c41265813f6",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Morning Glory Cafe",
+    "company_id": "fbadcb4d-c27b-4154-a21c-724ca1dbaa0d",
+    "contact_id": "e3329345-061c-4580-b3c2-53c85a672a47",
+    "tenant_domain": "morninggloryca82824.onmicrosoft.com",
+    "order_id": "172719a0-7505-48a2-a49a-72c8b66e315e",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Bird in Hand",
+    "company_id": "a62e7e7d-a469-4323-b735-f7535c3c2368",
+    "contact_id": "be0ffd83-e98d-44fe-ab7b-6b87651b2afc",
+    "tenant_domain": "birdinhand83435.onmicrosoft.com",
+    "order_id": "e9754c6c-d7a8-495e-9215-0aac5b34c5e9",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Hopscotch Coffee",
+    "company_id": "517938de-1c82-4a53-8c38-5d9f018c88f8",
+    "contact_id": "af228e43-2e3e-402b-a2e7-3fe6ea574ac6",
+    "tenant_domain": "hopscotchcoffe59568.onmicrosoft.com",
+    "order_id": "243346c7-67b2-4c14-ac3d-b5c306f1690f",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Sway Coffee Roasters",
+    "company_id": "16217a83-ca7b-4a67-9c00-0802d81315bd",
+    "contact_id": "a5e87018-4b3e-4178-a9d5-912015ebb97c",
+    "tenant_domain": "swaycoffeeroas23322.onmicrosoft.com",
+    "order_id": "0c4746ab-c109-4a15-a49a-d64538a79c8d",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Owl & Rabbit Gallery",
+    "company_id": "9963c23a-4966-4b90-b03a-20a389ebddca",
+    "contact_id": "394cc415-bbf5-4438-9c96-37240e060f6b",
+    "tenant_domain": "owlrabbitgalle49696.onmicrosoft.com",
+    "order_id": "ccb6bbde-0942-478f-ac39-bf8c99e51e5a",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "company": "Wildflower Cafe",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Copper Fox Antiques",
+    "company_id": "eda9c7de-292e-4ae8-bf5f-acf2e16a850f",
+    "contact_id": "8b3906d6-5d72-4eb9-8840-29e1df0f3986",
+    "tenant_domain": "copperfoxantiq21361.onmicrosoft.com",
+    "order_id": "451fc1ca-49de-48a9-897c-0158c11cb6c9",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Driftless Books and Music",
+    "company_id": "783a392f-c2a9-46b8-81dc-15e2cbcb190e",
+    "contact_id": "3e1a555b-adc1-42a0-8da9-458f4c4b0724",
+    "tenant_domain": "driftlessbooks40052.onmicrosoft.com",
+    "order_id": "b4c07a4e-85c6-4f80-a368-544c993e2b5e",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Blue Bicycle Books",
+    "company_id": "cf13c648-2d3e-437a-928a-4a844fe4bdf8",
+    "contact_id": "9f3ccb75-c705-4b9c-b152-556e99edabbe",
+    "tenant_domain": "bluebicycleboo28031.onmicrosoft.com",
+    "order_id": "778bdd4c-9c6d-49e5-a309-686e4178d99b",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Turtle Town",
+    "company_id": "b5b59e58-d5e4-40ec-9bbf-2eba7a3a4d02",
+    "contact_id": "3c1665b1-7ed0-41cc-bd89-979e3643b0a6",
+    "tenant_domain": "turtletown22480.onmicrosoft.com",
+    "order_id": "ced51242-f55e-46e8-9d5d-f8bceca8b64f",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Bear Creek Winery",
+    "company_id": "151fc90f-1553-489b-836e-4d25f2e4bea1",
+    "contact_id": "ebfe3191-edbc-4df9-82f2-0815bca5e411",
+    "tenant_domain": "bearcreekwiner71109.onmicrosoft.com",
+    "order_id": "7800cbde-82af-438f-b67e-28952d318d11",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "The Smiling Cow",
+    "company_id": "a8b8576d-bd58-484d-b29e-a4f97a030f7b",
+    "contact_id": "9ad7f604-6271-4036-b908-62484a1ee5c7",
+    "tenant_domain": "thesmilingcow72939.onmicrosoft.com",
+    "order_id": "30c50c86-620f-465c-bad1-5228e9c3af82",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Lucky Bean Coffee House",
+    "company_id": "08201db2-def0-49b4-884c-8b19bcaf2bb6",
+    "contact_id": "09d21ea2-2b31-4f34-8774-cb3e77289472",
+    "tenant_domain": "luckybeancoffe10348.onmicrosoft.com",
+    "order_id": "a90602d4-2d4d-4641-ba91-c2ddecdd491e",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Urban Handmade",
+    "company_id": "1f9f9ffc-7ddf-4d39-8a1e-1009addec980",
+    "contact_id": "f414d51f-030f-45b4-b75f-818794d405b5",
+    "tenant_domain": "urbanhandmade15018.onmicrosoft.com",
+    "order_id": "bc60f339-09b6-4c04-8a1d-e1dc214c97c4",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Mad Mary's Gift Shop & Soda Fountain",
+    "company_id": "30bfda36-0241-45d3-9eaa-ffb50b6ae39f",
+    "contact_id": "61a1115c-964d-4fec-b71f-5bef2993a000",
+    "tenant_domain": "madmarysgiftsh45297.onmicrosoft.com",
+    "order_id": "197e7ede-e3a5-4f96-aaf3-ea748456b385",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  },
+  {
+    "status": "Success",
+    "company_name": "Blue Goose Fruit Market & Bakery",
+    "company_id": "89e9c59c-eb95-44b3-a2b7-57421163ffa3",
+    "contact_id": "5023fee7-4abb-4df8-92d2-40e765ec55da",
+    "tenant_domain": "bluegoosefruit21023.onmicrosoft.com",
+    "order_id": "9c686aeb-a62e-4afe-8a37-6f79630c9bf7",
+    "start_date": "2026-01-13",
+    "end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20"
+  }
+]

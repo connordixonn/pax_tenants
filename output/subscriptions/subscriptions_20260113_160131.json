@@ -1,0 +1,140 @@
+[
+  {
+    "company": "Smith Advisory Group - Ameriprise Financial Services, LLC",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Diana M. Reed & Associates, PC",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Smoker Smith & Associates P.C.",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Tony's Tax Preparation",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Lengemann & Associates PC",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Michael L Johnson CPA PC",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Roddy D McDowell, Jr., MD",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Roddy D McDowell, Jr., MD",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Joyner, Kirkham, Keel & Robertson, P.C.",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "status": "Success",
+    "created_at": "2026-01-13T16:01:02.810248",
+    "company_name": "Anderson Bradshaw Tax Consultants",
+    "company_id": "a4fa8662-1283-4c42-91f2-9920ce5148c6",
+    "company_address": "1804 Staples Mill Road, Richmond, VA 23230",
+    "company_website": "https://www.andersonbradshawtax.com/",
+    "company_phone": "508-203-6017",
+    "contact_id": "04037dc9-a9cd-4e36-8a87-50d58f591d29",
+    "contact_first_name": "Harper",
+    "contact_last_name": "Gibbs",
+    "contact_email": "harpergibbska@gmail.com",
+    "product_id": "7b7b28cf-ec28-4955-a845-643b7dfd00af",
+    "product_name": "Microsoft 365 Business Basic (no Teams) [NCE]",
+    "order_id": "2a429e33-c664-4500-9bb5-ab7ab15f2b91",
+    "tenant_domain": "andersonbradsh99511.onmicrosoft.com",
+    "subscription_start_date": "2026-01-13",
+    "subscription_end_date": "2026-02-12",
+    "cancellation_window_end": "2026-01-20",
+    "commitment_term": "Monthly",
+    "commitment_id": "79d179d7-3837-41b4-9efb-dd10d33d4ed8",
+    "billing_term": "Monthly",
+    "quantity": 1,
+    "api_response": {
+      "id": "2a429e33-c664-4500-9bb5-ab7ab15f2b91",
+      "companyId": "a4fa8662-1283-4c42-91f2-9920ce5148c6",
+      "createdDate": "2026-01-13",
+      "orderedBy": "Pax8Partner",
+      "isScheduled": false,
+      "lineItems": [
+        {
+          "id": "35ac40b2-384b-4e91-b876-ba4e35738e1d",
+          "subscriptionId": "7f61ae49-2301-4fc0-b8ab-2058af4c900e",
+          "productId": "7b7b28cf-ec28-4955-a845-643b7dfd00af",
+          "commitmentTermId": "79d179d7-3837-41b4-9efb-dd10d33d4ed8",
+          "provisionStartDate": "2026-01-13T21:00:59.000Z",
+          "billingTerm": "Monthly",
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "company": "Tax Defense Network",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Serrano's Landscaping",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Greenleaf Landscaping Solutions",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Apex Accounting Services",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "623ae5d0-01cc-4334-beeb-07f37efdce25"
+  },
+  {
+    "company": "The Daily Grind Coffee Shop",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Pristine Greens Lawn Care",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Clarity Tax Advisors",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "The Spice Rack",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Elite Lawn & Landscape, LLC.",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Water View Grill",
+    "status": "Failed",
+    "error": "Company creation failed"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "company": "Montana Accounting Group",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Blue Horizon Landscaping",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "0a055905-37ee-43ad-af46-5ba66a5da35a"
+  },
+  {
+    "company": "Bella Luna",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "a910704f-c3de-4f2a-97a8-2d414639ef34"
+  }
+]

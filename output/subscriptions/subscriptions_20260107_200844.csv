@@ -1,0 +1,2 @@
+company_name,company_id,contact_email,contact_first_name,contact_last_name,tenant_domain,order_id,product_name,subscription_start_date,subscription_end_date,cancellation_window_end,commitment_term,billing_term,quantity,status,created_at
+Anchor Accounting & Tax,25358985-6941-4b15-8c3b-51a65619fd75,sarawan934@gmail.com,Sara,Wan,anchoraccounti78614.onmicrosoft.com,62431ab1-3428-4d8b-a1b2-608e90057661,Exchange Online (Plan 1) [NCE],2026-01-07,2026-02-06,2026-01-14,Monthly,Monthly,1,Success,2026-01-07T20:08:39.699594

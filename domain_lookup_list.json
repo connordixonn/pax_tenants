@@ -1,0 +1,112 @@
+[
+  {
+    "business": {
+      "name": "Antojitos Izcalli",
+      "address": "623 Hargrove E Rd",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zipcode": "35401"
+    },
+    "search_query": "Antojitos Izcalli Tuscaloosa AL",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Lane\u2019s Quickie Tacos",
+      "address": "409 W Maxwell Dr",
+      "city": "Fairbanks",
+      "state": "AK",
+      "zipcode": "99701"
+    },
+    "search_query": "Lane\u2019s Quickie Tacos Fairbanks AK",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Casa De Falafel",
+      "address": "6835 W Olive Ave",
+      "city": "Glendale",
+      "state": "AZ",
+      "zipcode": "85301"
+    },
+    "search_query": "Casa De Falafel Glendale AZ",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Meld Kitchen & Sandwich Bar",
+      "address": "1001 E 33rd St",
+      "city": "Bentonville",
+      "state": "AR",
+      "zipcode": "72712"
+    },
+    "search_query": "Meld Kitchen & Sandwich Bar Bentonville AR",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Del Campo Empanadas",
+      "address": "3101 N Meacham Rd",
+      "city": "Fort Worth",
+      "state": "TX",
+      "zipcode": "76109"
+    },
+    "search_query": "Del Campo Empanadas Fort Worth TX",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Blue Sky Tax Services",
+      "address": "415 S 1st St",
+      "city": "Rogers",
+      "state": "AR",
+      "zipcode": "72756"
+    },
+    "search_query": "Blue Sky Tax Services Rogers AR",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Green Thumb Landscaping",
+      "address": "212 S Main St",
+      "city": "Marfa",
+      "state": "TX",
+      "zipcode": "79843"
+    },
+    "search_query": "Green Thumb Landscaping Marfa TX",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Elm Street Accounting",
+      "address": "603 Elm St",
+      "city": "Fargo",
+      "state": "ND",
+      "zipcode": "58102"
+    },
+    "search_query": "Elm Street Accounting Fargo ND",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "The Cozy Spoon Cafe",
+      "address": "27 S Main St",
+      "city": "Northfield",
+      "state": "MN",
+      "zipcode": "55057"
+    },
+    "search_query": "The Cozy Spoon Cafe Northfield MN",
+    "domain": null
+  },
+  {
+    "business": {
+      "name": "Oasis Massage & Wellness",
+      "address": "124 Walnut St",
+      "city": "Bozeman",
+      "state": "MT",
+      "zipcode": "59715"
+    },
+    "search_query": "Oasis Massage & Wellness Bozeman MT",
+    "domain": null
+  }
+]

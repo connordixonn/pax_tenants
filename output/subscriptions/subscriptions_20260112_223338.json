@@ -1,0 +1,121 @@
+[
+  {
+    "company": "Smith Advisory Group - Ameriprise Financial Services, LLC",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "cd82682a-661a-446f-9550-050634b4d82a"
+  },
+  {
+    "company": "Diana M. Reed & Associates, PC",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "2ec64593-94c1-44c7-a181-00bdb533ea3e"
+  },
+  {
+    "company": "Smoker Smith & Associates P.C.",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "77ceba22-8e0f-49af-b993-41af8516d2d2"
+  },
+  {
+    "company": "Tony's Tax Preparation",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "398c4d56-e5e8-4d4e-9c61-b53d5889bddb"
+  },
+  {
+    "company": "Lengemann & Associates PC",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "b7dea81a-1282-492a-a4eb-1bc5611067c7"
+  },
+  {
+    "company": "Michael L Johnson CPA PC",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "a631a25b-8bc2-47df-a9ed-0b8f496b354f"
+  },
+  {
+    "company": "Roddy D McDowell, Jr., MD",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "9b83d655-66e6-4a55-998d-c5db9b55ab14"
+  },
+  {
+    "company": "Roddy D McDowell, Jr., MD",
+    "status": "Failed",
+    "error": "Company creation failed"
+  },
+  {
+    "company": "Joyner, Kirkham, Keel & Robertson, P.C.",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "c6ffd179-d00e-4573-bc29-f638d609b0f7"
+  },
+  {
+    "company": "Anderson Bradshaw Tax Consultants",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "a4fa8662-1283-4c42-91f2-9920ce5148c6"
+  },
+  {
+    "company": "Tax Defense Network",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "5e690a53-76fa-4c7f-a202-51403eb02d61"
+  },
+  {
+    "company": "Serrano's Landscaping",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "2b1b1f7a-daee-472f-b9cd-8770992c0825"
+  },
+  {
+    "company": "Greenleaf Landscaping Solutions",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "a65a0eb6-4aec-4360-9117-a9dbb236399e"
+  },
+  {
+    "company": "Apex Accounting Services",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "623ae5d0-01cc-4334-beeb-07f37efdce25"
+  },
+  {
+    "company": "The Daily Grind Coffee Shop",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "4a3c1c1b-80e7-434e-a31f-9d3e932b76ef"
+  },
+  {
+    "company": "Pristine Greens Lawn Care",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "41e2bf6f-d1fd-41fb-8730-5b8ac96224d5"
+  },
+  {
+    "company": "Clarity Tax Advisors",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "4c993d3d-1783-4da5-ae2f-82bd1c37529d"
+  },
+  {
+    "company": "The Spice Rack",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "380ea432-973b-4884-8c5b-552542369e9f"
+  },
+  {
+    "company": "Elite Lawn & Landscape, LLC.",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "ca6eb1bd-fedc-466f-abf6-a32fd5a98a7b"
+  },
+  {
+    "company": "Water View Grill",
+    "status": "Failed",
+    "error": "Order failed",
+    "company_id": "f396b234-d2f6-4574-bb5e-192aed372049"
+  }
+]
