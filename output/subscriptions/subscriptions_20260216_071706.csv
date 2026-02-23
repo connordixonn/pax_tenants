@@ -1,0 +1,6 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Skate Center Smyrna,1b505efb-f824-4a12-a05d-5b8839f6fbb8,71e68faa-346e-46dc-b46a-e49dd382e8d8,skatecentersmy41167.onmicrosoft.com,b369201c-419a-48bd-a465-08c925ef330d,2026-02-16,2026-03-18,2026-02-23
+Success,Boardwalk,7a8a7a9f-fd8b-4cee-b96d-fb62bd3d2bb2,c6fe38e9-f270-4af1-9767-538a4815bd28,boardwalk74840.onmicrosoft.com,72727a5d-4393-4720-a0de-aae8a42131e0,2026-02-16,2026-03-18,2026-02-23
+Success,Falcon Hill Farm,21ce20c3-863e-4f2d-bed9-4c35c7796737,2106c69f-7734-4fc1-8b17-9f910f3a3eb0,falconhillfarm84725.onmicrosoft.com,a56fd296-ddfc-42c4-8758-0234174e831a,2026-02-16,2026-03-18,2026-02-23
+Success,Narrow Escape,93288eb9-d945-45d6-aab7-e2ff4a07713a,083da866-c362-43ed-b565-33039f4f1a25,narrowescape95221.onmicrosoft.com,0a93f116-d031-480d-a73a-c44cb99e4a66,2026-02-16,2026-03-18,2026-02-23
+Success,Good Health Herbs,1ac21726-452e-41d0-b985-8b209c5b68d9,b58e0141-26e6-430a-9fb9-c7ea7c240536,goodhealthherb97262.onmicrosoft.com,9e93464e-b544-4c4a-92a4-c55e345c52bb,2026-02-16,2026-03-18,2026-02-23

@@ -1,0 +1,18 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Cedar Rapids Curling,c37c49c1-0400-4e6e-ad20-6be00eb9fd9e,95450cca-1b8e-4681-b906-6cd0d7b59128,cedarrapidscur96238.onmicrosoft.com,54d6257f-f68e-4afd-9da0-c49392e31af2,2026-01-26,2026-02-25,2026-02-02
+Success,McNabb Games,8d3c045f-47c9-45a2-b6c2-949d4937c713,f4645ce4-25e6-4973-b863-c522c1f90bd4,mcnabbgames91872.onmicrosoft.com,fffa794c-8695-4678-9bc8-e696a5791072,2026-01-26,2026-02-25,2026-02-02
+Success,The Library Grill,6dacb7f1-e407-466a-b1a2-85e9cac0ced4,de0b1842-f8fd-40da-afa7-399a3de4986f,thelibrarygril79535.onmicrosoft.com,cc5674c4-bd68-40f8-8c42-472a076c98da,2026-01-26,2026-02-25,2026-02-02
+Success,Urban Express Charter,851d4ca9-2b05-419d-9c40-3f71e9ce0ed7,8266fcc0-8db3-4135-b02e-88ddff8e690d,urbanexpressch72117.onmicrosoft.com,c5a2b9d0-80e7-4771-a0a1-17f86051f2e3,2026-01-26,2026-02-25,2026-02-02
+Success,Maryland Party Rental,5d42c3db-8ac5-4f96-a51d-74eacc8f226f,97680b63-31a8-409e-ab06-f2cebc1d2f70,marylandpartyr78388.onmicrosoft.com,9365f97e-1a74-4981-b93b-1e04a75f61aa,2026-01-26,2026-02-25,2026-02-02
+Success,Z.E.N. Foods,d32a5a50-c505-49b4-85bf-a16ce0d95577,3fa6ca35-7e36-416f-929e-b1a24de4b8f6,zenfoods96675.onmicrosoft.com,759fcfe1-dcc3-49e5-bd7a-abc029afb0da,2026-01-26,2026-02-25,2026-02-02
+Success,Dave's Piano Showroom,5554d50c-ae0d-4ec7-b5bb-89ecc8951ab5,4901b51a-1458-4480-9205-b995e60094ac,davespianoshow39032.onmicrosoft.com,a3a5edb7-01b3-4d1a-89e9-c9285cafd91e,2026-01-26,2026-02-25,2026-02-02
+Success,Zeeks Comics And Games,741cc898-9b0d-47ed-8169-5926d1592f1c,72875eac-6e30-4d7b-b46a-cf35a8b80be3,zeekscomicsand17268.onmicrosoft.com,5264e73b-46ea-4386-baf7-0c6966b70590,2026-01-26,2026-02-25,2026-02-02
+Success,Stix-N-Stonz,42c594dd-c5c2-4c4d-80de-9d7830193c77,e7208349-8f16-4258-bcde-04c21e6a2485,stixnstonz29459.onmicrosoft.com,d64d8b20-ea72-4191-bc2e-df35c962d3de,2026-01-26,2026-02-25,2026-02-02
+Success,Dawg Haus,0ee0a49c-5fbe-404b-8fac-051cc345a70f,a8149915-9501-4cef-a40e-7b4e520e6cbb,dawghaus14304.onmicrosoft.com,c77e16c7-71c8-48a7-91a2-7cbb3ec83877,2026-01-26,2026-02-25,2026-02-02
+Success,Smithville General Store,a8b1922f-19ba-4feb-a47c-83a3915df2ac,78d1914a-573e-44ff-8048-ff504408c857,smithvillegene20358.onmicrosoft.com,546a44eb-23e8-4b46-afa9-4a1c3f330ca1,2026-01-26,2026-02-25,2026-02-02
+Success,Design Ranch,587acc90-59ab-4801-a089-096d2081727a,40b06c01-e88e-4393-bd22-c8432aa96bc0,designranch34149.onmicrosoft.com,650e3cac-a613-44e3-ac91-f826efd7ccec,2026-01-26,2026-02-25,2026-02-02
+Success,Lost4toys,f120064e-256e-46cd-8ebf-b7131cf2c5c6,f48dec7d-0bdb-492b-a13a-9157bceee623,lost4toys65086.onmicrosoft.com,55072fe9-169e-4bcd-9d23-94c551617e1c,2026-01-26,2026-02-25,2026-02-02
+Success,NOTO Escapes,124d29c5-7ba8-4ff4-889f-c0257f015eab,e8bc483f-0190-473b-90b7-7eab65938722,notoescapes15520.onmicrosoft.com,4a623a4d-2cab-4587-a0b9-53c6184db683,2026-01-26,2026-02-25,2026-02-02
+Success,Bull Run Distillery,6103a396-c078-440c-947a-790b2496e3e3,15165b54-0968-476e-84a4-0828d846f0ca,bullrundistill16837.onmicrosoft.com,f3964b31-451e-44be-b5ef-b0a82686639d,2026-01-26,2026-02-25,2026-02-02
+Success,LowerGear Outdoors,49696d85-6bef-4f90-ad9e-c8c967c84e0f,69de7634-ff96-4f25-ad99-7929d4712b32,lowergearoutdo96174.onmicrosoft.com,d71410c9-60f2-44ed-8bd3-925895888019,2026-01-26,2026-02-25,2026-02-02
+Success,Cafe Paradiso,94af6701-8e43-4228-af67-79daf180fe09,28eadd9e-1729-42a3-a19d-791bd28eaac7,cafeparadiso47058.onmicrosoft.com,9c650f5d-863b-45ae-afaf-fb4c45b01e99,2026-01-26,2026-02-25,2026-02-02

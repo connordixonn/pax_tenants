@@ -1,0 +1,167 @@
+[
+  {
+    "status": "Success",
+    "company_name": "Hotel Kinsley",
+    "company_id": "03ccf798-d761-4039-91fb-bf99b5c1d335",
+    "contact_id": "b108a5a8-409e-4987-ac0d-220db23c8ffc",
+    "tenant_domain": "hotelkinsley38483.onmicrosoft.com",
+    "order_id": "ce28f785-3c1d-4cb3-a4fd-d6d3682a3309",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Lionheart Games LLC",
+    "company_id": "e0158843-8db0-42ab-b291-07d2aecee382",
+    "contact_id": "9cf0c12a-2d3a-46fb-aaf5-8382efb6321c",
+    "tenant_domain": "lionheartgames93494.onmicrosoft.com",
+    "order_id": "025651e8-ad21-4829-bcb8-160471acc354",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Calla Lily Tea Room",
+    "company_id": "fca453b4-c95f-4df4-a24e-a653b649e836",
+    "contact_id": "056dbe67-5ee7-4d92-98ce-9dab9b53a704",
+    "tenant_domain": "callalilytearo41698.onmicrosoft.com",
+    "order_id": "97fcb879-cd58-4a8d-ac05-476516a64f38",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Wild World Paintball",
+    "company_id": "c7a87d76-896e-42c4-b93c-fcaf0ff7369a",
+    "contact_id": "51158e57-0c34-43a3-a174-36b6056c18dc",
+    "tenant_domain": "wildworldpaint63268.onmicrosoft.com",
+    "order_id": "3f22b9b5-a33a-42be-8a9c-1b28bd9dd362",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Happy Trails Outfitters",
+    "company_id": "69a3493c-a69f-47b7-bcfe-94b80b81f46b",
+    "contact_id": "e2dc764a-8bdd-4d5d-b0db-9cba2923aea3",
+    "tenant_domain": "happytrailsout73879.onmicrosoft.com",
+    "order_id": "076aaf64-f428-4d8f-9868-149478c1700a",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Samiches Bar & Grill",
+    "company_id": "952634ca-d168-4637-83f5-c3104280dd75",
+    "contact_id": "017daf7e-e88c-403d-8dfe-97a42bbdea63",
+    "tenant_domain": "samichesbargri93745.onmicrosoft.com",
+    "order_id": "3daa6f39-f13e-4caf-a39b-2aa18a3a76f1",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Kabab and Naan",
+    "company_id": "c7f7a0c2-efd9-4ca1-ae47-0ce6ceba78e5",
+    "contact_id": "c06abff5-9266-405c-9d61-633f6b9bb83e",
+    "tenant_domain": "kababandnaan62354.onmicrosoft.com",
+    "order_id": "ba3490d5-e986-4bb7-9d0e-f1dceea6200b",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Barefoot Baby Boutique",
+    "company_id": "56849bdb-7dbc-487a-9b37-de13eaf0e04f",
+    "contact_id": "31c4f5f0-7a88-4f74-b434-491281c58647",
+    "tenant_domain": "barefootbabybo74549.onmicrosoft.com",
+    "order_id": "6f4973d5-14d8-46c5-ba0a-5035aef8e4f6",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Alary Farm",
+    "company_id": "81f80085-3a98-4fef-86f9-663c894ad940",
+    "contact_id": "cb4d91bc-7407-4942-8083-799b1181b209",
+    "tenant_domain": "alaryfarm08004.onmicrosoft.com",
+    "order_id": "f9fff80f-d127-4d6b-b30e-c381634cb816",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Saltville Grotto & Spa",
+    "company_id": "c1d68bba-dd2d-41f5-930f-fbf7c2c5fb38",
+    "contact_id": "a6611893-3b7f-4e3c-acf8-c4943e440353",
+    "tenant_domain": "saltvillegrott44092.onmicrosoft.com",
+    "order_id": "0a325a1d-e7dc-4b15-a18a-01b7715e5b77",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Gameology",
+    "company_id": "eea0201e-e150-48d8-859c-864943f1f693",
+    "contact_id": "8e3f5d16-2132-4f11-8db8-bf366341bbe3",
+    "tenant_domain": "gameology96771.onmicrosoft.com",
+    "order_id": "1a843728-b29d-465b-b6af-6bd60df6f649",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Black Bird Apothecary",
+    "company_id": "ad9f7013-80ed-4fa5-b285-a618c22600d3",
+    "contact_id": "d661caa8-ffe4-4ac1-a96d-9796c5cd8a7c",
+    "tenant_domain": "blackbirdapoth64200.onmicrosoft.com",
+    "order_id": "b6bef2cc-94ba-4243-9a35-e3a0c16181c2",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Coast Lock & Safe",
+    "company_id": "2bd56dfe-1c4d-4d5a-ad00-47ea24989f12",
+    "contact_id": "bcce4ae2-d119-44af-abb8-0d36547031a7",
+    "tenant_domain": "coastlocksafe79631.onmicrosoft.com",
+    "order_id": "16911ba4-b4e1-472b-8f8b-4eb5fdace7a0",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Boston Doula Services",
+    "company_id": "049ae8ad-fbf5-4d03-979c-f2e3c81de4cf",
+    "contact_id": "16fa671c-abe0-430a-b8fd-de96f3f9f81c",
+    "tenant_domain": "bostondoulaser75361.onmicrosoft.com",
+    "order_id": "f5319d88-12a8-4b12-8d9f-6ef95c35a66b",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  },
+  {
+    "status": "Success",
+    "company_name": "Hourglass Lingerie",
+    "company_id": "1a1106e1-314b-444d-b9db-cb40dcab4e21",
+    "contact_id": "baf0eaf2-84ef-440a-812a-25423bea120e",
+    "tenant_domain": "hourglasslinge39912.onmicrosoft.com",
+    "order_id": "ce3360e2-d7c4-4a2c-8865-6d3268c8be3d",
+    "start_date": "2026-02-18",
+    "end_date": "2026-03-20",
+    "cancellation_window_end": "2026-02-25"
+  }
+]

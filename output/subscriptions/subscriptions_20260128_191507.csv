@@ -1,0 +1,19 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Larson's Language Center,b7678294-d251-4313-b725-a7d76e3d8f65,8b05769a-4836-43c9-b184-407545a40fa5,larsonslanguag18243.onmicrosoft.com,d575d28d-7318-44a7-857f-28d7e7ce637d,2026-01-28,2026-02-27,2026-02-04
+Success,Orlando Curling Club,d0de6c27-a18b-44f9-bdd0-3bba70f75284,294066de-bc11-4fb7-bf22-9bfd9675dd96,orlandocurling41657.onmicrosoft.com,c26a6de7-a85e-4a10-ad44-e90aed076dd7,2026-01-28,2026-02-27,2026-02-04
+Success,Booklovers' Gourmet,f8b6d971-cc50-4498-b32a-4858cccc1c69,7b2fbcc9-fc1e-44f1-85b4-27a86394e7d3,bookloversgour48543.onmicrosoft.com,f0be309e-3cf0-4164-802d-1db90b97e3d1,2026-01-28,2026-02-27,2026-02-04
+Success,Paws-To-Share,eefa848f-aa02-48d0-b457-b04554756d30,7851c592-096e-4c12-8e96-3941abe830f8,pawstoshare30179.onmicrosoft.com,4c51f168-78be-4c8d-ab4b-e95ea1682f35,2026-01-28,2026-02-27,2026-02-04
+Success,Swords and Spoons,769f8db7-daba-483a-bb4c-313f069d0769,e8a33296-c46d-4e49-9058-b94d4e6b1815,swordsandspoon57366.onmicrosoft.com,0da2d374-32fd-41bc-82d1-b76fc89a9134,2026-01-28,2026-02-27,2026-02-04
+Success,ITChamp,9498baaf-5ab1-4914-8c0a-eeda171477b8,ab31532d-da8e-42c4-ab43-d54b6b3684b3,itchamp49670.onmicrosoft.com,d03b7f3a-2364-455a-8155-281d2fe37b00,2026-01-28,2026-02-27,2026-02-04
+Success,Live Art Aquatics,17dc7a46-c27c-4729-b268-1df5b0c0cfb4,5e3bf668-c78a-46dd-99bc-f8a73fdc39ac,liveartaquatic37078.onmicrosoft.com,ddf59bf8-be77-4faf-ae47-b28ce030537f,2026-01-28,2026-02-27,2026-02-04
+Success,Rasty's Bar B Que,1bd31b60-c404-4f5c-939b-d18eef2643df,8b8988b9-3fdf-4c40-bc2f-7057b1e9ca5d,rastysbarbque59565.onmicrosoft.com,c8cf3620-172a-4b44-8606-159b84cd9ce4,2026-01-28,2026-02-27,2026-02-04
+Success,Mountain Fever Studios,3620ee54-4c6e-4207-97af-35395444c546,c8ff85d5-3339-4220-88aa-e601d370562f,mountainfevers19490.onmicrosoft.com,b3e85f8e-e4de-4dca-8bd9-b9014a1e4de2,2026-01-28,2026-02-27,2026-02-04
+Success,NY Lingerie,44270c9f-f492-41f0-9a6c-33f3dfe7e68a,0a3f86f6-75c0-4b24-80de-a468167371b3,nylingerie72233.onmicrosoft.com,908c6b32-62f9-4df3-a612-4124f8cd6317,2026-01-28,2026-02-27,2026-02-04
+Success,Bugu Brewing Company,a34bec83-68db-471d-803e-dad65faff98d,b8181a76-b474-4bc7-ba3d-19d2cc16ad8a,bugubrewingcom30816.onmicrosoft.com,cf0a8bf7-db79-4894-8be5-5eee65ac2969,2026-01-28,2026-02-27,2026-02-04
+Success,Selva Spa,bfdceb03-3dde-4eec-b051-18652ede809f,a1f5b644-8bc4-4fec-9d7d-cce8e6274a17,selvaspa62643.onmicrosoft.com,d710fc1e-6708-4697-a9bc-3fa8acf812c4,2026-01-28,2026-02-27,2026-02-04
+Success,The Battleground Cafe,8dd78850-be8e-4afb-a512-ff84f0bcab59,ddc8b2ed-a134-4dd2-a9fa-62ccbc9819c3,thebattlegroun51304.onmicrosoft.com,c74cada3-0c56-4522-8237-0a385bc07e3d,2026-01-28,2026-02-27,2026-02-04
+Success,EDGE Kids Gym,e9f4806b-9e34-4afe-b5e0-7fd9d56e8c14,a79025b4-4c59-4e39-bf75-e128273c46ef,edgekidsgym55427.onmicrosoft.com,6bfd2827-9987-413d-8f2a-4506329513b7,2026-01-28,2026-02-27,2026-02-04
+Success,Popplers Music,242c9b75-515b-4bc9-8748-208e5f476188,0fe34f71-75ea-451b-8e40-34b518c7143a,popplersmusic23251.onmicrosoft.com,9a92b402-adb0-4bae-9f3d-1a0f43b6bba0,2026-01-28,2026-02-27,2026-02-04
+Success,RC Hobbies and Games,ff183927-9baf-444d-8efb-4ba751ee4b06,f620a6e6-fb60-4537-a4cf-5898f4319c44,rchobbiesandga86811.onmicrosoft.com,c2c10c71-ee90-482c-960e-9cb9b9e76126,2026-01-28,2026-02-27,2026-02-04
+Success,The Resuscitation Group,0f434165-1eac-4118-9641-5e8233935fec,89f40d5e-39b7-4c69-88eb-063965d62c22,theresuscitati09398.onmicrosoft.com,edf41568-0f16-4aa5-b8e5-16baabb59419,2026-01-28,2026-02-27,2026-02-04
+Success,Roycroft Inn,775ff046-5604-4246-9ed1-838ae0def51f,1186487e-0d8f-4f21-8fb0-3c067fe234a8,roycroftinn38632.onmicrosoft.com,819005d3-0c29-4865-bd0d-a1eded4d3964,2026-01-28,2026-02-27,2026-02-04

@@ -1,0 +1,30 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Big Sky Medical,77dabc8a-4ae1-41be-87e0-95c5a5e00a55,446973d3-2e87-46b4-a2e6-b183a7835d65,bigskymedical99530.onmicrosoft.com,34f9a697-dd17-4019-83c6-9c1ad7fdb8f5,2026-02-22,2026-03-24,2026-03-01
+Success,Shell Lake Arts Center,a55d276a-7cf4-4f27-85eb-ca6ee7a2bbcb,e2c05f5c-afb9-4385-9fa8-6114d5365b98,shelllakeartsc55624.onmicrosoft.com,4f69a73d-a097-4f92-8e28-5fbdce30571d,2026-02-22,2026-03-24,2026-03-01
+Success,Foremost Seafood,a48f133d-ac15-4213-961e-1ae894f5e558,c5e48648-802a-45f0-8ab9-6c9c3a34e0e8,foremostseafoo56385.onmicrosoft.com,3fe29723-d707-44d8-bce1-2adc9af7cdae,2026-02-22,2026-03-24,2026-03-01
+Success,Craftsmen Studio,f59b8cdd-3999-4f97-9659-9d55abe00b5b,96efbade-a19e-4c2c-8d60-a5bf85a1b69d,craftsmenstudi61562.onmicrosoft.com,0d7a5981-f729-474f-9038-5c2348e7c732,2026-02-22,2026-03-24,2026-03-01
+Success,Petalina Mercantile Co.,b92885e6-ab7c-4224-8ef7-f4686ca1a117,fe6e1790-abc7-4fe1-84e1-9bd61c1d062c,petalinamercan14333.onmicrosoft.com,50c02a2c-0b3c-4df5-ab04-381aea39bc26,2026-02-22,2026-03-24,2026-03-01
+Success,DreamWeaver Dance Theatre,fc64217c-78ce-483f-92f5-73d030fabe62,f62c4b26-8312-403e-8d30-5bbdc1d7d50a,dreamweaverdan83494.onmicrosoft.com,a2f8b7d7-d765-4a7b-ba2e-376b39f6c4db,2026-02-22,2026-03-24,2026-03-01
+Success,Shebrews 210,9c202ee3-1af3-45e5-b1e5-e55793e094e6,f914fc82-a402-4d4d-898d-baa3bb4400b0,shebrews21066789.onmicrosoft.com,38cb7e03-1f26-4b91-a3f4-84694e98ce33,2026-02-22,2026-03-24,2026-03-01
+Success,Katy's Home Health Care,01de3db0-45a8-4d51-861c-5a68ac970c7f,f757bed8-4b37-406c-a22a-722e8b64fd42,katyshomehealt27516.onmicrosoft.com,96e168fe-74ff-418e-9550-b937bffc92d8,2026-02-22,2026-03-24,2026-03-01
+Success,Lyric Theatre Company,0583f775-b5fe-4a75-9d07-cad212b3d85a,d4dc6733-d9a6-49c6-8a72-3c0dea3b7578,lyrictheatreco55411.onmicrosoft.com,5c81e0a3-ce9d-4ce2-9cf0-03fc7eff5e16,2026-02-22,2026-03-24,2026-03-01
+Success,Onyx Wellness,8d1f082f-8de0-4c13-b9cb-a4cff4610501,e5716b90-5077-4955-ba1f-b3358247cc73,onyxwellness62674.onmicrosoft.com,547118eb-5732-4ca0-a9c7-59e3684625c4,2026-02-22,2026-03-24,2026-03-01
+Success,Carolina Cones,3635e8cf-44cb-42b6-a96c-dff090c24b26,60f435f8-0094-4bc4-b5f3-368e8dccb2b4,carolinacones05957.onmicrosoft.com,6620acd8-8eb2-4447-b673-31e03c9e55e8,2026-02-22,2026-03-24,2026-03-01
+Success,Beloved Studios AZ,d8796e9e-cbe2-4f4d-8375-d01978cb9001,b3036e2c-3e69-48f8-9603-94cdce2e4e07,belovedstudios39818.onmicrosoft.com,d0d9d23c-684a-4aab-b1a3-2a3c4a704fad,2026-02-22,2026-03-24,2026-03-01
+Success,Basha Social Lounge,3778fa54-45ab-4021-9d4b-a8285fa039de,b11b08f8-ae73-45a6-b8be-892632e6e8d9,bashasociallou05739.onmicrosoft.com,3aaa24b4-d831-42e4-9e0f-5fc27442dcd6,2026-02-22,2026-03-24,2026-03-01
+Success,LNR Tool & Supply Corp.,603e058b-a166-4e58-b914-ffcbba3245a1,6890d176-ba7d-4b9b-b8d0-6946f29c81e7,lnrtoolsupplyc51051.onmicrosoft.com,a2717292-ab22-4fcc-9ce0-bcd55888d075,2026-02-22,2026-03-24,2026-03-01
+Success,Mini Mountain Mini Golf,e5a67b76-0725-4836-9cbe-417b048e35c3,92673018-7dbc-47b3-aa2d-24104193e98a,minimountainmi87146.onmicrosoft.com,7da9d996-f253-4ea8-9739-009136375ce5,2026-02-22,2026-03-24,2026-03-01
+Success,Shoe Express Repair,b092f60c-d6b4-4883-859e-3a9912f52d00,e8dded3e-b297-415e-9366-f99e98159131,shoeexpressrep37612.onmicrosoft.com,8a959631-a027-4447-a898-5f406a9819e9,2026-02-22,2026-03-24,2026-03-01
+Success,Our House Games,728a7ce6-b749-4ac0-925d-b58611e1f9d9,7f6260b8-333f-4ebe-a3b0-136976710c5c,ourhousegames96201.onmicrosoft.com,b85928d6-f8d1-46d5-be3b-f630dfd997c6,2026-02-22,2026-03-24,2026-03-01
+Success,Karen Rodkey Cakes,d1f0acbe-10b3-42ba-ae91-5e1ee2b2ea2a,86feff8a-b4f0-4a31-b03a-76c1e2c0f305,karenrodkeycak11280.onmicrosoft.com,99140a39-0889-4365-9d68-762dfd5a7c9e,2026-02-22,2026-03-24,2026-03-01
+Success,Ocean Seafood Market,550f8353-e6cb-4882-bb02-d6b4af74e77f,986fa5bf-10cf-41ee-8f88-d03a57bf5556,oceanseafoodma43132.onmicrosoft.com,2c6f126b-a092-4a25-b70c-7eb0458ebf97,2026-02-22,2026-03-24,2026-03-01
+Success,AK Starfish Co,03390cf4-f011-45ea-85c2-098ee766f0a5,42d8835c-5f44-4b56-8a03-c26211d52611,akstarfishco49143.onmicrosoft.com,ae4deeee-61fd-457f-8226-e778eef1ca83,2026-02-22,2026-03-24,2026-03-01
+Success,Adventure Missoula,bba5b3fb-2295-46a2-9bfd-3d97a005e6a9,1e9895cf-eebb-43fa-98ec-a040f6937d86,adventuremisso30785.onmicrosoft.com,0d17b1fd-d7a9-4264-a6ce-6323413bfcbb,2026-02-22,2026-03-24,2026-03-01
+Success,The Last Bookstore,89576fba-c1e9-4c14-8c7a-939f492ef88c,6b03a4fc-38fd-4b7b-ab06-83982a99e2aa,thelastbooksto13685.onmicrosoft.com,332dd881-ae84-40c0-b186-726686b1ee75,2026-02-22,2026-03-24,2026-03-01
+Success,Summerfield Farms,478d3edf-f701-4497-a4c2-65c394ea534f,06ef7d39-786f-4611-9558-1158d976e26b,summerfieldfar99291.onmicrosoft.com,6d305145-6221-40e6-a0d1-ed610231156b,2026-02-22,2026-03-24,2026-03-01
+Success,Riverside Mill,ae4e392c-ab79-487b-b800-cadf78b0cba5,5110f29e-b48c-49a4-b768-995e9c638045,riversidemill55462.onmicrosoft.com,43eb0494-c407-4e8a-8e82-64e211f7a604,2026-02-22,2026-03-24,2026-03-01
+Success,Von Blaze,7b7e7d1f-5471-40aa-abb3-df42fdfe7d8d,4e9b0827-5e08-473a-acbb-0605dbed14ab,vonblaze27935.onmicrosoft.com,d19fb8f3-938b-432f-9130-26fd85e9b1a9,2026-02-22,2026-03-24,2026-03-01
+Success,Eat Well With Missy,13fba4bd-a707-4480-bc53-01a82f2367c0,55d3bc79-3b48-47ed-9c12-bba7fe9d32d9,eatwellwithmis83979.onmicrosoft.com,641a7c19-1cc5-47e2-a6c5-10b220e79dda,2026-02-22,2026-03-24,2026-03-01
+Success,Pro Line Archery Lanes,56d3cb92-4806-4219-82cf-3c1bd8bba453,038aebdf-58bd-4feb-b74b-e1e6dc166e01,prolinearchery94886.onmicrosoft.com,9a7f6cd0-5e5f-4ec3-8756-0220f417862f,2026-02-22,2026-03-24,2026-03-01
+Success,Soul Unalome Collective,67ea6264-9f03-46a8-a46d-b0ef92061cba,49d134c0-339f-4606-acc8-27963029c87b,soulunalomecol32410.onmicrosoft.com,c1c83c29-d960-4d7b-b1ee-8c1fc7c1722e,2026-02-22,2026-03-24,2026-03-01
+Success,Beehive Skate Shop,eb405ea7-8413-4992-a004-23887bdf542a,750b0182-137e-450d-a4b6-bcad87ecd087,beehiveskatesh80592.onmicrosoft.com,7b2974f1-6a5a-46b2-99af-ea5cfa79f17a,2026-02-22,2026-03-24,2026-03-01

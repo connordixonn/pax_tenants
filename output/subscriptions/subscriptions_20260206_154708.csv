@@ -1,0 +1,35 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Pretty Pole Fitness,ea7430a0-186c-45dd-9f63-33bad5f15d34,362dcf84-99fd-408d-81e7-f6f48c0d69ec,prettypolefitn56473.onmicrosoft.com,bee6732f-fcb4-4d2b-a843-12360c4006b2,2026-02-06,2026-03-08,2026-02-13
+Success,Strive Ninja Fitness,d944fbe8-ae5d-423b-8a51-664cd9a8d16a,7de40b11-c88e-43d0-985b-3e7fe118d282,striveninjafit81970.onmicrosoft.com,07e5855a-08f1-411d-89f4-3357508cbd1f,2026-02-06,2026-03-08,2026-02-13
+Success,Ultrazone Loudoun,b79bcbfe-7c37-46dc-866e-5181fe5b8502,1f648ca6-549e-430d-952a-53630dfde8c1,ultrazoneloudo88414.onmicrosoft.com,09ff6506-45aa-45a9-b906-26d1ff0b0442,2026-02-06,2026-03-08,2026-02-13
+Success,Tulsi Rose Tea & Books,582a1f7f-c7c7-4235-9d86-0d05ce732f14,b32047d9-5ecc-40f0-8c40-16609bfb099c,tulsiroseteabo31140.onmicrosoft.com,6430b200-bb97-41b5-93b0-fbe78caa9132,2026-02-06,2026-03-08,2026-02-13
+Success,AC Computer Repair,2db2df03-da58-42c2-babe-5cb0449ee77c,c5fe43a4-93fc-452c-a76f-d3cb86c3386a,accomputerrepa89588.onmicrosoft.com,e980a7e7-82f5-45ea-9dda-51ae5bae9013,2026-02-06,2026-03-08,2026-02-13
+Success,Chapter 8 Studio LLC,0329dad5-3a27-43c0-9465-f7cf072271c4,dd8f99a8-41f1-46d7-82f0-a0cccba64836,chapter8studio22287.onmicrosoft.com,5696f03d-d126-4ef8-b011-9ec26bae71b7,2026-02-06,2026-03-08,2026-02-13
+Success,The Container Store,e8b73a24-6dfe-43ae-b5e6-365f32693720,f0aea3d8-bf8c-4085-af18-19e69fcfa8e2,thecontainerst86578.onmicrosoft.com,6c2d4ab7-eb45-41cf-9ff2-787ca58030e6,2026-02-06,2026-03-08,2026-02-13
+Success,L'AMI Bakery & Cafe,7dc30c81-b63c-4028-880f-9cfd9ac9c79e,1fc0af55-7a7e-472d-91ee-b3c87b9197ea,lamibakerycafe75642.onmicrosoft.com,abf346f5-889b-4453-aa65-e438f980ff65,2026-02-06,2026-03-08,2026-02-13
+Success,Stone Dock Cafe,5c3677ba-b4e6-4d5c-be25-079fe873e7c4,36178e5e-2e2c-4c8e-8249-a6ae201f46d0,stonedockcafe87691.onmicrosoft.com,715fb37b-ddc6-4ed6-a04a-ef46824af991,2026-02-06,2026-03-08,2026-02-13
+Success,Two Bit Game Room,5ec44fd6-efd2-4837-b9eb-1679465f4261,dc3f6856-4d42-45a3-8e38-d5b1d33d7b57,twobitgameroom26422.onmicrosoft.com,d2f4bd5d-0d79-4681-b61e-679dcdaa7fb2,2026-02-06,2026-03-08,2026-02-13
+Success,Sleeping Bear Tour Co.,5133b749-16b3-41e1-8f1d-968bc80054c9,54c2cdc0-c550-4f2b-ad55-ca2d8a2fbce4,sleepingbearto28416.onmicrosoft.com,229e41ea-7fbf-402b-b5d9-9c53f0c67805,2026-02-06,2026-03-08,2026-02-13
+Success,Anna's Seafood,38f68211-4449-4d6e-8513-87de7b391898,dab4d216-ef4d-4054-bd2f-3e0e98608ba0,annasseafood68243.onmicrosoft.com,81ba47bd-796b-47fc-9ea7-19facd5571de,2026-02-06,2026-03-08,2026-02-13
+Success,Cooking At Millies,2c4730c0-617c-47a8-9422-30b209674e1c,581bb804-f041-4518-baf9-91ba0a7e09e0,cookingatmilli19793.onmicrosoft.com,e4394158-b0c6-4d37-8ca8-e2962497d752,2026-02-06,2026-03-08,2026-02-13
+Success,Fellowship Hobby & Games,040dc0cf-8b19-4a72-8673-96ff13ef3931,9d3e6e3a-1e7b-436a-988b-976f29cb50cd,fellowshiphobb99546.onmicrosoft.com,bf90c51f-4de2-4897-9b6f-489dce1f167b,2026-02-06,2026-03-08,2026-02-13
+Success,Arome Hood River,2f5030f0-2039-4f24-ba84-27a4ba4ac825,52d7a333-eec5-4ddd-9c0d-903b4cf2c0f1,aromehoodriver53161.onmicrosoft.com,a726c510-a98c-4608-9c33-1f79a6ca4033,2026-02-06,2026-03-08,2026-02-13
+Success,Highlanders,94cbfcad-92ec-43d6-8a4f-b8c70224bf1c,7fa7405c-1c07-4a2b-bdb0-779c559d2fb0,highlanders44420.onmicrosoft.com,d7ae3c21-be53-408f-9a5a-f3e893e56cc1,2026-02-06,2026-03-08,2026-02-13
+Success,Gyppo Ale Mill,3b660e4c-ae10-48cd-8a15-f8b29005ade0,b731a913-a85d-4334-9d17-fe1950174fad,gyppoalemill02734.onmicrosoft.com,f87e87d6-3910-4a58-a287-35f541a01a51,2026-02-06,2026-03-08,2026-02-13
+Success,Distillery Labs,b85c2047-baee-4684-a60d-1e5a3ee66dc6,db3c94a1-6335-4acc-b47c-25c5ffb7573f,distillerylabs93726.onmicrosoft.com,8d745bfe-4eeb-4aa3-ab60-a6807d93103b,2026-02-06,2026-03-08,2026-02-13
+Success,Aladdin Rents,b417ade2-4483-495c-9b03-dce7253b2e1b,435dc1ac-f058-4772-a2c1-cc324e49d13c,aladdinrents74106.onmicrosoft.com,48ef0eed-7fc1-4d26-b61f-cdeb77e9d1e5,2026-02-06,2026-03-08,2026-02-13
+Success,Summit Nut Company,9f4f13df-e7f7-42d7-910c-2afecc394431,d245fea5-f4b4-4c75-9be0-115dc095e539,summitnutcompa93703.onmicrosoft.com,4864d5b8-e72f-4ddf-94af-47c872a37cd2,2026-02-06,2026-03-08,2026-02-13
+Success,AmericanQLH,41a97e0b-a8da-47db-8e0f-5f0610ac9497,495f918f-758a-466d-9687-10e628901049,americanqlh21166.onmicrosoft.com,c54da27e-7137-41d5-9bb6-daa9ba30806b,2026-02-06,2026-03-08,2026-02-13
+Success,DownSouth Cards and Bats,c9031c0b-1342-4963-b73b-3e737aa868b2,14b2d5bc-054b-401c-af4e-e91f2f404c46,downsouthcards06030.onmicrosoft.com,72084414-dbf6-4657-ae9f-b604f2784ee2,2026-02-06,2026-03-08,2026-02-13
+Success,The Cake Pop Kitchen,21569e1a-69e6-4505-947b-849963a3610f,5de4d1d9-c392-4567-9782-dd4e2bedc598,thecakepopkitc67188.onmicrosoft.com,efcac067-968e-4ef8-927f-5226ea9b7b05,2026-02-06,2026-03-08,2026-02-13
+Success,Duff Signs,fc85a06c-a9e4-4e81-b751-1cc539005739,c2a22d47-844a-42cc-8b2d-c25efd7cebe8,duffsigns81730.onmicrosoft.com,3f9784b9-7f05-43f4-834e-ccbb57f4e9b6,2026-02-06,2026-03-08,2026-02-13
+Success,Backyard Westport,4baca34a-3474-4b38-8767-1cd8027a38eb,00853d54-ab7c-4c66-9cc4-f61447af34a3,backyardwestpo31771.onmicrosoft.com,d62afa5c-8f5c-4e9c-ba28-b6b7f6e60fb7,2026-02-06,2026-03-08,2026-02-13
+Success,Magnolias Gift Shop,4b53489c-8f40-4bec-8813-394bc4222cfb,f0771fa3-87dd-4713-af06-6ae41bd08659,magnoliasgifts54027.onmicrosoft.com,d9bfff6d-2480-4ff3-af62-5e4cd1f525a0,2026-02-06,2026-03-08,2026-02-13
+Success,Heathered Yarn Co,b69db062-2d48-4865-a2f4-917144593919,17efc6e9-4505-4f52-b321-e8a4e5ef5ec9,heatheredyarnc87597.onmicrosoft.com,022aab34-8b91-4ba0-85e9-8f31f9495d2b,2026-02-06,2026-03-08,2026-02-13
+Success,Seed to Table,2dd5ff90-5fad-469a-bbee-2804216940ce,5a36e19a-deb7-4f55-aef5-02a597aa2ff8,seedtotable91300.onmicrosoft.com,8a9ac47b-4805-408e-ac1b-600600e30831,2026-02-06,2026-03-08,2026-02-13
+Success,Ghostlight Books,5c3a660d-dccf-4739-aeb7-d97bc7b1b164,8e505448-b52b-4c08-bb00-1a379c948f8f,ghostlightbook17080.onmicrosoft.com,de130d0e-fe41-489b-bcc5-5de183775684,2026-02-06,2026-03-08,2026-02-13
+Success,4 Paws Country Inn,96392869-c739-4eb7-ada5-bc495ba408cb,0435b72c-7059-483e-9024-bd69d8cfa05a,4pawscountryin75434.onmicrosoft.com,5850918e-6c78-4451-b1b7-d5cce7eecbff,2026-02-06,2026-03-08,2026-02-13
+Success,Fairfield Extreme Sports,f951a754-a37d-43e0-9f3f-fcb64b720cd0,b0862cba-64be-4d25-a3cf-10472509920c,fairfieldextre06750.onmicrosoft.com,82fb7412-5dc6-4eec-9286-c3a2f7c2e6fd,2026-02-06,2026-03-08,2026-02-13
+Success,Camp Manitoumi,0d41c8db-060b-4241-93dc-4d3d1136c013,f469c995-8953-4cae-820a-1f80e815fc1c,campmanitoumi03007.onmicrosoft.com,d8a6307c-2f47-43e8-83f9-44c7a5247f70,2026-02-06,2026-03-08,2026-02-13
+Success,The Long Ear CDs & Vinyl,88c279df-59fd-47aa-9b07-464e2d5b0c68,ab8032b9-4f78-4b2a-9ae8-b1773b1461a1,thelongearcdsv69604.onmicrosoft.com,64dac2d1-bf49-410b-8920-b4db49109b33,2026-02-06,2026-03-08,2026-02-13
+Success,Hub Kitchen - River Forest,ea031af9-deaa-4894-8358-0e586cb28253,1652f522-3223-421e-bb48-d44553c568b1,hubkitchenrive87884.onmicrosoft.com,cbdc90fc-3422-4876-b573-9b99d52622fb,2026-02-06,2026-03-08,2026-02-13

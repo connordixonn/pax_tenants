@@ -145,17 +145,28 @@ def get_pax8_credential_emails(service, max_results=50):
     # Search for emails from Pax8 with the order fulfilled subject
     query = f'from:{PAX8_SENDER} subject:"Microsoft Software Order Fulfilled"'
 
-    results = service.users().messages().list(
-        userId='me',
-        maxResults=max_results,
-        q=query
-    ).execute()
-
-    messages = results.get('messages', [])
+    # Paginate through all results up to max_results
+    messages = []
+    page_token = None
+    while len(messages) < max_results:
+        page_size = min(500, max_results - len(messages))
+        params = dict(userId='me', maxResults=page_size, q=query)
+        if page_token:
+            params['pageToken'] = page_token
+        results = service.users().messages().list(**params).execute()
+        page_messages = results.get('messages', [])
+        if not page_messages:
+            break
+        messages.extend(page_messages)
+        page_token = results.get('nextPageToken')
+        if not page_token:
+            break
 
     if not messages:
         print("No Pax8 credential emails found.")
         return []
+
+    print(f"  Found {len(messages)} credential emails to process...")
 
     credentials_list = []
 
@@ -426,17 +437,16 @@ def sync_active_companies_from_pax8(workers=5):
 
 
 def load_provisioned_companies(use_api_cache=True):
-    """Load companies with active subscriptions. Uses API cache if available."""
+    """Load companies with active subscriptions. Merges API cache and local subscription files."""
     companies = {}
 
-    # Try API cache first
+    # Load from API cache
     if use_api_cache and os.path.exists(ACTIVE_COMPANIES_CACHE):
         try:
             with open(ACTIVE_COMPANIES_CACHE, 'r') as f:
                 cache = json.load(f)
                 for company in cache.get('companies', []):
                     company_name = company.get('company_name', '')
-                    # Skip excluded companies
                     if company_name in EXCLUDED_COMPANIES:
                         continue
                     normalized = normalize_company_name(company_name)
@@ -447,39 +457,34 @@ def load_provisioned_companies(use_api_cache=True):
                             'subscription_ids': company.get('subscription_ids', []),
                             'source': 'pax8_api'
                         }
-                if companies:
-                    return companies
         except (json.JSONDecodeError, IOError):
             pass
 
-    # Fall back to subscription files
+    # Also load from local subscription files to catch any not yet in API cache
     subscriptions_dir = os.path.join(SCRIPT_DIR, 'output', 'subscriptions')
-    if not os.path.exists(subscriptions_dir):
-        return companies
-
-    for filename in os.listdir(subscriptions_dir):
-        if filename.endswith('.json'):
-            filepath = os.path.join(subscriptions_dir, filename)
-            try:
-                with open(filepath, 'r') as f:
-                    data = json.load(f)
-                    for item in data:
-                        if item.get('status') != 'Success':
-                            continue
-                        company_name = item.get('company_name') or item.get('company', '')
-                        # Skip excluded companies
-                        if company_name in EXCLUDED_COMPANIES:
-                            continue
-                        normalized = normalize_company_name(company_name)
-                        if normalized and normalized not in companies:
-                            companies[normalized] = {
-                                'original_name': company_name,
-                                'company_id': item.get('company_id', ''),
-                                'subscription_ids': [item.get('subscription_id', item.get('existing_subscription_id', ''))],
-                                'source': 'local_files'
-                            }
-            except (json.JSONDecodeError, IOError):
-                continue
+    if os.path.exists(subscriptions_dir):
+        for filename in os.listdir(subscriptions_dir):
+            if filename.endswith('.json'):
+                filepath = os.path.join(subscriptions_dir, filename)
+                try:
+                    with open(filepath, 'r') as f:
+                        data = json.load(f)
+                        for item in data:
+                            if item.get('status') != 'Success':
+                                continue
+                            company_name = item.get('company_name') or item.get('company', '')
+                            if company_name in EXCLUDED_COMPANIES:
+                                continue
+                            normalized = normalize_company_name(company_name)
+                            if normalized and normalized not in companies:
+                                companies[normalized] = {
+                                    'original_name': company_name,
+                                    'company_id': item.get('company_id', ''),
+                                    'subscription_ids': [item.get('subscription_id', item.get('existing_subscription_id', ''))],
+                                    'source': 'local_files'
+                                }
+                except (json.JSONDecodeError, IOError):
+                    continue
 
     return companies
 

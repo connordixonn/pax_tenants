@@ -1,0 +1,253 @@
+[
+  {
+    "company": "Black Purls Yarn Shop",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Kaiju Boxing & Muay Thai",
+    "company_id": "2122198a-12ab-4810-b9e4-72d94e77e3a5",
+    "contact_id": "f1682c5d-10b5-4b52-8925-b1b6b85a1d0a",
+    "tenant_domain": "kaijuboxingmua07153.onmicrosoft.com",
+    "order_id": "fea2613e-d13e-41a2-a62e-6f5f9a1e7cdf",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Harvest Chocolate",
+    "company_id": "a4aaeb59-c652-4b52-a6e4-c7ccc0aae952",
+    "contact_id": "10cfa902-cdeb-44ea-b16d-fdcf35ce04a6",
+    "tenant_domain": "harvestchocola43037.onmicrosoft.com",
+    "order_id": "3a15d201-8f83-4ce9-8ad6-40eeb1775574",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Subiaco Coury House",
+    "company_id": "0b4b05f3-43e6-4106-808e-5a0f5b0c12a3",
+    "contact_id": "b050138b-bbc4-4c4d-8914-03bcad8277e3",
+    "tenant_domain": "subiacocouryho51951.onmicrosoft.com",
+    "order_id": "d994d960-c8f7-4fe4-94bf-fbd7e75ab11a",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "The Bar Method",
+    "company_id": "050e37ce-76e1-4106-8365-cb32e0bd7017",
+    "contact_id": "17ad1d18-7397-41bf-8bd1-1e47daf04129",
+    "tenant_domain": "thebarmethod92961.onmicrosoft.com",
+    "order_id": "8d4905d1-ca1b-4d83-b212-675769156f47",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Strathmore Youth Football",
+    "company_id": "b05a6724-0475-4cda-9622-c1a3b1b2d281",
+    "contact_id": "2da2d164-f711-4bc0-a87e-0857a7fd37a4",
+    "tenant_domain": "strathmoreyout04625.onmicrosoft.com",
+    "order_id": "0f989552-a819-4e54-8730-ed46e2b30195",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "The Mill of Red Lion",
+    "company_id": "4cead4e4-6be6-4b87-a0d5-d96aef2a047f",
+    "contact_id": "a47f524d-e13d-4dea-be7e-f4f10c6c4002",
+    "tenant_domain": "themillofredli06637.onmicrosoft.com",
+    "order_id": "0e768f2f-a0af-443a-841a-4353d52c683b",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Larry's Game Store",
+    "company_id": "192fb335-4463-4050-bac3-7537ad2ac7a4",
+    "contact_id": "b2841820-0541-49ab-b20c-fb3b13b79614",
+    "tenant_domain": "larrysgamestor89773.onmicrosoft.com",
+    "order_id": "4532fac6-f7a0-429f-b47b-ae7c0a8b5a91",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Paintball Parties",
+    "company_id": "97e60e5b-49ad-462c-98e9-6212e6ed7f8c",
+    "contact_id": "4ca2c212-e69d-4dba-b72e-e503635f7529",
+    "tenant_domain": "paintballparti79849.onmicrosoft.com",
+    "order_id": "34782ba8-4113-4442-a575-d03f27cb5bf6",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "World of Beer",
+    "company_id": "332bb570-6a3b-4ace-811c-e44e0b846fff",
+    "contact_id": "d0e20f11-a7e5-44cd-8d27-2e8c573ff7e1",
+    "tenant_domain": "worldofbeer84192.onmicrosoft.com",
+    "order_id": "1000f6e8-6dc3-480d-9673-d3c6fa8553f3",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "company": "Saplings Port Orange",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Poppy \u2014 Home & Gift",
+    "company_id": "50810f6a-7629-48fb-96f6-a1c3506f062c",
+    "contact_id": "28ce7d87-5c05-44a7-8255-18e8e4c55cdb",
+    "tenant_domain": "poppyhomegift26953.onmicrosoft.com",
+    "order_id": "4f6051e5-d240-45d5-b4b4-29466e2c013f",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Oasis Counseling Center",
+    "company_id": "437de9fb-d5c4-4b24-ae95-60ca66450d8a",
+    "contact_id": "c958038f-03fd-4b04-86b7-389aadf2e1f3",
+    "tenant_domain": "oasiscounselin56062.onmicrosoft.com",
+    "order_id": "c011fc06-3c64-4fd4-844e-e922d1f06449",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "company": "Funk Heritage Center",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Our Comic Shoppe",
+    "company_id": "ae232d53-aa8e-4bb5-833e-51a8783087b0",
+    "contact_id": "11355795-cf36-47d8-b32c-51907b6910f8",
+    "tenant_domain": "ourcomicshoppe86864.onmicrosoft.com",
+    "order_id": "9539e735-c0d2-41a1-95b8-9ee02b06a435",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "LoCo Skate Shop",
+    "company_id": "e6dffcc6-ca80-4db3-a2b2-bba8bcd1800d",
+    "contact_id": "993af374-a049-4b0b-a812-018318a69854",
+    "tenant_domain": "locoskateshop78012.onmicrosoft.com",
+    "order_id": "909d7581-f717-45b8-8da1-36804781de7d",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "company": "WhoaZone at Whihala Beach",
+    "status": "Failed",
+    "error": "Order failed"
+  },
+  {
+    "status": "Success",
+    "company_name": "Powerhouse Dance Center",
+    "company_id": "c28d89b8-5bc6-470b-a959-ca977e274e00",
+    "contact_id": "588d3bdd-d663-4bcf-a6bf-ca51115afe82",
+    "tenant_domain": "powerhousedanc77556.onmicrosoft.com",
+    "order_id": "2a9cc927-e0cb-41c0-8ebc-974c24d30bb8",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Cat Adoption Team",
+    "company_id": "07683bd9-92d1-46dd-8e67-74790f4bd396",
+    "contact_id": "f8fd30db-5f12-4f7c-af34-658368ffed62",
+    "tenant_domain": "catadoptiontea52370.onmicrosoft.com",
+    "order_id": "d911f3a4-4a3c-4e0c-9c35-17bbb75d3183",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Game Plan Graphics",
+    "company_id": "d5adc255-cf07-4493-a397-1d0551b309fe",
+    "contact_id": "9b0d316d-89be-4dd2-8b40-aa746e98bd24",
+    "tenant_domain": "gameplangraphi95259.onmicrosoft.com",
+    "order_id": "8ab563c3-7a99-4e07-b439-98228174f06e",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Tuttle Creek Outdoors",
+    "company_id": "97998aff-d9d3-46b7-ab6a-3442d1640ba1",
+    "contact_id": "84b9d423-9dcf-4a2b-8b3a-904e238ce3de",
+    "tenant_domain": "tuttlecreekout88787.onmicrosoft.com",
+    "order_id": "c55f2d10-26f7-43d1-8422-dd12fbf03fa1",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Alpine Distilling",
+    "company_id": "84a39ccb-09e4-4401-861d-d1b07dfd59a1",
+    "contact_id": "9672d6ad-abe2-4c7a-8f1d-f380e5737468",
+    "tenant_domain": "alpinedistilli84685.onmicrosoft.com",
+    "order_id": "5949fd50-fef6-4810-b14c-a3bca33b162d",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Peninsula Sports Cards",
+    "company_id": "52259b66-1117-4ad2-ab15-29e6bd468433",
+    "contact_id": "2f4e8319-339b-464a-8faa-753fc07be53a",
+    "tenant_domain": "peninsulasport39821.onmicrosoft.com",
+    "order_id": "357cd12d-4a72-4017-b11f-441ef43b7192",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Key to Cuisine",
+    "company_id": "b678f059-97f8-4043-a8d3-75be464b1c0d",
+    "contact_id": "83729886-64e8-4fec-acfd-4da09ee14058",
+    "tenant_domain": "keytocuisine28236.onmicrosoft.com",
+    "order_id": "21503e2e-02e1-4e6e-bcde-5c4b24b22b95",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  },
+  {
+    "status": "Success",
+    "company_name": "Gotcha Arenas",
+    "company_id": "52044fd7-8015-495b-9521-b9e876c96e3b",
+    "contact_id": "01ec1759-bb2c-4681-aa0e-12abf7ebf56a",
+    "tenant_domain": "gotchaarenas19829.onmicrosoft.com",
+    "order_id": "02bf8371-76e0-4207-8b29-b60a6e6c4867",
+    "start_date": "2026-02-09",
+    "end_date": "2026-03-11",
+    "cancellation_window_end": "2026-02-16"
+  }
+]

@@ -1,0 +1,22 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Good Hops Brewing,866b434b-9587-47a9-8aec-5312406e5a91,9ded9bd1-13c3-4612-a713-c4adaa66838d,goodhopsbrewin32054.onmicrosoft.com,18d2eb6e-1d94-4a5f-bff4-20c9d5e5020f,2026-01-28,2026-02-27,2026-02-04
+Success,Caves Farm,42e8ca43-c397-40fd-a599-816b17fa1866,4a9ef9cd-e034-4b99-8128-881a355523b4,cavesfarm01538.onmicrosoft.com,3e0efc4e-bd90-48d4-9d47-690cfc574359,2026-01-28,2026-02-27,2026-02-04
+Success,Jackson Hole Playhouse,5d9438cf-2a1a-4d07-a69c-0024806d5c66,1668cbd3-6e73-47cd-9ba3-73297da47493,jacksonholepla96360.onmicrosoft.com,40f93d04-9486-44c7-ad5a-0a67f4a1b7c2,2026-01-28,2026-02-27,2026-02-04
+Success,Concierge Security,c94380e0-492e-4de1-9889-085b73b81669,0250ead4-96f3-42f9-8547-79a679638268,conciergesecur62003.onmicrosoft.com,342652fc-36e7-4986-8767-5b0c02d7351b,2026-01-28,2026-02-27,2026-02-04
+Success,Rough Riders Ranch,cc705c6e-8d75-45ce-9096-008bbb02f05b,d87afad2-5454-484f-bd27-9d6033dd4b88,roughridersran20419.onmicrosoft.com,75f04c2e-d7ff-4422-9cef-3269b19f6307,2026-01-28,2026-02-27,2026-02-04
+Success,Surge Cycling,b20afd5b-2499-46e5-a2e6-c5bf1a1025b9,9cd60139-a1be-4e55-8769-c605592eb59a,surgecycling87175.onmicrosoft.com,623a14d8-2eae-4747-9492-eeea35bbb8ba,2026-01-28,2026-02-27,2026-02-04
+Success,Kerrville Kayak and Canoe,f2dd859b-ba17-487f-ad50-5035169ae606,5612a733-d679-4d81-9aa3-c4f832402d15,kerrvillekayak97758.onmicrosoft.com,682727cf-7b49-4ae0-9828-5e4447a3cb00,2026-01-28,2026-02-27,2026-02-04
+Success,Walt's Hobby & Model Shop,eed8a9f2-6d67-431c-a353-515764dba25d,985d02ce-38eb-48c3-b2e0-a24a72e7f795,waltshobbymode83427.onmicrosoft.com,d6e8a0c6-db73-4c04-8c2c-68f5f46396ee,2026-01-28,2026-02-27,2026-02-04
+Success,1195 Gastropub,0f35cacb-f716-4879-8c16-f5c142b333c5,3a0ff82e-0fa0-4df2-931f-30e5b097025f,1195gastropub32910.onmicrosoft.com,2f98f734-9ede-4123-8092-0b1bacc43a0a,2026-01-28,2026-02-27,2026-02-04
+Success,Outlaws Car Stereo,4b201afc-de22-4162-97dd-7892858fb936,434f43ac-988b-457a-ac4d-d4abd631e865,outlawscarster89144.onmicrosoft.com,28755db9-78ec-4219-a2b1-69e8bd212a3a,2026-01-28,2026-02-27,2026-02-04
+Success,Fremont Cutlery Co.,01b9f56e-2abf-45fe-8c18-3c5b4123b0a2,3fe4ccc3-ea1e-493c-b512-bebbf081f290,fremontcutlery45519.onmicrosoft.com,b2fa26b1-6889-494f-8612-0c99435ba225,2026-01-28,2026-02-27,2026-02-04
+Success,The Birth Sweet,342407d3-27e2-4922-8d6f-8ab459f7e52a,b8951122-6ef5-4f97-afb2-94503287d073,thebirthsweet58598.onmicrosoft.com,7a21ba4d-ad19-4843-8e1b-3a7e3bf845f4,2026-01-28,2026-02-27,2026-02-04
+Success,Art Shoppe,ce35d43e-a388-47f0-828e-30a40ee5b6f0,2f33ac1c-3935-4777-b90c-2c86b50f829e,artshoppe84308.onmicrosoft.com,b8f13b60-8ca2-4aa8-b7f5-485719061593,2026-01-28,2026-02-27,2026-02-04
+Success,River Peak Apothecary,5955938d-a67d-4878-8a72-253fd3bac388,364ca37a-5999-4c07-952a-b44f5944527b,riverpeakapoth62507.onmicrosoft.com,8a5613aa-8f98-4290-a743-c739880aa1e3,2026-01-28,2026-02-27,2026-02-04
+Success,The Guitar Shop,83dcf82c-0947-40b3-8f6e-17e08f4b50c1,4439a2b8-93aa-4d7e-a8a0-148994007608,theguitarshop64801.onmicrosoft.com,8bf140e9-8517-4c29-aa66-a9ddf0aedf52,2026-01-28,2026-02-27,2026-02-04
+Success,Robert Wholey & Co. Inc.,ab05ee34-3458-498e-82d3-cf3de3f82d32,25a2e565-6939-4063-8129-95bdaa275f0f,robertwholeyco75055.onmicrosoft.com,0ff8ea02-bf3b-43c2-923e-0c8313c2467a,2026-01-28,2026-02-27,2026-02-04
+Success,Tealicious Boba,7621e5af-84de-4ddc-a46f-7dbe89b4116f,198f7923-252d-4336-96b0-1a9d2965eaa2,tealiciousboba36621.onmicrosoft.com,414a35cc-79f2-4f5a-af69-8f10268cf7f3,2026-01-28,2026-02-27,2026-02-04
+Success,Grand Slam Collectibles,d1ea1b31-8092-4fa6-9939-acfb8389dcd2,cb21c83b-d054-4ec6-b80a-fb4b66575843,grandslamcolle15764.onmicrosoft.com,78e7becd-0335-475e-b36d-a49bd7b14303,2026-01-28,2026-02-27,2026-02-04
+Success,Nick's Stereo Shop,c169620f-1d0a-4e6d-ae7f-783793183f08,3d097e6c-7654-4f29-846e-94e0517564be,nicksstereosho02948.onmicrosoft.com,1c6bd084-dc99-48c0-afd8-f1da6e661b25,2026-01-28,2026-02-27,2026-02-04
+Success,Camp Sandusky,6e8b2f4a-7c91-4768-b2d5-a46f4b97b266,029a62da-43e8-427a-9458-c127e0782994,campsandusky69085.onmicrosoft.com,76e1a09a-d3e1-4bcf-b185-1a95ac1d68fe,2026-01-28,2026-02-27,2026-02-04
+Success,USA Party Rentals,e910f5a3-194e-4542-959d-6f66c25e5d6e,ee863872-fed5-4979-ae73-5df7869cb01f,usapartyrental64039.onmicrosoft.com,7f964212-1bce-4e4b-8367-7e980839758b,2026-01-28,2026-02-27,2026-02-04

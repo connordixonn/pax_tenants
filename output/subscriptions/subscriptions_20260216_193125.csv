@@ -1,0 +1,16 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Cedarbrook Clinic,8fd06519-d2cc-4ecf-8dd8-5f120b8aedab,ad6f9673-8a84-4f70-961d-98f8000489c5,cedarbrookclin34908.onmicrosoft.com,87c9d7b1-f514-4655-88b1-236a1b615fb0,2026-02-16,2026-03-18,2026-02-23
+Success,Eucalyptus Day Spa,1481415f-75c4-4725-8220-762ffeee1096,1ee7f1de-72b3-4bd5-a31e-7e6e72bd8dae,eucalyptusdays37872.onmicrosoft.com,6751cc63-6b58-4c89-bd85-2cda4cf72221,2026-02-16,2026-03-18,2026-02-23
+Success,Lua Dance Club Studio,66a04761-058e-4563-87ab-43ed6e5b5a8a,8df53915-bc9c-4c6d-9f66-aefd3df5aad1,luadanceclubst89651.onmicrosoft.com,9381b8b7-4e8c-4047-b213-2f2e76b0b0ae,2026-02-16,2026-03-18,2026-02-23
+Success,Cave Creek K9 Training,3ac69a49-7f6d-458b-9945-8f613ae1e6b6,6057d16e-4ffb-45eb-acaf-f8b421080be8,cavecreekk9tra75286.onmicrosoft.com,642a99a5-eb91-44df-858a-39090386b12d,2026-02-16,2026-03-18,2026-02-23
+Success,Gifts Ahoy,52dc53c5-0545-4f66-b729-38dfb83d24c4,4597e923-6b82-4172-b45e-b28f9e7cdb79,giftsahoy31653.onmicrosoft.com,1e7fc91e-38fa-45fe-819c-4ae91c484f67,2026-02-16,2026-03-18,2026-02-23
+Success,Andy Owings Music Center,f6ed08c8-aca7-47bb-8c03-215843a16fdf,cece4933-7463-4c3f-af6a-6999c52b9510,andyowingsmusi96745.onmicrosoft.com,c6b0ae92-3bc8-4f78-b33e-1bf5ef1a44de,2026-02-16,2026-03-18,2026-02-23
+Success,Bike & Hike Effingham,e4d15d87-f121-4c12-a67c-08c6e6af7768,2a24d43b-36db-4780-b62e-c328c36a8549,bikehikeeffing77836.onmicrosoft.com,27092687-ca45-44f3-9106-8c65fff185a0,2026-02-16,2026-03-18,2026-02-23
+Success,Jettway Performance,fc742440-3d8e-4b65-91ac-cfb07507f546,1c8a3251-4411-41b8-ac92-f8190e89f62a,jettwayperform87369.onmicrosoft.com,a19bfccc-4d22-4b8c-82a1-cfa1628c156e,2026-02-16,2026-03-18,2026-02-23
+Success,The Note Jazz Lounge,8451d1e6-1a92-447c-b784-b52765d1915d,4e01e562-ebaa-459b-94ad-b293bdec24ba,thenotejazzlou19583.onmicrosoft.com,0b096b3c-d59a-4acf-afac-ea32bfcd57a6,2026-02-16,2026-03-18,2026-02-23
+Success,Pointside Beach Shack,59410b3d-beb8-42fd-ae26-e8238e5a99cd,0db7ccbe-2590-4a8f-be2a-877e29e57b40,pointsidebeach78819.onmicrosoft.com,3746053a-b8e6-4dae-8412-d26b76f43288,2026-02-16,2026-03-18,2026-02-23
+Success,deVine Wine Lounge,fe99164e-328d-46de-8c2d-0dc5d6139446,7a78ac3c-468d-407c-a0f9-0dfd441c443e,devinewineloun76728.onmicrosoft.com,b602a9bf-267f-48d4-bc7f-0d8dad535026,2026-02-16,2026-03-18,2026-02-23
+Success,The Lucky Penny,4d25eb5f-9aca-44c2-9093-df7124630561,d620b0a8-91d0-4e4f-9dfc-271b0dd757e0,theluckypenny81021.onmicrosoft.com,66bbb669-69b5-4c2e-80d3-d9e7a8e9fac1,2026-02-16,2026-03-18,2026-02-23
+Success,Sunrise Autism Center,262c35cf-2343-4b66-8e69-c585bbaae456,491b69c2-30db-49d1-a949-c65ad567fee9,sunriseautismc66137.onmicrosoft.com,b1dd7213-b089-496b-87ed-8f6ba2bcb077,2026-02-16,2026-03-18,2026-02-23
+Success,US AIRSOFT,7319d8ef-19e1-4378-b723-866324404856,af5af758-78eb-47f5-a5a0-93b6567c4f5b,usairsoft78080.onmicrosoft.com,797dcb19-22bd-4ca7-a1ec-53cc0a5ad104,2026-02-16,2026-03-18,2026-02-23
+Success,Tom's Pro Bike,a59e0c93-23b2-4758-bef2-f5bc1732dace,82d0f55c-5b23-4265-a782-e66d422a771d,tomsprobike38085.onmicrosoft.com,2efe41f1-c135-42c2-ac2c-5668d931bb39,2026-02-16,2026-03-18,2026-02-23

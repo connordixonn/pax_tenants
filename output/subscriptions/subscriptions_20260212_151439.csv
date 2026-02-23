@@ -1,0 +1,31 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,171 Cedar Arts Center,ab615b14-cd80-4e1c-bd0e-75d88e6508b4,9a6a5b09-5e80-4628-b575-e89491abb183,171cedarartsce98671.onmicrosoft.com,976ea128-5138-4f4b-8b54-fbf35575eeed,2026-02-12,2026-03-14,2026-02-19
+Success,TableTop Game & Hobby,e89e6149-9ce9-4e7c-a9f4-fa108d485416,a9ee04e1-0697-4805-b04b-5100fa8267f9,tabletopgameho45793.onmicrosoft.com,14ff0dd1-10db-49e4-b623-418dbd2a2b34,2026-02-12,2026-03-14,2026-02-19
+Success,Tilted Shed Ciderworks,e9b60550-b142-4df2-bc3a-81f61f1b89c2,deeb700c-2956-4c06-9b99-06271914ab76,tiltedshedcide12390.onmicrosoft.com,ffc75e8b-217f-4868-aa87-0c7f101de504,2026-02-12,2026-03-14,2026-02-19
+Success,Cookie's Thrift Store,75a927aa-43c6-4c9c-a9f8-8e5b8b3c7d91,c1aa324f-8ebd-4626-a8b0-7104a4a95c40,cookiesthrifts84513.onmicrosoft.com,ba56dea6-9650-4c8d-8c6e-26ba6ad05938,2026-02-12,2026-03-14,2026-02-19
+Success,Elivate Wellness,280b4c7b-c0e2-442d-8661-30dfcc5e4dd8,171bf1af-88fc-41c5-b8c5-c84d6954e24e,elivatewellnes98291.onmicrosoft.com,eb61a44b-127d-4f7a-baa6-ec86c6b224ea,2026-02-12,2026-03-14,2026-02-19
+Success,Story Quest Studios,8cdd7b2b-6b2d-4a50-ab80-2ab3e82d9800,5dd57b86-9b2e-4563-a637-300e97003645,storyqueststud17803.onmicrosoft.com,11caa571-81c6-4973-9ee2-7285e880d54f,2026-02-12,2026-03-14,2026-02-19
+Success,Legacy Gym,41c0481c-35a0-4a39-bf93-23da99e39113,ef8319fa-7aeb-4963-8747-23c25519e380,legacygym62452.onmicrosoft.com,79095867-3f17-49cc-89c6-423a7e7cbbed,2026-02-12,2026-03-14,2026-02-19
+Success,Jillian Marie Events,a8647bd3-28a0-44ff-b632-ead137b6d123,ec596dd2-2423-4479-870c-e08e0f400de9,jillianmarieev89382.onmicrosoft.com,95ab4296-cb28-41ef-a189-e849e634937a,2026-02-12,2026-03-14,2026-02-19
+Success,Cuban Link Cigars,c22ec53d-ad83-42b8-9404-f4ad3c73bbb5,b39b1337-0649-4f3b-b36c-5a9af9903976,cubanlinkcigar55235.onmicrosoft.com,12d4a25b-dd3c-46f4-be45-88feb79d1e3f,2026-02-12,2026-03-14,2026-02-19
+Success,Yellowstone Day Tours,ca089347-3a22-492e-8e8d-0d4658f19db7,a6d353f0-e6c4-4681-b0b0-5bff158f1b5b,yellowstoneday80963.onmicrosoft.com,238d6d25-93f7-486a-a8c7-d63cf575896c,2026-02-12,2026-03-14,2026-02-19
+Success,Augusta Seafood,d5613979-6e4d-4ed3-ba95-64cd3059e710,e8aa98d6-4503-4785-9e92-b98cbc7155f7,augustaseafood92080.onmicrosoft.com,2ca01333-b8ef-4cf1-a397-cdc9cab8b0a3,2026-02-12,2026-03-14,2026-02-19
+Success,Ark Coffee Company,58b1fb97-bf1b-498f-942d-aa5a9c762e19,b8c036c9-fccc-46ab-84b2-7f40fbaa7781,arkcoffeecompa78995.onmicrosoft.com,621c808a-b983-42a0-8260-6c398a77148d,2026-02-12,2026-03-14,2026-02-19
+Success,Lizzi Belle Designs,ad4a0cbd-0b03-4377-bda7-26d591abfc32,f116577d-2547-402a-b519-0fae3863055e,lizzibelledesi39721.onmicrosoft.com,1531b0c9-a947-42f0-a757-f2d127ff19f0,2026-02-12,2026-03-14,2026-02-19
+Success,Active Oahu,366b1023-0019-4985-b9cd-df1c95d9b1e7,03037b15-fd58-441f-96e0-29f9e91e7967,activeoahu97217.onmicrosoft.com,52ab1361-368d-4958-bdb7-bfc51c45e03e,2026-02-12,2026-03-14,2026-02-19
+Success,Baileybones Canine Bakery,ae3b9dc1-e1a5-43b9-aefb-952a53503fc6,4084a839-f338-44bd-b5cc-8222ee9edeb0,baileybonescan95985.onmicrosoft.com,54178662-e8c5-48a0-9421-afd81d889de9,2026-02-12,2026-03-14,2026-02-19
+Success,Kentuckiana Music Center,b0bca2e4-d677-4f7b-8888-9f9fc67c0815,c4d9ca8b-7ca4-4f1a-bd59-e5c27a1fcdc4,kentuckianamus42374.onmicrosoft.com,35197243-0fe1-4844-bd83-db8ac2bcb268,2026-02-12,2026-03-14,2026-02-19
+Success,The Barkyard,9eadd616-f1da-4550-ba8d-e9ccd93cdb5f,14954bb4-54ff-4d80-8589-5518e86d7e91,thebarkyard29936.onmicrosoft.com,c6bd16a3-bc65-42d3-a4dd-85c1138fd3b9,2026-02-12,2026-03-14,2026-02-19
+Success,Barre2Pilates LLC,00a7e210-011f-45bd-b8ad-2e5a70ec6d90,cdbab065-363a-41c3-b9f3-0e5f244076c6,barre2pilatesl60371.onmicrosoft.com,20f403e4-79c5-4056-865d-ab88694fff88,2026-02-12,2026-03-14,2026-02-19
+Success,Glenrock Blue LLC,c252e785-f21b-458e-ba46-d7aeb195bd58,7341fb62-3f0f-4212-b0ca-cb9d0b5deccc,glenrockbluell24841.onmicrosoft.com,91700304-b37e-4e4a-80a0-c4a969994c99,2026-02-12,2026-03-14,2026-02-19
+Success,Think Cute Kids,a3c3e3bd-fa64-4734-8984-93ae45cac7f7,79cb4586-4d63-4ef4-8f6e-d68a4df26bbe,thinkcutekids03170.onmicrosoft.com,742bbff5-5ae0-4d7c-baa2-8af318cccdbc,2026-02-12,2026-03-14,2026-02-19
+Success,Sublime Massage Studio,f2251325-8e48-4e47-b150-4929a6331684,5278083f-5a02-4621-a68a-45b08d970387,sublimemassage40595.onmicrosoft.com,38d3bd3b-a6af-42ff-9db5-cef848b7b8e5,2026-02-12,2026-03-14,2026-02-19
+Success,Legacy Consignment,9c04341a-1039-40a7-86a6-be1e468ad0ba,a7dd19ea-18cb-406f-8949-43c051f26b72,legacyconsignm24930.onmicrosoft.com,3d6272ba-a90c-4323-878f-736e3f628e68,2026-02-12,2026-03-14,2026-02-19
+Success,The Axe Depot,4b38c880-3bb3-44fe-abe2-efee00f582a4,0e845137-efb7-4b5e-ac68-1fec4a9abf65,theaxedepot55921.onmicrosoft.com,1fde29fc-c998-4421-a897-c92280bfbd74,2026-02-12,2026-03-14,2026-02-19
+Success,Grian Herbs Apothecary,664cad44-bffc-4738-9b89-a6b9a0ed70b4,56cf8297-1b0f-418b-83d4-28743a8e46f3,grianherbsapot01972.onmicrosoft.com,35d844e7-473f-456a-8785-a65a3d9c3d1f,2026-02-12,2026-03-14,2026-02-19
+Success,Roehrkasse Meat Co,69569d80-32d2-4cf2-96a1-bf9c38468535,d7f9c416-1330-488b-8eb6-cd34256c3d14,roehrkassemeat33332.onmicrosoft.com,ded6c831-38b8-4bd2-87d2-c7f137d79cd4,2026-02-12,2026-03-14,2026-02-19
+Success,Nutrition West,2cd9ba4a-0666-4ccf-a95d-a9007f9f12e5,8f033637-6e08-4708-b073-b3265cd6636a,nutritionwest57046.onmicrosoft.com,47a399e9-3f2c-4cd7-b88c-cae17bab1e5e,2026-02-12,2026-03-14,2026-02-19
+Success,J C Hill Tree Farm,6501bd91-864d-417c-93af-d9f80d784a90,440e8994-26e6-4af7-8eb6-f3e13e624046,jchilltreefarm10427.onmicrosoft.com,808044e5-9a9e-4baa-959e-5c14739ceea9,2026-02-12,2026-03-14,2026-02-19
+Success,Orchard's Nursery,a6223e51-d9b5-4c2a-92af-196ed2821771,d8bd2b0d-30e1-4f33-ac3b-019d206409c3,orchardsnurser02994.onmicrosoft.com,2ee9e81b-d30d-4390-8e3b-4e6681de21b6,2026-02-12,2026-03-14,2026-02-19
+Success,Barker Books & Vintage,92f18c20-c952-4162-9892-244d3c4cac3a,01855ad4-5c8d-455b-b307-8b2d29d0e24b,barkerbooksvin80301.onmicrosoft.com,68742980-8fc7-4a9b-a79c-c86400acd244,2026-02-12,2026-03-14,2026-02-19
+Success,Big Muddy Gear Exchange,6e843b3b-d2d5-48ed-b645-20dffad1ed89,3dc8f9bd-7858-45e9-827a-27af835a4b1f,bigmuddygearex24090.onmicrosoft.com,60de0da5-fb42-4754-86d9-89fed3a8b94a,2026-02-12,2026-03-14,2026-02-19

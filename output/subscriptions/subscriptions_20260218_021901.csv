@@ -1,0 +1,16 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Hotel Kinsley,03ccf798-d761-4039-91fb-bf99b5c1d335,b108a5a8-409e-4987-ac0d-220db23c8ffc,hotelkinsley38483.onmicrosoft.com,ce28f785-3c1d-4cb3-a4fd-d6d3682a3309,2026-02-18,2026-03-20,2026-02-25
+Success,Lionheart Games LLC,e0158843-8db0-42ab-b291-07d2aecee382,9cf0c12a-2d3a-46fb-aaf5-8382efb6321c,lionheartgames93494.onmicrosoft.com,025651e8-ad21-4829-bcb8-160471acc354,2026-02-18,2026-03-20,2026-02-25
+Success,Calla Lily Tea Room,fca453b4-c95f-4df4-a24e-a653b649e836,056dbe67-5ee7-4d92-98ce-9dab9b53a704,callalilytearo41698.onmicrosoft.com,97fcb879-cd58-4a8d-ac05-476516a64f38,2026-02-18,2026-03-20,2026-02-25
+Success,Wild World Paintball,c7a87d76-896e-42c4-b93c-fcaf0ff7369a,51158e57-0c34-43a3-a174-36b6056c18dc,wildworldpaint63268.onmicrosoft.com,3f22b9b5-a33a-42be-8a9c-1b28bd9dd362,2026-02-18,2026-03-20,2026-02-25
+Success,Happy Trails Outfitters,69a3493c-a69f-47b7-bcfe-94b80b81f46b,e2dc764a-8bdd-4d5d-b0db-9cba2923aea3,happytrailsout73879.onmicrosoft.com,076aaf64-f428-4d8f-9868-149478c1700a,2026-02-18,2026-03-20,2026-02-25
+Success,Samiches Bar & Grill,952634ca-d168-4637-83f5-c3104280dd75,017daf7e-e88c-403d-8dfe-97a42bbdea63,samichesbargri93745.onmicrosoft.com,3daa6f39-f13e-4caf-a39b-2aa18a3a76f1,2026-02-18,2026-03-20,2026-02-25
+Success,Kabab and Naan,c7f7a0c2-efd9-4ca1-ae47-0ce6ceba78e5,c06abff5-9266-405c-9d61-633f6b9bb83e,kababandnaan62354.onmicrosoft.com,ba3490d5-e986-4bb7-9d0e-f1dceea6200b,2026-02-18,2026-03-20,2026-02-25
+Success,Barefoot Baby Boutique,56849bdb-7dbc-487a-9b37-de13eaf0e04f,31c4f5f0-7a88-4f74-b434-491281c58647,barefootbabybo74549.onmicrosoft.com,6f4973d5-14d8-46c5-ba0a-5035aef8e4f6,2026-02-18,2026-03-20,2026-02-25
+Success,Alary Farm,81f80085-3a98-4fef-86f9-663c894ad940,cb4d91bc-7407-4942-8083-799b1181b209,alaryfarm08004.onmicrosoft.com,f9fff80f-d127-4d6b-b30e-c381634cb816,2026-02-18,2026-03-20,2026-02-25
+Success,Saltville Grotto & Spa,c1d68bba-dd2d-41f5-930f-fbf7c2c5fb38,a6611893-3b7f-4e3c-acf8-c4943e440353,saltvillegrott44092.onmicrosoft.com,0a325a1d-e7dc-4b15-a18a-01b7715e5b77,2026-02-18,2026-03-20,2026-02-25
+Success,Gameology,eea0201e-e150-48d8-859c-864943f1f693,8e3f5d16-2132-4f11-8db8-bf366341bbe3,gameology96771.onmicrosoft.com,1a843728-b29d-465b-b6af-6bd60df6f649,2026-02-18,2026-03-20,2026-02-25
+Success,Black Bird Apothecary,ad9f7013-80ed-4fa5-b285-a618c22600d3,d661caa8-ffe4-4ac1-a96d-9796c5cd8a7c,blackbirdapoth64200.onmicrosoft.com,b6bef2cc-94ba-4243-9a35-e3a0c16181c2,2026-02-18,2026-03-20,2026-02-25
+Success,Coast Lock & Safe,2bd56dfe-1c4d-4d5a-ad00-47ea24989f12,bcce4ae2-d119-44af-abb8-0d36547031a7,coastlocksafe79631.onmicrosoft.com,16911ba4-b4e1-472b-8f8b-4eb5fdace7a0,2026-02-18,2026-03-20,2026-02-25
+Success,Boston Doula Services,049ae8ad-fbf5-4d03-979c-f2e3c81de4cf,16fa671c-abe0-430a-b8fd-de96f3f9f81c,bostondoulaser75361.onmicrosoft.com,f5319d88-12a8-4b12-8d9f-6ef95c35a66b,2026-02-18,2026-03-20,2026-02-25
+Success,Hourglass Lingerie,1a1106e1-314b-444d-b9db-cb40dcab4e21,baf0eaf2-84ef-440a-812a-25423bea120e,hourglasslinge39912.onmicrosoft.com,ce3360e2-d7c4-4a2c-8865-6d3268c8be3d,2026-02-18,2026-03-20,2026-02-25

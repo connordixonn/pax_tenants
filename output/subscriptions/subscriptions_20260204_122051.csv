@@ -1,0 +1,31 @@
+status,company_name,company_id,contact_id,tenant_domain,order_id,start_date,end_date,cancellation_window_end
+Success,Northwest Wellness Studio,4ecd53e7-d7fc-4e73-a135-31c5d2c32fca,d980a736-b0d1-4577-b540-b4380b6f9135,northwestwelln02947.onmicrosoft.com,e613f96f-bb2c-4aca-84c6-c211a9329bd7,2026-02-04,2026-03-06,2026-02-11
+Success,Wahoo Ziplines,67dac6fc-7e3d-47e8-a6c2-4461ef7ccc45,dcc350de-0e46-4344-8dde-b20d1a2dfacc,wahooziplines66893.onmicrosoft.com,6cf15978-8654-4e49-a60c-b697f0a7a073,2026-02-04,2026-03-06,2026-02-11
+Success,Lithia Artisans Market,b81a25f2-4bc3-4301-a5cd-1cca553b9327,1010fbca-02e2-4def-8a9b-16ee019d754e,lithiaartisans01167.onmicrosoft.com,9234aeb2-ac07-45d5-bbb7-1a90070de037,2026-02-04,2026-03-06,2026-02-11
+Success,Seven Tails Circuit,976b4ae1-0cbf-4fe7-87ac-695246cad54a,dceac8c8-477d-4e7f-9d30-fe33d9d43f28,seventailscirc49812.onmicrosoft.com,6e582c54-4993-464a-b11e-a6c261f93b38,2026-02-04,2026-03-06,2026-02-11
+Success,Zia Medical Alaska,267bdcef-d758-4c72-aee6-b681e20e41a6,5aacb0da-d076-4e0d-a8e9-fb512e606649,ziamedicalalas56013.onmicrosoft.com,589b7e48-32e7-44cd-856b-76ac08670584,2026-02-04,2026-03-06,2026-02-11
+Success,Bee Sweet Honey,735a7044-f8fd-4d01-92d3-ee3e9e6aaf32,45f34ef7-c41e-48fc-9d38-a016e848d601,beesweethoney97364.onmicrosoft.com,7850027b-789f-416e-a4e6-1e2aca72a363,2026-02-04,2026-03-06,2026-02-11
+Success,Sweet Dreams Pet Resort,a6ac4674-d369-4015-a683-5a8106058dcf,b6cefd16-f62d-46d2-9dbc-83f095510d02,sweetdreamspet07326.onmicrosoft.com,e7337257-d781-47f2-a8c4-161625a0c3db,2026-02-04,2026-03-06,2026-02-11
+Success,Inkspiration Studio,b84b51c6-f357-4000-9442-2a557394a125,f8fc9976-28a3-43dc-a2e5-9aa76abe673d,inkspirationst52371.onmicrosoft.com,9d955b60-b34f-479c-97a4-3ae880194be9,2026-02-04,2026-03-06,2026-02-11
+Success,Alyshaan Fine Rugs,e1323c52-05e2-4edc-9748-e6d071abf63d,6b5b16d7-d568-4cba-a87b-b01a81413e4b,alyshaanfineru31886.onmicrosoft.com,b74b69ca-b318-4ee1-bc4f-14604e1c2b6c,2026-02-04,2026-03-06,2026-02-11
+Success,Big Top Tent Rentals,d45638bc-9305-4c65-bce7-19086534ddec,a0734df8-8fde-450c-93ec-85a366abdf25,bigtoptentrent16483.onmicrosoft.com,cc523821-c90b-4fdb-81ff-f8c821bdda02,2026-02-04,2026-03-06,2026-02-11
+Success,Alternative Chiropractic,3e5c7694-274c-44bf-b190-160444f6dd9f,30c3360c-aeda-4e92-bc7c-fc352ae50fe9,alternativechi39958.onmicrosoft.com,2023dd62-c772-4fdc-85e5-3106e1912d5e,2026-02-04,2026-03-06,2026-02-11
+Success,Mikes Bike Shop,477f905d-1319-4c19-a55d-63d48a32a9e2,8107177a-212d-4b44-9ef1-e0645345e14f,mikesbikeshop17938.onmicrosoft.com,5d73e650-7513-471d-ae91-05c57dd6fd4f,2026-02-04,2026-03-06,2026-02-11
+Success,Rock Jock Collectibles,7e950298-0fda-4b57-8355-b4d0eca7921c,7e45d28c-3018-4118-a162-37f69828a3d0,rockjockcollec25112.onmicrosoft.com,671874d8-2b28-45e2-930c-58ca4055fca7,2026-02-04,2026-03-06,2026-02-11
+Success,EK Studio & EK's Art Barn,9766752f-1f61-4a80-b968-3986d9ab1499,b0d199a0-9dbb-4166-aa02-e241124fbed6,ekstudioeksart30439.onmicrosoft.com,52d7a10f-b9cf-4c10-bcb6-cc64cc08f402,2026-02-04,2026-03-06,2026-02-11
+Success,Miss Kelly's Gym,3759b13a-8577-4d7e-b0f8-f857e9656fb3,e61de16a-f58b-4aa8-9648-8913c088b1f2,misskellysgym68017.onmicrosoft.com,703776ee-b3ea-4b79-9bac-65ad1ebd998a,2026-02-04,2026-03-06,2026-02-11
+Success,Alpine Custom Shutters,5e9d7663-c867-4fa5-8598-b83589d868d9,d9d1d470-6e39-4345-a37e-6bd544bdb241,alpinecustomsh90628.onmicrosoft.com,259a62f6-c347-499d-9565-ccc5e93e0ae5,2026-02-04,2026-03-06,2026-02-11
+Success,Benny's Tavern,cd2322f7-02ad-4abf-92c7-81281e12fe5b,6dac5232-1966-4582-8297-d19b8f85ba49,bennystavern19558.onmicrosoft.com,ae31fa3b-5afd-4310-8e96-6d7f38c3d9c7,2026-02-04,2026-03-06,2026-02-11
+Success,Play Central Toys & Books,137e0508-a48a-4df8-9797-e895da6801ad,602d2458-1dd7-43dd-a1c4-461fa0d7c9e1,playcentraltoy36121.onmicrosoft.com,a745c0f0-baf9-4ba2-884e-1138a67f5b56,2026-02-04,2026-03-06,2026-02-11
+Success,Zs Southern Kitchen,8bff9364-195c-4285-b9f2-59783de2a09d,c07c3e35-30af-41ad-a13a-10f93f4852b2,zssouthernkitc12755.onmicrosoft.com,5bb9078a-eb25-4588-b5a6-920505f8ca91,2026-02-04,2026-03-06,2026-02-11
+Success,Cullipher Farm,b0c21aff-edbe-4525-aedc-c1832619b93f,1af0d329-c8a5-47d6-9920-f6de848c18e6,cullipherfarm64180.onmicrosoft.com,20a06353-bb4c-4676-894d-163d1406b900,2026-02-04,2026-03-06,2026-02-11
+Success,Citizens Self Storage,f0017c64-3f3d-4069-96bc-0c6770dc1545,8774ea47-39f6-435d-9e88-a6a381178229,citizensselfst47514.onmicrosoft.com,e47feceb-faa1-4276-99a6-ca33bbc54f6e,2026-02-04,2026-03-06,2026-02-11
+Success,K C's Aquaworld,2f5bce24-5008-4afa-bc01-88f3aa73e57c,efd9e395-f659-4460-a5e4-a41d417c3f52,kcsaquaworld56967.onmicrosoft.com,7cd7ca49-724f-4618-b30e-5a72f57d9df5,2026-02-04,2026-03-06,2026-02-11
+Success,Salus Wellness LLC,ca3880f7-a488-47fc-856a-748dd154ff1e,8b809008-87b0-49ac-a5d7-0c305450f884,saluswellnessl73381.onmicrosoft.com,b31c7be0-1dd1-4ff3-8606-b99aea466091,2026-02-04,2026-03-06,2026-02-11
+Success,Silver Scoop,77ae8e82-ed86-4957-b153-23e5a56c50ce,11c5658f-0fa1-4834-8f10-69af034d8b4a,silverscoop63691.onmicrosoft.com,ad28b1f7-fb69-49c3-8666-3ea9aedbc0f3,2026-02-04,2026-03-06,2026-02-11
+Success,Little Boxes Theater,2442e400-cdee-4d5c-856b-be15adef2926,5ca6ccb3-b9ea-4ede-b3fd-7b8fb2cc7bcd,littleboxesthe78944.onmicrosoft.com,b9258ba2-78ba-46e2-b83b-8525b854a957,2026-02-04,2026-03-06,2026-02-11
+Success,Bruce C. Clarke Library,abc59c1e-574e-408b-8850-53d82d31a4a4,a853db08-2f7b-441b-b827-76a65681c1c3,brucecclarkeli34234.onmicrosoft.com,0eee1210-98de-4434-8bcb-b737b813c11f,2026-02-04,2026-03-06,2026-02-11
+Success,Lupita's Floral Shop,6679e4a0-0103-46da-a85e-01c7f23637e3,89e36f4e-25f6-44af-8c0d-73e15c838203,lupitasflorals76711.onmicrosoft.com,5355fc7d-5d02-4ba8-80be-5967d8f761a9,2026-02-04,2026-03-06,2026-02-11
+Success,Wild Flour Bakery,f715a1cf-e377-4da9-836e-86c15fe51ac1,a9bacac2-8a77-488f-aa0b-3dd3c876eb25,wildflourbaker48861.onmicrosoft.com,6e6483d5-f2fe-41b8-8245-d0648ef79b6c,2026-02-04,2026-03-06,2026-02-11
+Success,Creative Interiors,f70a138a-9369-477c-be7b-3e6bcd4c289a,ccd99615-4f20-4ee2-82a4-31ff84a21181,creativeinteri05131.onmicrosoft.com,860f9863-6b90-44bc-b5fe-10c09ba6b3aa,2026-02-04,2026-03-06,2026-02-11
+Success,Stone Bear Studios,93ecbd45-0d27-40ca-9338-1b374e196dd8,80d4f04e-849a-4797-96c1-bee2468360d5,stonebearstudi25170.onmicrosoft.com,b397329e-8b5e-408e-9c9b-24f10e70cab5,2026-02-04,2026-03-06,2026-02-11
